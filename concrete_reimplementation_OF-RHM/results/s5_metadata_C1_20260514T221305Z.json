@@ -1,0 +1,18 @@
+{
+  "condition": "C1",
+  "label": "Healthy baseline",
+  "T0": 1778796796.5989625,
+  "T1": 1778796976.5994565,
+  "T2": 1778797156.5998504,
+  "hosts": 5,
+  "pool_cidr": "10.0.1.0/24",
+  "mutation_interval": 1.0,
+  "pre_window": 180,
+  "post_window": 180,
+  "resilient_pool": false,
+  "killed_dead": false,
+  "vip_log_path": "/tmp/s5_C1_20260514T221305Z.jsonl",
+  "controller_log_path": "/tmp/s5_C1_20260514T221305Z_ctrl.log",
+  "dead_log_path": "/tmp/s5_C1_20260514T221305Z_dead.log",
+  "timestamp": "20260514T221305Z"
+}

@@ -1,0 +1,18 @@
+{
+  "condition": "C3",
+  "label": "Fail-loud",
+  "T0": 1778797539.2580245,
+  "T1": 1778797719.2586367,
+  "T2": 1778797899.425123,
+  "hosts": 5,
+  "pool_cidr": "10.0.1.0/24",
+  "mutation_interval": 1.0,
+  "pre_window": 180,
+  "post_window": 180,
+  "resilient_pool": false,
+  "killed_dead": true,
+  "vip_log_path": "/tmp/s5_C3_20260514T222528Z.jsonl",
+  "controller_log_path": "/tmp/s5_C3_20260514T222528Z_ctrl.log",
+  "dead_log_path": "/tmp/s5_C3_20260514T222528Z_dead.log",
+  "timestamp": "20260514T222528Z"
+}

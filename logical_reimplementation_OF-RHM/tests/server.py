@@ -21,6 +21,9 @@ if __name__ == "__main__":
     parser.add_argument('--port', type=int, default=8000)
     args = parser.parse_args()
     
+    # Reuse the port: the e2e tests restart this server on 8000 right after other
+    # runs (and DEAD's live tests) leave it in TIME_WAIT, which made bind fail.
+    socketserver.TCPServer.allow_reuse_address = True
     with socketserver.TCPServer(("", args.port), Handler) as httpd:
         logger.info(f"Serving at port {args.port}")
         try:

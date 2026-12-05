@@ -1,3 +1,4 @@
+import signal
 import threading
 import time
 from flask import Flask, request, jsonify
@@ -5,9 +6,11 @@ from typing import List
 
 from common.config import load_config, AppConfig
 from common.logger import setup_logger
-from controller.vip_allocator import HostRecord, VIPPool
+from controller.vip_allocator import HostRecord
 from controller.logic import ControllerLogic
-from controller.mutation import MutationScheduler
+from controller.mutation import MAX_POLL_GAP_S, MutationScheduler
+from controller.health import DeadHealth
+from controller.membership import LaneLease
 
 app = Flask(__name__)
 logger = setup_logger("controller_app")
@@ -16,10 +19,20 @@ logger = setup_logger("controller_app")
 logic: ControllerLogic = None
 scheduler: MutationScheduler = None
 config: AppConfig = None
+health: DeadHealth = None
+lease: LaneLease = None
+
+
+# Pool builder and timing defaults live in wiring.py (vendored by the concrete
+# reimplementation); re-exported here for existing callers.
+from controller.wiring import (DEFAULT_JITTER_FRACTION, build_vip_pool, check_secret_pin,  # noqa: F401
+                               default_quarantine_s, max_mutation_gap_s, mutation_jitter_s)
+
 
 def init_controller(cfg_path: str):
-    global logic, scheduler, config
+    global logic, scheduler, config, health, lease
     config = load_config(cfg_path)
+    health = DeadHealth()
     
     # Initialize Hosts
     hosts = []
@@ -44,7 +57,8 @@ def init_controller(cfg_path: str):
     entropy_source = config.controller.vip.entropy_source
     if entropy_source == "dead":
         from controller.vip_allocator import DeadEntropyProvider
-        entropy_provider = DeadEntropyProvider(server_url=config.controller.vip.dead_server_url)
+        entropy_provider = DeadEntropyProvider(server_url=config.controller.vip.dead_server_url,
+                                               health=health)
         logger.info(f"Using DEAD entropy provider at {config.controller.vip.dead_server_url}")
     elif entropy_source == "secrets":
         from controller.vip_allocator import SecretsProvider
@@ -55,13 +69,11 @@ def init_controller(cfg_path: str):
         entropy_provider = StandardRandomProvider()
         logger.info("Using STANDARD RANDOM entropy provider (insecure)")
 
-    # Initialize VIPPool
-    vip_pool = VIPPool(
-        pool_cidr=config.controller.vip.pool_cidr,
-        reuse_timeout_s=60, # Default or from config
-        entropy_provider=entropy_provider
-    )
-    
+    vip_pool = build_vip_pool(config.controller.vip, entropy_provider)
+    if config.controller.vip.lane_assignment == "lease":
+        lease = LaneLease(entropy_provider, vip_pool, poll_gap_s=MAX_POLL_GAP_S, health=health)
+        lease.tick(time.time(), hosts)
+
     # Assign initial vIPs
     for host in hosts:
         try:
@@ -72,7 +84,15 @@ def init_controller(cfg_path: str):
 
     # Initialize Logic and Scheduler
     logic = ControllerLogic(vip_pool, hosts)
-    scheduler = MutationScheduler(vip_pool, hosts)
+    scheduler = MutationScheduler(vip_pool, hosts, health=health, lease=lease,
+                                  startup_timeout_s=config.controller.vip.startup_timeout_s,
+                                  mutation_jitter_s=mutation_jitter_s(config.controller.vip))
+    # Restore triggers beyond the scheduler's own clock-jump check: lease fork
+    # detection (backstop), SIGUSR1 and POST /restore for platform restore hooks.
+    if lease is not None:
+        lease.on_fork = lambda now, reason: scheduler.request_restore(reason)
+    if threading.current_thread() is threading.main_thread():
+        signal.signal(signal.SIGUSR1, lambda signum, frame: scheduler.request_restore("hook"))
     scheduler.start()
 
 @app.route('/packet_in', methods=['POST'])
@@ -101,8 +121,30 @@ def dns_resolve():
     vip = logic.resolve_dns(hostname)
     if vip:
         return jsonify({"ip": vip, "ttl": 5}) # Short TTL
-    else:
-        return jsonify({"error": "Host not found"}), 404
+    if hostname in logic.hosts_by_name:
+        # Withdrawn: the controller cannot show its address is safe (DEAD v2.0).
+        return jsonify({"error": "Host temporarily withdrawn"}), 503
+    return jsonify({"error": "Host not found"}), 404
+
+@app.route('/health', methods=['GET'])
+def get_health():
+    """DEAD health (healthy / degraded / withdrawn); 503 unless healthy."""
+    extra = {"lease": lease.snapshot()} if lease is not None else {}
+    pool = logic.vip_pool if logic is not None else None
+    if pool is not None and getattr(pool, "lanes", None) is not None:
+        # Comparable across replicas: equal fingerprints compute equal lanes.
+        extra["coordination"] = dict(key_source=pool.key_source(), fingerprint=pool.coordination_fp,
+                                     split=pool.coordination_split)
+    snapshot = health.snapshot(extra)
+    return jsonify(snapshot), (200 if snapshot["status"] == "healthy" else 503)
+
+@app.route('/restore', methods=['POST'])
+def restore_hook():
+    """Restore hook (CRIU action script, vmgenid agent): redraw deadlines at the next poll."""
+    if request.remote_addr not in ("127.0.0.1", "::1"):
+        return jsonify({"error": "local only"}), 403
+    scheduler.request_restore("hook")
+    return jsonify({"requested": True}), 202
 
 @app.route('/state', methods=['GET'])
 def get_state():

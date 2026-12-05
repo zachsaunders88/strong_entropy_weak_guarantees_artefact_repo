@@ -6,3 +6,12 @@ flask
 fastapi
 uvicorn
 cryptography
+
+# Figure generation and statistics. Required by tests/s2_collision_scaling.py,
+# tests/s2_extended_runs.py and tests/measure_sleep_resolution.py, which import
+# them at module level and so fail to import without them.
+matplotlib
+numpy
+
+# NIST SP 800-22 statistical battery, used by tests/run_nist_battery.py.
+nistrng

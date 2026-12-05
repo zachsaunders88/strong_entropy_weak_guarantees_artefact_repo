@@ -21,6 +21,32 @@ SERVER_PORT = 8000 # We will configure the server to run on this port
 # If subnet is 127.0.0.0/24, prefix is 127.0.0. real_ip is 127.0.0.1.
 # That works.
 
+# Longest gap between two mutations of host-1: I (5 s) + per-host jitter R
+# (I/4) + one scheduler wake (1 s), with margin.
+MAX_MUTATION_GAP_S = 5 + 1.25 + 1.0 + 2.0
+
+
+def _wait_ready(timeout_s=20):
+    """Wait until the server, controller and gateway all answer, not a fixed sleep."""
+    deadline = time.time() + timeout_s
+    pending = {"server", "controller", "gateway"}
+    while pending and time.time() < deadline:
+        for name in list(pending):
+            try:
+                if name == "controller":
+                    requests.get(f"{CONTROLLER_URL}/dns_resolve", params={"name": "host-1"},
+                                 timeout=0.5).raise_for_status()
+                else:
+                    port = SERVER_PORT if name == "server" else 8081
+                    socket.create_connection(("127.0.0.1", port), timeout=0.5).close()
+                pending.discard(name)
+            except Exception:
+                pass
+        time.sleep(0.2)
+    if pending:
+        raise RuntimeError(f"e2e services not ready: {sorted(pending)}")
+
+
 @pytest.fixture(scope="module")
 def e2e_env():
     pm = ProcessManager()
@@ -43,9 +69,7 @@ def e2e_env():
             "Gateway"
         )
         
-        # Wait for services to be ready
-        time.sleep(3)
-        
+        _wait_ready()
         yield pm
     finally:
         pm.stop_all()
@@ -95,11 +119,13 @@ def test_milestone_2_mutation(e2e_env):
     # requests.get is short-lived.
     # We can use a session or raw socket.
     
-    # But first, let's verify mutation happens.
-    time.sleep(6) # Configured interval is 5s
-    
-    resp = requests.get(f"{CONTROLLER_URL}/dns_resolve", params={"name": "host-1"})
-    vip2 = resp.json()["ip"]
+    # But first, let's verify mutation happens, within the longest mutation gap.
+    deadline = time.time() + MAX_MUTATION_GAP_S
+    vip2 = vip1
+    while vip2 == vip1 and time.time() < deadline:
+        time.sleep(0.5)
+        resp = requests.get(f"{CONTROLLER_URL}/dns_resolve", params={"name": "host-1"})
+        vip2 = resp.json()["ip"]
     assert vip1 != vip2
     print(f"Mutation verified: {vip1} -> {vip2}")
     

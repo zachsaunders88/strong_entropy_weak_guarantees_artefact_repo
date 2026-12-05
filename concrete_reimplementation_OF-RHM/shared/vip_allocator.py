@@ -262,9 +262,48 @@ class VIPPool:
     def _is_recently_used(self, host_id: str, vip: str, now: float) -> bool:
         if host_id not in self.history_by_host:
             return False
-            
+
         for used_vip, released_at in self.history_by_host[host_id]:
             if used_vip == vip:
                 if now - released_at < self.reuse_timeout_s:
                     return True
         return False
+
+
+class ResilientVIPPool(VIPPool):
+    """
+    S5 anti-pattern: VIPPool that catches entropy-provider exceptions in
+    assign_initial_vip() and choose_new_vip() and falls back to
+    StandardRandomProvider. The output distribution is unchanged; the
+    failure is silent.
+
+    Attributes:
+        fallback_active: True once any fallback has occurred.
+        fallback_count:  Number of times fallback was used (assignment +
+                         mutation calls combined).
+    """
+
+    def __init__(self, *args, **kwargs):
+        super().__init__(*args, **kwargs)
+        self._fallback_provider = StandardRandomProvider()
+        self.fallback_active = False
+        self.fallback_count = 0
+
+    def _with_fallback(self, fn, *args, **kwargs):
+        try:
+            return fn(*args, **kwargs)
+        except Exception:  # deliberate: silent swallow is the S5 anti-pattern being demonstrated
+            self.fallback_active = True
+            self.fallback_count += 1
+            saved = self.entropy_provider
+            try:
+                self.entropy_provider = self._fallback_provider
+                return fn(*args, **kwargs)
+            finally:
+                self.entropy_provider = saved
+
+    def assign_initial_vip(self, host):
+        return self._with_fallback(super().assign_initial_vip, host)
+
+    def choose_new_vip(self, host, now=None):
+        return self._with_fallback(super().choose_new_vip, host, now)

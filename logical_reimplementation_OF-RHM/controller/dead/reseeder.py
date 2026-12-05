@@ -1,3 +1,4 @@
+import logging
 import threading
 import os
 import time
@@ -5,7 +6,22 @@ import typing
 from .emn import EntropyMixingNetwork
 import secrets
 
+logger = logging.getLogger("dead.reseeder")
+
+MAX_INTERVALS_KEPT = 10_000
+
+
 class Reseeder:
+    """
+    Periodic reseeding of the EMN, with its own liveness.
+
+    Output quality does not depend on the reseeder (every EMN output also takes
+    fresh OS bytes), so a reseeder that stops is a governance failure, not an
+    entropy failure: it must be reported, not hidden. A failing loop logs at
+    CRITICAL, keeps the error, and is restarted once after a backoff; `alive`
+    and `stale(now)` say whether the refresh policy is still running, and
+    DEAD's /health reports both.
+    """
 
 
     def __init__(
@@ -17,6 +33,7 @@ class Reseeder:
         jitter_frac: float | None = None,
         min_interval_seconds: float = 0.1,
         deterministic_for_tests: bool = False,
+        max_restarts: int = 1,
         ):
         """
         :param emn: EMN instance
@@ -43,6 +60,11 @@ class Reseeder:
         self.last_reseed_ts = None
         self.last_event = None
         self.observed_intervals = []
+        self.last_error = None
+        self.last_error_ts = None
+        self.restarts = 0
+        self.max_restarts = max_restarts
+        self.started_ts = None
 
         if deterministic_for_tests:
             import random as _rand
@@ -76,11 +98,33 @@ class Reseeder:
         else:
             return self._jitter_rng.random() * jitter_max
 
+    @property
+    def stale_after_s(self) -> float:
+        """Five worst-case periods without a reseed."""
+        frac = self.jitter_frac
+        if frac is None:
+            frac = (self.jitter_max_seconds or 0.0) / self.period_seconds
+        return 5 * self.period_seconds * (1 + frac)
+
+    @property
+    def alive(self) -> bool:
+        return (self._thread is not None and self._thread.is_alive()
+                and not self._stop_event.is_set())
+
+    def reseed_age(self, now: float) -> typing.Optional[float]:
+        last = self.last_reseed_ts if self.last_reseed_ts is not None else self.started_ts
+        return None if last is None else now - last
+
+    def stale(self, now: float) -> bool:
+        age = self.reseed_age(now)
+        return age is not None and age > self.stale_after_s
+
     def start_periodic(self):
         if self.period_seconds is None:
             raise ValueError("period_seconds not configured")
         if self._thread is not None and self._thread.is_alive():
             return
+        self.started_ts = time.time()
         self._stop_event.clear()
         self._thread = threading.Thread(target=self._periodic_loop, daemon=True)
         self._thread.start()
@@ -93,29 +137,44 @@ class Reseeder:
         self._thread = None
 
     def _periodic_loop(self):
-        try:
-            while not self._stop_event.is_set():
-                loop_start = time.time()
-                base = float(self.period_seconds)
-                jitter = self._sample_jitter()
-                sleep_time = base + jitter
-                if sleep_time < self.min_interval_seconds:
-                    sleep_time = self.min_interval_seconds
-                
-                deadline = time.monotonic() + sleep_time
-                while True:
-                    remaining = deadline - time.monotonic()
-                    if remaining <= 0:
-                        break
-                    if self._stop_event.wait(timeout=remaining):
-                        return
+        while True:
+            try:
+                self._run_periodic()
+                return
+            except Exception as e:
+                self.last_error = repr(e)
+                self.last_error_ts = time.time()
+                logger.critical("Reseeder loop failed (restart %d of %d): %s",
+                                self.restarts, self.max_restarts, e, exc_info=True)
+                if self.restarts >= self.max_restarts:
+                    logger.critical("Reseeder stopped: EMN is no longer reseeded on schedule")
+                    return
+                self.restarts += 1
+                if self._stop_event.wait(timeout=10 * float(self.period_seconds)):
+                    return
 
-                slept = time.time() - loop_start
-                self.observed_intervals.append(slept)
-                self.reseed_event("periodic")
+    def _run_periodic(self):
+        while not self._stop_event.is_set():
+            loop_start = time.time()
+            base = float(self.period_seconds)
+            jitter = self._sample_jitter()
+            sleep_time = base + jitter
+            if sleep_time < self.min_interval_seconds:
+                sleep_time = self.min_interval_seconds
+            
+            deadline = time.monotonic() + sleep_time
+            while True:
+                remaining = deadline - time.monotonic()
+                if remaining <= 0:
+                    break
+                if self._stop_event.wait(timeout=remaining):
+                    return
 
-        except Exception as e:
-            print(f"[Reseeder] Fatal error in periodic loop: {e}")
+            slept = time.time() - loop_start
+            self.observed_intervals.append(slept)
+            if len(self.observed_intervals) > MAX_INTERVALS_KEPT:
+                del self.observed_intervals[:-MAX_INTERVALS_KEPT // 2]
+            self.reseed_event("periodic")
 
     def reseed_event(self, event_name: str, entropy: bytes = None):
         """

@@ -1,0 +1,815 @@
+{
+  "experiment": "e16_membership",
+  "reproducibility": {
+    "python_version": "3.14.8 (main, Oct  1 2026, 19:55:55) [GCC 16.2.0]",
+    "platform": "Linux-7.1.5+kali-amd64-x86_64-with-glibc2.43",
+    "machine": "x86_64",
+    "scipy_version": "1.16.3"
+  },
+  "hardware": {
+    "cpu_model": "AMD Ryzen 7 5800X 8-Core Processor",
+    "logical_cpus": 8,
+    "governor": null,
+    "mem_gb": 11.7,
+    "kernel": "7.1.5+kali-amd64",
+    "virtualisation": "oracle",
+    "ovs_version": [
+      "ovs-vsctl (Open vSwitch) 4.0.0"
+    ],
+    "os_ken_version": "4.2.2"
+  },
+  "interval_s": 30,
+  "runs": 5,
+  "cold_start": [
+    {
+      "config": "B2",
+      "runs": [
+        {
+          "config": "B2",
+          "init_s": 0.2795228958129883,
+          "process_to_ready_s": 0.5113415718078613,
+          "to_http_s": 0.607595682144165,
+          "to_placed_s": 0.6082003116607666,
+          "to_connected_s": 1.2627692222595215,
+          "to_first_mutation_s": 4.0527050495147705,
+          "startup_dead_calls": {
+            "dead:/entropy_int": 16
+          },
+          "key_batch_bytes": 4352
+        },
+        {
+          "config": "B2",
+          "init_s": 0.2929556369781494,
+          "process_to_ready_s": 0.535789966583252,
+          "to_http_s": 0.6493377685546875,
+          "to_placed_s": 0.6499495506286621,
+          "to_connected_s": 1.6293110847473145,
+          "to_first_mutation_s": 5.572018384933472,
+          "startup_dead_calls": {
+            "dead:/entropy_int": 17
+          },
+          "key_batch_bytes": 4352
+        },
+        {
+          "config": "B2",
+          "init_s": 0.2945430278778076,
+          "process_to_ready_s": 0.5389230251312256,
+          "to_http_s": 0.6149289608001709,
+          "to_placed_s": 0.6155083179473877,
+          "to_connected_s": 1.7492725849151611,
+          "to_first_mutation_s": 5.3713319301605225,
+          "startup_dead_calls": {
+            "dead:/entropy_int": 17
+          },
+          "key_batch_bytes": 4352
+        },
+        {
+          "config": "B2",
+          "init_s": 0.29529595375061035,
+          "process_to_ready_s": 0.5301947593688965,
+          "to_http_s": 0.6065549850463867,
+          "to_placed_s": 0.607140302658081,
+          "to_connected_s": 1.3683767318725586,
+          "to_first_mutation_s": 1.9771788120269775,
+          "startup_dead_calls": {
+            "dead:/entropy_int": 16
+          },
+          "key_batch_bytes": 4352
+        },
+        {
+          "config": "B2",
+          "init_s": 0.29397106170654297,
+          "process_to_ready_s": 0.5389347076416016,
+          "to_http_s": 0.6360142230987549,
+          "to_placed_s": 0.6365857124328613,
+          "to_connected_s": 1.619286060333252,
+          "to_first_mutation_s": 5.932031154632568,
+          "startup_dead_calls": {
+            "dead:/entropy_int": 16
+          },
+          "key_batch_bytes": 4352
+        }
+      ],
+      "init_s": {
+        "mean": 0.2912577152252197,
+        "lo": 0.2830449807164615,
+        "hi": 0.2994704497339779,
+        "n": 5
+      },
+      "process_to_ready_s": {
+        "mean": 0.5310368061065673,
+        "lo": 0.5166688521125904,
+        "hi": 0.5454047601005443,
+        "n": 5
+      },
+      "to_placed_s": {
+        "mean": 0.6234768390655517,
+        "lo": 0.5999511680316252,
+        "hi": 0.6470025100994783,
+        "n": 5
+      },
+      "to_connected_s": {
+        "mean": 1.5258031368255616,
+        "lo": 1.2749154966382337,
+        "hi": 1.7766907770128895,
+        "n": 5
+      },
+      "to_first_mutation_s": {
+        "mean": 4.581053066253662,
+        "lo": 2.570511469964709,
+        "hi": 6.591594662542615,
+        "n": 5
+      },
+      "key_batch_bytes": {
+        "mean": 4352.0,
+        "lo": 4352.0,
+        "hi": 4352.0,
+        "n": 5
+      }
+    },
+    {
+      "config": "B3",
+      "runs": [
+        {
+          "config": "B3",
+          "init_s": 0.2913632392883301,
+          "process_to_ready_s": 0.5212721824645996,
+          "to_http_s": 0.6057240962982178,
+          "to_placed_s": 0.606281042098999,
+          "to_connected_s": 1.3610780239105225,
+          "to_first_mutation_s": 8.99721384048462,
+          "startup_dead_calls": {
+            "dead:/epoch_keys": 2,
+            "dead:/entropy_int": 16
+          },
+          "key_batch_bytes": 4352
+        },
+        {
+          "config": "B3",
+          "init_s": 0.2973518371582031,
+          "process_to_ready_s": 0.5280764102935791,
+          "to_http_s": 0.5344388484954834,
+          "to_placed_s": 0.5355775356292725,
+          "to_connected_s": 1.9459726810455322,
+          "to_first_mutation_s": 5.833835601806641,
+          "startup_dead_calls": {
+            "dead:/epoch_keys": 2,
+            "dead:/entropy_int": 16
+          },
+          "key_batch_bytes": 4352
+        },
+        {
+          "config": "B3",
+          "init_s": 0.30710673332214355,
+          "process_to_ready_s": 0.5519974231719971,
+          "to_http_s": 0.6404030323028564,
+          "to_placed_s": 0.6410741806030273,
+          "to_connected_s": 1.4677534103393555,
+          "to_first_mutation_s": 12.675140142440796,
+          "startup_dead_calls": {
+            "dead:/epoch_keys": 2,
+            "dead:/entropy_int": 16
+          },
+          "key_batch_bytes": 4352
+        },
+        {
+          "config": "B3",
+          "init_s": 0.3011174201965332,
+          "process_to_ready_s": 0.5448398590087891,
+          "to_http_s": 0.6279506683349609,
+          "to_placed_s": 0.6286211013793945,
+          "to_connected_s": 2.043732166290283,
+          "to_first_mutation_s": 10.396601438522339,
+          "startup_dead_calls": {
+            "dead:/epoch_keys": 2,
+            "dead:/entropy_int": 16
+          },
+          "key_batch_bytes": 4352
+        },
+        {
+          "config": "B3",
+          "init_s": 0.2909085750579834,
+          "process_to_ready_s": 0.5215721130371094,
+          "to_http_s": 0.5699975490570068,
+          "to_placed_s": 0.5705904960632324,
+          "to_connected_s": 1.7143676280975342,
+          "to_first_mutation_s": 6.955622673034668,
+          "startup_dead_calls": {
+            "dead:/epoch_keys": 2,
+            "dead:/entropy_int": 16
+          },
+          "key_batch_bytes": 4352
+        }
+      ],
+      "init_s": {
+        "mean": 0.29756956100463866,
+        "lo": 0.28909299313126996,
+        "hi": 0.30604612887800736,
+        "n": 5
+      },
+      "process_to_ready_s": {
+        "mean": 0.5335515975952149,
+        "lo": 0.5160832650658951,
+        "hi": 0.5510199301245347,
+        "n": 5
+      },
+      "to_placed_s": {
+        "mean": 0.5964288711547852,
+        "lo": 0.5426822015739589,
+        "hi": 0.6501755407356115,
+        "n": 5
+      },
+      "to_connected_s": {
+        "mean": 1.7065807819366454,
+        "lo": 1.3406902698849499,
+        "hi": 2.072471293988341,
+        "n": 5
+      },
+      "to_first_mutation_s": {
+        "mean": 8.971682739257812,
+        "lo": 5.591270091496719,
+        "hi": 12.352095387018904,
+        "n": 5
+      },
+      "key_batch_bytes": {
+        "mean": 4352.0,
+        "lo": 4352.0,
+        "hi": 4352.0,
+        "n": 5
+      }
+    },
+    {
+      "config": "B4",
+      "runs": [
+        {
+          "config": "B4",
+          "init_s": 0.3096308708190918,
+          "process_to_ready_s": 0.5540573596954346,
+          "to_http_s": 0.6362881660461426,
+          "to_placed_s": 0.6368973255157471,
+          "to_connected_s": 1.8100535869598389,
+          "to_first_mutation_s": 7.272867679595947,
+          "startup_dead_calls": {
+            "dead:/epoch_keys": 3,
+            "dead:/lane_lease": 1,
+            "dead:/entropy_int": 17
+          },
+          "key_batch_bytes": 4352
+        },
+        {
+          "config": "B4",
+          "init_s": 0.3110618591308594,
+          "process_to_ready_s": 0.5565862655639648,
+          "to_http_s": 0.616586446762085,
+          "to_placed_s": 0.6171665191650391,
+          "to_connected_s": 1.536942958831787,
+          "to_first_mutation_s": 13.062756776809692,
+          "startup_dead_calls": {
+            "dead:/epoch_keys": 3,
+            "dead:/lane_lease": 1,
+            "dead:/entropy_int": 16
+          },
+          "key_batch_bytes": 4352
+        },
+        {
+          "config": "B4",
+          "init_s": 0.2990448474884033,
+          "process_to_ready_s": 0.5323467254638672,
+          "to_http_s": 0.6273579597473145,
+          "to_placed_s": 0.6279687881469727,
+          "to_connected_s": 1.5450377464294434,
+          "to_first_mutation_s": 11.455004930496216,
+          "startup_dead_calls": {
+            "dead:/epoch_keys": 3,
+            "dead:/lane_lease": 1,
+            "dead:/entropy_int": 16
+          },
+          "key_batch_bytes": 4352
+        },
+        {
+          "config": "B4",
+          "init_s": 0.298245906829834,
+          "process_to_ready_s": 0.5319991111755371,
+          "to_http_s": 0.6072089672088623,
+          "to_placed_s": 0.6078135967254639,
+          "to_connected_s": 1.4184150695800781,
+          "to_first_mutation_s": 8.073801040649414,
+          "startup_dead_calls": {
+            "dead:/epoch_keys": 3,
+            "dead:/lane_lease": 1,
+            "dead:/entropy_int": 16
+          },
+          "key_batch_bytes": 4352
+        },
+        {
+          "config": "B4",
+          "init_s": 0.30484580993652344,
+          "process_to_ready_s": 0.5363881587982178,
+          "to_http_s": 0.6105213165283203,
+          "to_placed_s": 0.6110775470733643,
+          "to_connected_s": 1.4044036865234375,
+          "to_first_mutation_s": 7.802381992340088,
+          "startup_dead_calls": {
+            "dead:/epoch_keys": 3,
+            "dead:/lane_lease": 1,
+            "dead:/entropy_int": 16
+          },
+          "key_batch_bytes": 4352
+        }
+      ],
+      "init_s": {
+        "mean": 0.3045658588409424,
+        "lo": 0.29726455404880486,
+        "hi": 0.3118671636330799,
+        "n": 5
+      },
+      "process_to_ready_s": {
+        "mean": 0.5422755241394043,
+        "lo": 0.5272946922300568,
+        "hi": 0.5572563560487518,
+        "n": 5
+      },
+      "to_placed_s": {
+        "mean": 0.6201847553253174,
+        "lo": 0.6051712689930807,
+        "hi": 0.635198241657554,
+        "n": 5
+      },
+      "to_connected_s": {
+        "mean": 1.542970609664917,
+        "lo": 1.3407901281115369,
+        "hi": 1.745151091218297,
+        "n": 5
+      },
+      "to_first_mutation_s": {
+        "mean": 9.533362483978271,
+        "lo": 6.344840159356813,
+        "hi": 12.721884808599729,
+        "n": 5
+      },
+      "key_batch_bytes": {
+        "mean": 4352.0,
+        "lo": 4352.0,
+        "hi": 4352.0,
+        "n": 5
+      }
+    }
+  ],
+  "churn": [
+    [
+      {
+        "event": "join",
+        "replica": 3,
+        "time_to_done_s": 0.6064627170562744,
+        "flows_delta": 64,
+        "lease_calls": {
+          "dead:/lane_lease": 0,
+          "dead:/lane_lease/renew": 7
+        },
+        "probes": 488,
+        "probe_failed": 16
+      },
+      {
+        "event": "leave",
+        "replica": 1,
+        "time_to_done_s": 0.015113592147827148,
+        "flows_delta": -18,
+        "lease_calls": {
+          "dead:/lane_lease": 0,
+          "dead:/lane_lease/renew": 7,
+          "dead:/lane_lease/release": 1
+        },
+        "probes": 480,
+        "probe_failed": 480
+      },
+      {
+        "event": "crash",
+        "replica": 2,
+        "time_to_done_s": null,
+        "flows_delta": -14,
+        "lease_calls": {
+          "dead:/lane_lease": 0,
+          "dead:/lane_lease/renew": 4,
+          "dead:/lane_lease/release": 0
+        },
+        "probes": 480,
+        "probe_failed": 356
+      },
+      {
+        "event": "restart",
+        "replica": 2,
+        "time_to_done_s": 0.6067564487457275,
+        "flows_delta": 16,
+        "lease_calls": {
+          "dead:/lane_lease": 0,
+          "dead:/lane_lease/renew": 5,
+          "dead:/lane_lease/release": 0
+        },
+        "probes": 488,
+        "probe_failed": 8
+      }
+    ],
+    [
+      {
+        "event": "join",
+        "replica": 3,
+        "time_to_done_s": 0.6079432964324951,
+        "flows_delta": 62,
+        "lease_calls": {
+          "dead:/lane_lease": 0,
+          "dead:/lane_lease/renew": 7
+        },
+        "probes": 488,
+        "probe_failed": 16
+      },
+      {
+        "event": "leave",
+        "replica": 1,
+        "time_to_done_s": 0.015306711196899414,
+        "flows_delta": -18,
+        "lease_calls": {
+          "dead:/lane_lease": 0,
+          "dead:/lane_lease/renew": 7,
+          "dead:/lane_lease/release": 1
+        },
+        "probes": 480,
+        "probe_failed": 480
+      },
+      {
+        "event": "crash",
+        "replica": 2,
+        "time_to_done_s": null,
+        "flows_delta": -14,
+        "lease_calls": {
+          "dead:/lane_lease": 0,
+          "dead:/lane_lease/renew": 4,
+          "dead:/lane_lease/release": 0
+        },
+        "probes": 480,
+        "probe_failed": 345
+      },
+      {
+        "event": "restart",
+        "replica": 2,
+        "time_to_done_s": 0.6101951599121094,
+        "flows_delta": 16,
+        "lease_calls": {
+          "dead:/lane_lease": 0,
+          "dead:/lane_lease/renew": 5,
+          "dead:/lane_lease/release": 0
+        },
+        "probes": 488,
+        "probe_failed": 8
+      }
+    ],
+    [
+      {
+        "event": "join",
+        "replica": 3,
+        "time_to_done_s": 0.6174423694610596,
+        "flows_delta": 60,
+        "lease_calls": {
+          "dead:/lane_lease": 0,
+          "dead:/lane_lease/renew": 7
+        },
+        "probes": 488,
+        "probe_failed": 16
+      },
+      {
+        "event": "leave",
+        "replica": 1,
+        "time_to_done_s": 0.014706850051879883,
+        "flows_delta": -12,
+        "lease_calls": {
+          "dead:/lane_lease": 0,
+          "dead:/lane_lease/renew": 7,
+          "dead:/lane_lease/release": 1
+        },
+        "probes": 480,
+        "probe_failed": 480
+      },
+      {
+        "event": "crash",
+        "replica": 2,
+        "time_to_done_s": null,
+        "flows_delta": -16,
+        "lease_calls": {
+          "dead:/lane_lease": 0,
+          "dead:/lane_lease/renew": 4,
+          "dead:/lane_lease/release": 0
+        },
+        "probes": 480,
+        "probe_failed": 369
+      },
+      {
+        "event": "restart",
+        "replica": 2,
+        "time_to_done_s": 0.6468594074249268,
+        "flows_delta": 12,
+        "lease_calls": {
+          "dead:/lane_lease": 0,
+          "dead:/lane_lease/renew": 5,
+          "dead:/lane_lease/release": 0
+        },
+        "probes": 488,
+        "probe_failed": 8
+      }
+    ],
+    [
+      {
+        "event": "join",
+        "replica": 3,
+        "time_to_done_s": 0.6199948787689209,
+        "flows_delta": 60,
+        "lease_calls": {
+          "dead:/lane_lease": 0,
+          "dead:/lane_lease/renew": 7
+        },
+        "probes": 488,
+        "probe_failed": 16
+      },
+      {
+        "event": "leave",
+        "replica": 1,
+        "time_to_done_s": 0.01399683952331543,
+        "flows_delta": -16,
+        "lease_calls": {
+          "dead:/lane_lease": 0,
+          "dead:/lane_lease/renew": 7,
+          "dead:/lane_lease/release": 1
+        },
+        "probes": 480,
+        "probe_failed": 480
+      },
+      {
+        "event": "crash",
+        "replica": 2,
+        "time_to_done_s": null,
+        "flows_delta": -12,
+        "lease_calls": {
+          "dead:/lane_lease": 0,
+          "dead:/lane_lease/renew": 4,
+          "dead:/lane_lease/release": 0
+        },
+        "probes": 480,
+        "probe_failed": 372
+      },
+      {
+        "event": "restart",
+        "replica": 2,
+        "time_to_done_s": 0.6252362728118896,
+        "flows_delta": 14,
+        "lease_calls": {
+          "dead:/lane_lease": 0,
+          "dead:/lane_lease/renew": 5,
+          "dead:/lane_lease/release": 0
+        },
+        "probes": 488,
+        "probe_failed": 8
+      }
+    ],
+    [
+      {
+        "event": "join",
+        "replica": 3,
+        "time_to_done_s": 0.6090350151062012,
+        "flows_delta": 62,
+        "lease_calls": {
+          "dead:/lane_lease": 0,
+          "dead:/lane_lease/renew": 7
+        },
+        "probes": 488,
+        "probe_failed": 16
+      },
+      {
+        "event": "leave",
+        "replica": 1,
+        "time_to_done_s": 0.015688657760620117,
+        "flows_delta": -18,
+        "lease_calls": {
+          "dead:/lane_lease": 0,
+          "dead:/lane_lease/renew": 7,
+          "dead:/lane_lease/release": 1
+        },
+        "probes": 480,
+        "probe_failed": 480
+      },
+      {
+        "event": "crash",
+        "replica": 2,
+        "time_to_done_s": null,
+        "flows_delta": -12,
+        "lease_calls": {
+          "dead:/lane_lease": 0,
+          "dead:/lane_lease/renew": 4,
+          "dead:/lane_lease/release": 0
+        },
+        "probes": 480,
+        "probe_failed": 333
+      },
+      {
+        "event": "restart",
+        "replica": 2,
+        "time_to_done_s": 0.6102755069732666,
+        "flows_delta": 16,
+        "lease_calls": {
+          "dead:/lane_lease": 0,
+          "dead:/lane_lease/renew": 5,
+          "dead:/lane_lease/release": 0
+        },
+        "probes": 488,
+        "probe_failed": 9
+      }
+    ]
+  ],
+  "churn_summary": {
+    "join": {
+      "time_to_done_s": {
+        "mean": 0.6121756553649902,
+        "lo": 0.6045912118662093,
+        "hi": 0.619760098863771,
+        "n": 5
+      },
+      "probe_fail_frac": {
+        "mean": 0.03278688524590164,
+        "lo": 0.03278688524590164,
+        "hi": 0.03278688524590164,
+        "n": 5
+      },
+      "flows_delta": {
+        "mean": 61.6,
+        "lo": 59.52263181886311,
+        "hi": 63.67736818113689,
+        "n": 5
+      }
+    },
+    "leave": {
+      "time_to_done_s": {
+        "mean": 0.014962530136108399,
+        "lo": 0.014161214684970095,
+        "hi": 0.0157638455872467,
+        "n": 5
+      },
+      "probe_fail_frac": {
+        "mean": 1.0,
+        "lo": 1.0,
+        "hi": 1.0,
+        "n": 5
+      },
+      "flows_delta": {
+        "mean": -16.4,
+        "lo": -19.63734449201811,
+        "hi": -13.162655507981889,
+        "n": 5
+      }
+    },
+    "crash": {
+      "time_to_done_s": {
+        "mean": null,
+        "lo": null,
+        "hi": null,
+        "n": 0
+      },
+      "probe_fail_frac": {
+        "mean": 0.7395833333333334,
+        "lo": 0.6972818968591687,
+        "hi": 0.781884769807498,
+        "n": 5
+      },
+      "flows_delta": {
+        "mean": -13.6,
+        "lo": -15.677368181136892,
+        "hi": -11.522631818863108,
+        "n": 5
+      }
+    },
+    "restart": {
+      "time_to_done_s": {
+        "mean": 0.619864559173584,
+        "lo": 0.5991387221033955,
+        "hi": 0.6405903962437725,
+        "n": 5
+      },
+      "probe_fail_frac": {
+        "mean": 0.016803278688524593,
+        "lo": 0.015665573770491808,
+        "hi": 0.017940983606557378,
+        "n": 5
+      },
+      "flows_delta": {
+        "mean": 14.8,
+        "lo": 12.5792,
+        "hi": 17.0208,
+        "n": 5
+      }
+    }
+  },
+  "raw_dir": "/home/kali/Desktop/Github/beyond_cryptographic_quality_codebase/concrete_reimplementation_OF-RHM/results/v2_cost/raw/e16_20261031T094048Z",
+  "checkpoint": {
+    "sessions": [
+      1793439648.750218
+    ],
+    "runs": {
+      "cold_B2_0": {
+        "ts": 1793439648.7502313,
+        "s": 19.804268836975098,
+        "session": 0
+      },
+      "cold_B3_0": {
+        "ts": 1793439668.5548813,
+        "s": 24.991470336914062,
+        "session": 0
+      },
+      "cold_B4_0": {
+        "ts": 1793439693.5467656,
+        "s": 23.151530265808105,
+        "session": 0
+      },
+      "cold_B2_1": {
+        "ts": 1793439716.6987476,
+        "s": 21.33559012413025,
+        "session": 0
+      },
+      "cold_B3_1": {
+        "ts": 1793439738.0348332,
+        "s": 21.800331830978394,
+        "session": 0
+      },
+      "cold_B4_1": {
+        "ts": 1793439759.8357935,
+        "s": 29.046337604522705,
+        "session": 0
+      },
+      "cold_B2_2": {
+        "ts": 1793439788.8826964,
+        "s": 21.336261987686157,
+        "session": 0
+      },
+      "cold_B3_2": {
+        "ts": 1793439810.2195885,
+        "s": 28.571568965911865,
+        "session": 0
+      },
+      "cold_B4_2": {
+        "ts": 1793439838.7918522,
+        "s": 27.570329904556274,
+        "session": 0
+      },
+      "cold_B2_3": {
+        "ts": 1793439866.362864,
+        "s": 21.919514179229736,
+        "session": 0
+      },
+      "cold_B3_3": {
+        "ts": 1793439888.2831123,
+        "s": 26.559765815734863,
+        "session": 0
+      },
+      "cold_B4_3": {
+        "ts": 1793439914.843707,
+        "s": 23.994876861572266,
+        "session": 0
+      },
+      "cold_B2_4": {
+        "ts": 1793439938.8393822,
+        "s": 21.919774770736694,
+        "session": 0
+      },
+      "cold_B3_4": {
+        "ts": 1793439960.7602015,
+        "s": 23.12229299545288,
+        "session": 0
+      },
+      "cold_B4_4": {
+        "ts": 1793439983.8834214,
+        "s": 23.931033611297607,
+        "session": 0
+      },
+      "churn_0": {
+        "ts": 1793440007.816166,
+        "s": 360.3360412120819,
+        "session": 0
+      },
+      "churn_1": {
+        "ts": 1793440368.1532278,
+        "s": 360.21174001693726,
+        "session": 0
+      },
+      "churn_2": {
+        "ts": 1793440728.3661816,
+        "s": 360.6622977256775,
+        "session": 0
+      },
+      "churn_3": {
+        "ts": 1793441089.0297296,
+        "s": 361.13869071006775,
+        "session": 0
+      },
+      "churn_4": {
+        "ts": 1793441450.1697493,
+        "s": 360.73160123825073,
+        "session": 0
+      }
+    }
+  }
+}

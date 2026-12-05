@@ -1,0 +1,417 @@
+{
+  "trials": 50,
+  "collisions": 7,
+  "rate": 0.14,
+  "wilson_ci": [
+    0.06950745262022862,
+    0.2618645719852809
+  ],
+  "theoretical_rate": 0.1111111111111111,
+  "snapshot_method": "manual_after_pickle_check",
+  "figure_pdf": "/home/kali/Documents/Projects/beyond_cryptographic_quality_codebase/concrete_reimplementation_OF-RHM/results/figures/fig_s4d_network_clone.pdf",
+  "figure_png": "/home/kali/Documents/Projects/beyond_cryptographic_quality_codebase/concrete_reimplementation_OF-RHM/results/figures/fig_s4d_network_clone.png",
+  "records": [
+    {
+      "trial": 1,
+      "vip_a": "10.0.1.8",
+      "vip_b": "10.0.1.14",
+      "collision": false,
+      "ovs_install_a": true,
+      "ovs_install_b": true
+    },
+    {
+      "trial": 2,
+      "vip_a": "10.0.1.12",
+      "vip_b": "10.0.1.9",
+      "collision": false,
+      "ovs_install_a": true,
+      "ovs_install_b": true
+    },
+    {
+      "trial": 3,
+      "vip_a": "10.0.1.9",
+      "vip_b": "10.0.1.9",
+      "collision": true,
+      "ovs_install_a": true,
+      "ovs_install_b": true
+    },
+    {
+      "trial": 4,
+      "vip_a": "10.0.1.7",
+      "vip_b": "10.0.1.10",
+      "collision": false,
+      "ovs_install_a": true,
+      "ovs_install_b": true
+    },
+    {
+      "trial": 5,
+      "vip_a": "10.0.1.12",
+      "vip_b": "10.0.1.6",
+      "collision": false,
+      "ovs_install_a": true,
+      "ovs_install_b": true
+    },
+    {
+      "trial": 6,
+      "vip_a": "10.0.1.6",
+      "vip_b": "10.0.1.8",
+      "collision": false,
+      "ovs_install_a": true,
+      "ovs_install_b": true
+    },
+    {
+      "trial": 7,
+      "vip_a": "10.0.1.7",
+      "vip_b": "10.0.1.12",
+      "collision": false,
+      "ovs_install_a": true,
+      "ovs_install_b": true
+    },
+    {
+      "trial": 8,
+      "vip_a": "10.0.1.12",
+      "vip_b": "10.0.1.14",
+      "collision": false,
+      "ovs_install_a": true,
+      "ovs_install_b": true
+    },
+    {
+      "trial": 9,
+      "vip_a": "10.0.1.10",
+      "vip_b": "10.0.1.9",
+      "collision": false,
+      "ovs_install_a": true,
+      "ovs_install_b": true
+    },
+    {
+      "trial": 10,
+      "vip_a": "10.0.1.6",
+      "vip_b": "10.0.1.9",
+      "collision": false,
+      "ovs_install_a": true,
+      "ovs_install_b": true
+    },
+    {
+      "trial": 11,
+      "vip_a": "10.0.1.10",
+      "vip_b": "10.0.1.7",
+      "collision": false,
+      "ovs_install_a": true,
+      "ovs_install_b": true
+    },
+    {
+      "trial": 12,
+      "vip_a": "10.0.1.10",
+      "vip_b": "10.0.1.12",
+      "collision": false,
+      "ovs_install_a": true,
+      "ovs_install_b": true
+    },
+    {
+      "trial": 13,
+      "vip_a": "10.0.1.6",
+      "vip_b": "10.0.1.12",
+      "collision": false,
+      "ovs_install_a": true,
+      "ovs_install_b": true
+    },
+    {
+      "trial": 14,
+      "vip_a": "10.0.1.8",
+      "vip_b": "10.0.1.12",
+      "collision": false,
+      "ovs_install_a": true,
+      "ovs_install_b": true
+    },
+    {
+      "trial": 15,
+      "vip_a": "10.0.1.9",
+      "vip_b": "10.0.1.10",
+      "collision": false,
+      "ovs_install_a": true,
+      "ovs_install_b": true
+    },
+    {
+      "trial": 16,
+      "vip_a": "10.0.1.10",
+      "vip_b": "10.0.1.10",
+      "collision": true,
+      "ovs_install_a": true,
+      "ovs_install_b": true
+    },
+    {
+      "trial": 17,
+      "vip_a": "10.0.1.9",
+      "vip_b": "10.0.1.10",
+      "collision": false,
+      "ovs_install_a": true,
+      "ovs_install_b": true
+    },
+    {
+      "trial": 18,
+      "vip_a": "10.0.1.8",
+      "vip_b": "10.0.1.12",
+      "collision": false,
+      "ovs_install_a": true,
+      "ovs_install_b": true
+    },
+    {
+      "trial": 19,
+      "vip_a": "10.0.1.8",
+      "vip_b": "10.0.1.14",
+      "collision": false,
+      "ovs_install_a": true,
+      "ovs_install_b": true
+    },
+    {
+      "trial": 20,
+      "vip_a": "10.0.1.12",
+      "vip_b": "10.0.1.6",
+      "collision": false,
+      "ovs_install_a": true,
+      "ovs_install_b": true
+    },
+    {
+      "trial": 21,
+      "vip_a": "10.0.1.14",
+      "vip_b": "10.0.1.12",
+      "collision": false,
+      "ovs_install_a": true,
+      "ovs_install_b": true
+    },
+    {
+      "trial": 22,
+      "vip_a": "10.0.1.7",
+      "vip_b": "10.0.1.12",
+      "collision": false,
+      "ovs_install_a": true,
+      "ovs_install_b": true
+    },
+    {
+      "trial": 23,
+      "vip_a": "10.0.1.8",
+      "vip_b": "10.0.1.7",
+      "collision": false,
+      "ovs_install_a": true,
+      "ovs_install_b": true
+    },
+    {
+      "trial": 24,
+      "vip_a": "10.0.1.12",
+      "vip_b": "10.0.1.8",
+      "collision": false,
+      "ovs_install_a": true,
+      "ovs_install_b": true
+    },
+    {
+      "trial": 25,
+      "vip_a": "10.0.1.12",
+      "vip_b": "10.0.1.12",
+      "collision": true,
+      "ovs_install_a": true,
+      "ovs_install_b": true
+    },
+    {
+      "trial": 26,
+      "vip_a": "10.0.1.9",
+      "vip_b": "10.0.1.10",
+      "collision": false,
+      "ovs_install_a": true,
+      "ovs_install_b": true
+    },
+    {
+      "trial": 27,
+      "vip_a": "10.0.1.10",
+      "vip_b": "10.0.1.10",
+      "collision": true,
+      "ovs_install_a": true,
+      "ovs_install_b": true
+    },
+    {
+      "trial": 28,
+      "vip_a": "10.0.1.9",
+      "vip_b": "10.0.1.10",
+      "collision": false,
+      "ovs_install_a": true,
+      "ovs_install_b": true
+    },
+    {
+      "trial": 29,
+      "vip_a": "10.0.1.8",
+      "vip_b": "10.0.1.14",
+      "collision": false,
+      "ovs_install_a": true,
+      "ovs_install_b": true
+    },
+    {
+      "trial": 30,
+      "vip_a": "10.0.1.14",
+      "vip_b": "10.0.1.7",
+      "collision": false,
+      "ovs_install_a": true,
+      "ovs_install_b": true
+    },
+    {
+      "trial": 31,
+      "vip_a": "10.0.1.14",
+      "vip_b": "10.0.1.6",
+      "collision": false,
+      "ovs_install_a": true,
+      "ovs_install_b": true
+    },
+    {
+      "trial": 32,
+      "vip_a": "10.0.1.8",
+      "vip_b": "10.0.1.8",
+      "collision": true,
+      "ovs_install_a": true,
+      "ovs_install_b": true
+    },
+    {
+      "trial": 33,
+      "vip_a": "10.0.1.10",
+      "vip_b": "10.0.1.14",
+      "collision": false,
+      "ovs_install_a": true,
+      "ovs_install_b": true
+    },
+    {
+      "trial": 34,
+      "vip_a": "10.0.1.6",
+      "vip_b": "10.0.1.14",
+      "collision": false,
+      "ovs_install_a": true,
+      "ovs_install_b": true
+    },
+    {
+      "trial": 35,
+      "vip_a": "10.0.1.6",
+      "vip_b": "10.0.1.10",
+      "collision": false,
+      "ovs_install_a": true,
+      "ovs_install_b": true
+    },
+    {
+      "trial": 36,
+      "vip_a": "10.0.1.12",
+      "vip_b": "10.0.1.7",
+      "collision": false,
+      "ovs_install_a": true,
+      "ovs_install_b": true
+    },
+    {
+      "trial": 37,
+      "vip_a": "10.0.1.8",
+      "vip_b": "10.0.1.8",
+      "collision": true,
+      "ovs_install_a": true,
+      "ovs_install_b": true
+    },
+    {
+      "trial": 38,
+      "vip_a": "10.0.1.12",
+      "vip_b": "10.0.1.7",
+      "collision": false,
+      "ovs_install_a": true,
+      "ovs_install_b": true
+    },
+    {
+      "trial": 39,
+      "vip_a": "10.0.1.9",
+      "vip_b": "10.0.1.6",
+      "collision": false,
+      "ovs_install_a": true,
+      "ovs_install_b": true
+    },
+    {
+      "trial": 40,
+      "vip_a": "10.0.1.12",
+      "vip_b": "10.0.1.10",
+      "collision": false,
+      "ovs_install_a": true,
+      "ovs_install_b": true
+    },
+    {
+      "trial": 41,
+      "vip_a": "10.0.1.14",
+      "vip_b": "10.0.1.6",
+      "collision": false,
+      "ovs_install_a": true,
+      "ovs_install_b": true
+    },
+    {
+      "trial": 42,
+      "vip_a": "10.0.1.10",
+      "vip_b": "10.0.1.7",
+      "collision": false,
+      "ovs_install_a": true,
+      "ovs_install_b": true
+    },
+    {
+      "trial": 43,
+      "vip_a": "10.0.1.14",
+      "vip_b": "10.0.1.8",
+      "collision": false,
+      "ovs_install_a": true,
+      "ovs_install_b": true
+    },
+    {
+      "trial": 44,
+      "vip_a": "10.0.1.7",
+      "vip_b": "10.0.1.8",
+      "collision": false,
+      "ovs_install_a": true,
+      "ovs_install_b": true
+    },
+    {
+      "trial": 45,
+      "vip_a": "10.0.1.7",
+      "vip_b": "10.0.1.7",
+      "collision": true,
+      "ovs_install_a": true,
+      "ovs_install_b": true
+    },
+    {
+      "trial": 46,
+      "vip_a": "10.0.1.14",
+      "vip_b": "10.0.1.6",
+      "collision": false,
+      "ovs_install_a": true,
+      "ovs_install_b": true
+    },
+    {
+      "trial": 47,
+      "vip_a": "10.0.1.9",
+      "vip_b": "10.0.1.6",
+      "collision": false,
+      "ovs_install_a": true,
+      "ovs_install_b": true
+    },
+    {
+      "trial": 48,
+      "vip_a": "10.0.1.9",
+      "vip_b": "10.0.1.7",
+      "collision": false,
+      "ovs_install_a": true,
+      "ovs_install_b": true
+    },
+    {
+      "trial": 49,
+      "vip_a": "10.0.1.10",
+      "vip_b": "10.0.1.12",
+      "collision": false,
+      "ovs_install_a": true,
+      "ovs_install_b": true
+    },
+    {
+      "trial": 50,
+      "vip_a": "10.0.1.7",
+      "vip_b": "10.0.1.6",
+      "collision": false,
+      "ovs_install_a": true,
+      "ovs_install_b": true
+    }
+  ],
+  "pool_cidr": "10.0.1.0/28",
+  "reserved": 5
+}

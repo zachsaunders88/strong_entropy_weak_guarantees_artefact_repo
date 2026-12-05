@@ -70,6 +70,8 @@ def load_controller_config():
         'gateway_external_ip': os.environ.get('OFRHM_GW_EXT_IP', '192.168.1.1'),
         'gateway_internal_ip': os.environ.get('OFRHM_GW_INT_IP', '10.0.0.254'),
         'client_ip': os.environ.get('OFRHM_CLIENT_IP', '192.168.1.10'),
+        'resilient_pool': os.environ.get('OFRHM_RESILIENT_POOL', '0') in ('1', 'true', 'True'),
+        'vip_log_path': os.environ.get('OFRHM_VIP_LOG', ''),
     }
 
 
@@ -173,11 +175,14 @@ class OFRHMController(AppBase):
         )
 
         # --- Build VIP pool ---
-        self.vip_pool = VIPPool(
+        from shared.vip_allocator import ResilientVIPPool
+        pool_cls = ResilientVIPPool if self.cfg['resilient_pool'] else VIPPool
+        self.vip_pool = pool_cls(
             pool_cidr=self.cfg['pool_cidr'],
             reuse_timeout_s=self.cfg['reuse_timeout_s'],
             entropy_provider=self.entropy_provider,
         )
+        logger.info(f"VIP pool class: {pool_cls.__name__}")
 
         # --- Build host records ---
         self.hosts = []
@@ -223,6 +228,14 @@ class OFRHMController(AppBase):
         self.mac_to_port = {}       # dpid -> {mac -> port}
         self.ip_to_mac = {}         # ip -> mac (learned)
         self.datapaths = {}         # dpid -> datapath
+
+        # --- Mutation JSONL log (opt-in via OFRHM_VIP_LOG env var) ---
+        self._mutation_log = None
+        vip_log_path = self.cfg.get('vip_log_path', '')
+        if vip_log_path:
+            from shared.experiment_utils import open_jsonl_logger
+            self._mutation_log = open_jsonl_logger(vip_log_path)
+            logger.info(f"Mutation JSONL log: {vip_log_path}")
 
         # --- Start mutation scheduler ---
         self.scheduler = NetworkAwareMutationScheduler(
@@ -534,6 +547,21 @@ class OFRHMController(AppBase):
 
         # Update state file for DNS server
         write_vip_state(self)
+
+        # Stream per-mutation JSONL record if logging enabled
+        if self._mutation_log is not None:
+            import time as _time
+            self._mutation_log({
+                'ts': _time.time(),
+                'host_id': host.host_id,
+                'host_name': host.name,
+                'old_vip': old_vip,
+                'new_vip': new_vip,
+                'entropy_provider': self.cfg['entropy_provider'],
+                'pool_class': type(self.vip_pool).__name__,
+                'fallback_active': getattr(self.vip_pool, 'fallback_active', False),
+                'fallback_count': getattr(self.vip_pool, 'fallback_count', 0),
+            })
 
     def _delete_flows_for_vip(self, datapath, vip, rip):
         """Delete all flows matching a specific vIP (inbound and outbound)."""

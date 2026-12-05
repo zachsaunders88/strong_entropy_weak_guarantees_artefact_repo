@@ -15,23 +15,31 @@ logger = logging.getLogger("verify_dead_personalization")
 
 def test_personalization_internal():
     """
-    Test EMN directly (unit test logic) to verify mixin behavior.
+    EMN clones, as a snapshot leaves them: identical state and, if the kernel
+    generator was cloned too, an identical freshness stream R. A deterministic
+    PRNG stands in for that cloned R.
     """
     logger.info("=== 1. Internal EMN Check ===")
-    
-    # 1. Create two identical EMN instances (Simulation of Cloned VM state)
+    import random
     seed = b"test_seed_32_bytes_long_string!!"
-    emn1 = EntropyMixingNetwork(initial_seed=seed)
-    emn2 = EntropyMixingNetwork(initial_seed=seed)
-    
-    # 2. Verify they match without context
-    # Note: We must mock the PRNG to be deterministic for this check, 
-    # but emn uses SystemRandom.
-    # Actually, emn.next() uses self.prng.getrandbits().
-    # SystemRandom is non-deterministic. So this unit test is tricky unless we mock prng.
-    
-    # Let's trust the integration test over unit mocking here.
-    logger.info("(Skipping internal check due to SystemRandom usage)")
+
+    def clones():
+        a, b = EntropyMixingNetwork(initial_seed=seed), EntropyMixingNetwork(initial_seed=seed)
+        a.prng, b.prng = random.Random(42), random.Random(42)
+        return a, b
+
+    # Clones manage the same hosts, so the host_id context is the same on both.
+    a, b = clones()
+    same = all(a.next(context=b"host-1") == b.next(context=b"host-1") for _ in range(10))
+    logger.info(f"Same host_id context:      outputs identical = {same}")
+    # A per-instance tag (VIPPool.instance_tag, from the lease) separates them.
+    a, b = clones()
+    differ = all(a.next(context=b"host-1|tagA") != b.next(context=b"host-1|tagB") for _ in range(10))
+    logger.info(f"Distinct instance tags:    outputs differ = {differ}")
+    if same and differ:
+        logger.info("host_id alone cannot separate clones; the instance tag does.")
+    else:
+        logger.error("FAILURE: unexpected clone behaviour")
 
 def test_dead_personalization_integration():
     logger.info("\n=== 2. Integration Test: DEAD + Context ===")
@@ -73,42 +81,6 @@ def test_dead_personalization_integration():
         proc.terminate()
         proc.wait()
 
-def test_s4_mitigation_simulation():
-    """
-    Simulate S4 Mitigation by manually invoking EMN with mocked PRNG.
-    This proves the cryptography works as intended for clones.
-    """
-    logger.info("\n=== 3. Cryptographic Verification (S4 Mitigation) ===")
-    
-    import random
-    
-    class MockEMN(EntropyMixingNetwork):
-        def __init__(self):
-            super().__init__()
-            # Force deterministic PRNG
-            self.prng = random.Random(42) 
-            
-    # 1. Setup Clones
-    # Clone A and Clone B start with identical state AND identical PRNG seed.
-    clone_a = MockEMN()
-    clone_b = MockEMN() # Identical seed 42
-    
-    # 2. Execute with Context
-    # If context works, these MUST be different despite identical PRNG stream.
-    
-    out_a = clone_a.next(context=b"host-1")
-    out_b = clone_b.next(context=b"host-2")
-    
-    logger.info(f"Clone A (ctx=host-1): {out_a.hex()[:16]}...")
-    logger.info(f"Clone B (ctx=host-2): {out_b.hex()[:16]}...")
-    
-    if out_a != out_b:
-        logger.info("SUCCESS: Personalization caused divergence!")
-        logger.info("Even with identical state and PRNG stream, adding Context splits the timeline.")
-    else:
-        logger.error("FAILURE: Clones produced identical output despite context.")
-
 if __name__ == "__main__":
     test_personalization_internal()
     test_dead_personalization_integration()
-    test_s4_mitigation_simulation()

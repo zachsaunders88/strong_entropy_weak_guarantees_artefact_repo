@@ -1,0 +1,18 @@
+{
+  "cpu": "\t: AMD Ryzen 7 5800X 8-Core Processor",
+  "nproc": 8,
+  "kernel": "7.1.5+kali-amd64",
+  "virt": "oracle",
+  "governor": "n/a (no cpufreq driver in guest)",
+  "python": "3.14.8",
+  "dead": "dead_v11 (published v1.1 daemon)",
+  "ovs": "ovs-vsctl (Open vSwitch) 4.0.0",
+  "mininet": "2.3.0",
+  "note": "CLO-7 part A anchor; published reference results/clo7_dead_overhead_20260517T051509Z.json",
+  "hypervisor_mode": "VirtualBox with AMD-V (HM) since 2026-10-28; earlier anchor runs were under Hyper-V/NEM",
+  "guest_apic": "x2apic (VBoxManage --x2apic on)",
+  "host_power_plan": "High/Ultimate Performance (set by user)",
+  "kernel_preempt": "full (lazy), CONFIG_HZ=250",
+  "guest_cmdline": "default (no haltpoll, mitigations on)",
+  "cpuidle_driver": "none"
+}

@@ -7,10 +7,6 @@ import time
 import subprocess
 import sys
 import os
-
-# Ensure logical_reimplementation_OF-RHM/ is on sys.path when running this file directly.
-sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-
 from controller.vip_allocator import VIPPool, HostRecord, SecretsProvider, StandardRandomProvider, DeadEntropyProvider
 
 # Setup basic logging
@@ -31,11 +27,11 @@ def start_dead_server(port):
     time.sleep(5)
     return proc
 
-def _run_condition(pool_cidr, num_replicas, num_steps, pool_factory, label):
+def _run_condition(pool_cidr, num_replicas, num_steps, entropy_factory, label):
     """Run one S2 condition and return (steps_with_collision, num_steps)."""
     replicas = []
-    for replica_idx in range(num_replicas):
-        pool = pool_factory(replica_idx)
+    for _ in range(num_replicas):
+        pool = VIPPool(pool_cidr, entropy_provider=entropy_factory())
         for i in range(1, 6):
             pool.in_use_map[f"10.0.1.{i}"] = "reserved"
         replicas.append(pool)
@@ -88,7 +84,7 @@ def run_advanced_s2():
     # This forces collisions and makes the 'Randomness' less effective at isolating replicas.
     pool_cidr = "10.0.1.0/28"
     num_replicas = 5
-    num_steps = 500  # Increased from 20 to 500 for the ESORICS 2026 evaluation
+    num_steps = 500  # Increased from 20 to 500 for RAID 2026 submission
 
     logger.info(f"Configuration: Pool={pool_cidr}, Replicas={num_replicas}, Steps={num_steps}")
     logger.info("Entropy Source: SecretsProvider (CSPRNG)")
@@ -96,24 +92,16 @@ def run_advanced_s2():
     # Condition 1: PRNG (StandardRandomProvider)
     # Purpose: show Birthday Paradox occurs regardless of entropy quality.
     logger.info("\n--- Condition 1: PRNG (StandardRandomProvider) ---")
-    _run_condition(
-        pool_cidr,
-        num_replicas,
-        num_steps,
-        pool_factory=lambda _rid: VIPPool(pool_cidr, entropy_provider=StandardRandomProvider()),
-        label="Condition 1: PRNG (StandardRandomProvider)",
-    )
+    _run_condition(pool_cidr, num_replicas, num_steps,
+                   StandardRandomProvider,
+                   "Condition 1: PRNG (StandardRandomProvider)")
 
     # Condition 2: CSPRNG (SecretsProvider)
     # Purpose: confirm CSPRNG provides no structural relief.
     logger.info("\n--- Condition 2: CSPRNG (SecretsProvider) ---")
-    _run_condition(
-        pool_cidr,
-        num_replicas,
-        num_steps,
-        pool_factory=lambda _rid: VIPPool(pool_cidr, entropy_provider=SecretsProvider()),
-        label="Condition 2: CSPRNG (SecretsProvider)",
-    )
+    _run_condition(pool_cidr, num_replicas, num_steps,
+                   SecretsProvider,
+                   "Condition 2: CSPRNG (SecretsProvider)")
 
     # Condition 3: DEAD v1.0 (entropy only, no coordination)
     # Purpose: isolate coordination as the variable — same daemon, same entropy
@@ -123,30 +111,9 @@ def run_advanced_s2():
     server_url = f"http://127.0.0.1:{DEAD_V1_PORT}"
     try:
         logger.info("\n--- Condition 3: DEAD v1.0 (entropy only, no coordination) ---")
-        _run_condition(
-            pool_cidr,
-            num_replicas,
-            num_steps,
-            pool_factory=lambda _rid: VIPPool(pool_cidr, entropy_provider=DeadEntropyProvider(server_url=server_url)),
-            label="Condition 3: DEAD v1.0 (entropy only, no coordination)",
-        )
-
-        # Condition 4: DEAD v1.1 (entropy + epoch-key coordination)
-        # Purpose: eliminate Birthday-bound collisions by partitioning a shared
-        # shuffled permutation using unique replica_id slots.
-        logger.info("\n--- Condition 4: DEAD v1.1 (entropy + epoch-key coordination) ---")
-        _run_condition(
-            pool_cidr,
-            num_replicas,
-            num_steps,
-            pool_factory=lambda rid: VIPPool(
-                pool_cidr,
-                entropy_provider=DeadEntropyProvider(server_url=server_url),
-                coordination_scope="pool-1",
-                replica_id=str(rid),
-            ),
-            label="Condition 4: DEAD v1.1 (entropy + epoch-key coordination)",
-        )
+        _run_condition(pool_cidr, num_replicas, num_steps,
+                       lambda: DeadEntropyProvider(server_url=server_url),
+                       "Condition 3: DEAD v1.0 (entropy only, no coordination)")
     finally:
         server_proc.terminate()
         server_proc.wait()

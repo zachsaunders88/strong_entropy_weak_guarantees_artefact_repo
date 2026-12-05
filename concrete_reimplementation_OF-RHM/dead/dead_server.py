@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""Wrapper entry-point for the DEAD entropy service."""
+"""Wrapper entry-point for the DEAD v2.0 entropy service."""
 
-from .server import serve_forever
+from shared.v2.dead.server import serve_forever
 
 
 def main():

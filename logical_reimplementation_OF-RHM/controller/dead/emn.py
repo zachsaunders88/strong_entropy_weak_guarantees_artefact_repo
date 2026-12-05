@@ -3,12 +3,9 @@ import threading
 import time
 import hmac
 import hashlib
-import logging
 import random
 from cryptography.hazmat.primitives.kdf.hkdf import HKDF
 from cryptography.hazmat.primitives import hashes
-
-logger = logging.getLogger(__name__)
 
 class EMNError (Exception):
     pass
@@ -37,6 +34,9 @@ class EntropyMixingNetwork:
             initial_seed = os.urandom(self.STATE_LEN)
         if len(initial_seed) != self.STATE_LEN:
             raise EMNError("Initial seed must be 32 bytes")
+        # Every state read-modify-write holds this lock, so a reseed from the
+        # Reseeder thread can't be lost to, or read as zeros by, a concurrent next().
+        self._lock = threading.RLock()
         # Internal state stored as multiple bytearray for zeroization
         self._state = bytearray(self._hkdf_derive(initial_seed, salt=None, info=b"EMN-seed"))
         self.counter = 0
@@ -68,13 +68,13 @@ class EntropyMixingNetwork:
         if not isinstance(entropy, (bytes, bytearray)) or len(entropy) == 0:
             raise EMNError("entropy must be non-empty bytes")
 
-        # derive new state using HKDF with salt = old_state
-        old_state = bytes(self._state) # bytes for salt
-        new_state = self._hkdf_derive(entropy, salt=old_state, info=b"EMN-mix")
-        logger.debug("EMN state updated")
-        # overwrite in-place
-        self._zeroize_state()
-        self._state = bytearray(new_state)
+        with self._lock:
+            # derive new state using HKDF with salt = old_state
+            old_state = bytes(self._state) # bytes for salt
+            new_state = self._hkdf_derive(entropy, salt=old_state, info=b"EMN-mix")
+            #overwrite in-place
+            self._zeroize_state()
+            self._state = bytearray(new_state)
 
     def reseed_from_os(self):
         """Reseed with fresh OS entropy"""
@@ -93,7 +93,6 @@ class EntropyMixingNetwork:
             3. O = HMAC(state, IKM)
             4. Update state: state <- HKDF(ikm=IKM, salt=old_state, info='EMN-update')
         """
-        self.counter += 1
         R = self._get_prng_bytes(self.STATE_LEN)
 
         # Mix Context (Personalization) if provided
@@ -104,16 +103,18 @@ class EntropyMixingNetwork:
             # We mix context into the IKM used for both output and next state
             ikm = R + context
 
-        state_bytes = self.get_state_bytes()
-        if self.paper_mode_xor:
-            # Simple XOR logic doesn't support context cleanly, keeping it simple
-            O = bytes(a ^ b for a, b in zip(state_bytes, R))
-        else:
-            O = self._whiten(state_bytes, ikm)
+        with self._lock:
+            self.counter += 1
+            state_bytes = self.get_state_bytes()
+            if self.paper_mode_xor:
+                # Simple XOR logic doesn't support context cleanly, keeping it simple
+                O = bytes(a ^ b for a, b in zip(state_bytes, R))
+            else:
+                O = self._whiten(state_bytes, ikm)
 
-        new_state = self._hkdf_derive(ikm, salt=state_bytes, info=b"EMN-update")
-        self._zeroize_state()
-        self._state = bytearray(new_state)
+            new_state = self._hkdf_derive(ikm, salt=state_bytes, info=b"EMN-update")
+            self._zeroize_state()
+            self._state = bytearray(new_state)
 
         return O
 
@@ -122,10 +123,12 @@ class EntropyMixingNetwork:
 
     def get_state_bytes(self) -> bytes:
         """Return a copy of the state"""
-        return bytes(self._state)
+        with self._lock:
+            return bytes(self._state)
 
     def _zeroize_state(self):
         """Attempt to overwrite state bytes in memory"""
-        for i in range(len(self._state)):
-            self._state[i] = 0
+        with self._lock:
+            for i in range(len(self._state)):
+                self._state[i] = 0
         # leave the bytearray length intact; not guaranteed to remove all copies

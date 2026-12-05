@@ -1,0 +1,20 @@
+{
+  "logical_commit": "b674fd82cc112dd4e2b5b4f6fb8c3699713774fd",
+  "files": {
+    "config.py": "2829518dee06ae440d9fbef3de382278cdffc4e00c6709e0a7b046330bb35dcc",
+    "dead/__init__.py": "8cb1e9f1c9c6422f0d793334ed7786174a296eec06138394b58c517e89a74a0c",
+    "dead/dead_server.py": "4bc32284c09b1f76c41eb563e6b8447b14832e759b2c2a15baa1da3babccc7d6",
+    "dead/emn.py": "6aa3e9787ed66032b0643a4d872b72fd0c7f822d8cdbce50289c1ea7109d56e7",
+    "dead/epoch.py": "7d8d02e99baaa1809c2223eeff060162212d5cbd31efabf9b7204082934e1d51",
+    "dead/leases.py": "80645d12951280fbed1f0458da6e15ac5f36aab58f34631cd9eb1ed4b0c665eb",
+    "dead/reseeder.py": "1c538755bbbbec06689dfcd8e902a95556ec67d1698003f1c9107bbb540e4e94",
+    "dead/server.py": "8dab676d6979761914718a7d4aed2fe30e0536666ee1d9a9d3882e9e704cc55c",
+    "health.py": "61172cc1172cdc5cedbab79267554904e719983c7e508ea19ae94d094e5a4018",
+    "lanes.py": "736dffd65ae8e6250d880ad89d18c44ef7edfe51358b4d25ce5090d24c8d88b4",
+    "logger.py": "f0b6d0822457d2a8c1e27f17a7157dac8cb0fcf22a360a3f460c3a69ebeb6a78",
+    "membership.py": "132c214f86c3ca8a4af9ac0ba321c2227233fbbc942fadf042abe5142799d287",
+    "mutation.py": "3a306547123ab88cd1779cc3190eee26a540baef0c86eb651eb89955c7f3bf32",
+    "vip_allocator.py": "bfcd3f8ffafbe5b2e3c3d0a85ad946d5a98c88f13fee286fa2597d5b304e28f1",
+    "wiring.py": "0b37df889284846d8c5ad00d49ebeaba6953409c8286a5565c479f27d73a2c5a"
+  }
+}

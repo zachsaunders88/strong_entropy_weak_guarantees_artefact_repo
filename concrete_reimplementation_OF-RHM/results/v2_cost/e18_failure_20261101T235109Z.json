@@ -1,0 +1,1861 @@
+{
+  "experiment": "e18_failure",
+  "reproducibility": {
+    "python_version": "3.14.8 (main, Oct  1 2026, 19:55:55) [GCC 16.2.0]",
+    "platform": "Linux-7.1.5+kali-amd64-x86_64-with-glibc2.43",
+    "machine": "x86_64",
+    "scipy_version": "1.16.3"
+  },
+  "hardware": {
+    "cpu_model": "AMD Ryzen 7 5800X 8-Core Processor",
+    "logical_cpus": 8,
+    "governor": null,
+    "mem_gb": 11.7,
+    "kernel": "7.1.5+kali-amd64",
+    "virtualisation": "oracle",
+    "ovs_version": [
+      "ovs-vsctl (Open vSwitch) 4.0.0"
+    ],
+    "os_ken_version": "4.2.2"
+  },
+  "k": 5,
+  "m": 8,
+  "interval_s": 10,
+  "hold": 20,
+  "runs": 10,
+  "cells": [
+    {
+      "config": "B3",
+      "scenario": "one_drop",
+      "runs": [
+        {
+          "scenario": "one_drop",
+          "config": "B3",
+          "signal_s": 1.07611083984375,
+          "withdraw_s": 31.498735904693604,
+          "unserved_host_s": 1380.0,
+          "unserved_frac": 0.13265276776142634,
+          "dup_samples": 0,
+          "samples": 519,
+          "probe_fail_frac": 0.6609195402298851,
+          "failed_mutations": 94,
+          "recovery_s": 45.558226108551025
+        },
+        {
+          "scenario": "one_drop",
+          "config": "B3",
+          "signal_s": 1.6898555755615234,
+          "withdraw_s": 36.982691049575806,
+          "unserved_host_s": 1241.5,
+          "unserved_frac": 0.11935962033542172,
+          "dup_samples": 0,
+          "samples": 519,
+          "probe_fail_frac": 0.5985576923076923,
+          "failed_mutations": 97,
+          "recovery_s": 1.2948791980743408
+        },
+        {
+          "scenario": "one_drop",
+          "config": "B3",
+          "signal_s": 1.1493923664093018,
+          "withdraw_s": 45.60763883590698,
+          "unserved_host_s": 1274.5,
+          "unserved_frac": 0.12253810088897207,
+          "dup_samples": 8,
+          "samples": 519,
+          "probe_fail_frac": 0.6153846153846154,
+          "failed_mutations": 92,
+          "recovery_s": 1.4831154346466064
+        },
+        {
+          "scenario": "one_drop",
+          "config": "B3",
+          "signal_s": 1.5654985904693604,
+          "withdraw_s": 39.173611879348755,
+          "unserved_host_s": 1325.0,
+          "unserved_frac": 0.12738988397570533,
+          "dup_samples": 17,
+          "samples": 519,
+          "probe_fail_frac": 0.6389423076923076,
+          "failed_mutations": 95,
+          "recovery_s": 45.665610551834106
+        },
+        {
+          "scenario": "one_drop",
+          "config": "B3",
+          "signal_s": 1.1333668231964111,
+          "withdraw_s": 30.867132902145386,
+          "unserved_host_s": 1282.0,
+          "unserved_frac": 0.12323426098845036,
+          "dup_samples": 20,
+          "samples": 515,
+          "probe_fail_frac": 0.6503362151777138,
+          "failed_mutations": 96,
+          "recovery_s": 48.30341029167175
+        },
+        {
+          "scenario": "one_drop",
+          "config": "B3",
+          "signal_s": 1.3757188320159912,
+          "withdraw_s": 37.74427270889282,
+          "unserved_host_s": 1339.0,
+          "unserved_frac": 0.12873074479020746,
+          "dup_samples": 21,
+          "samples": 519,
+          "probe_fail_frac": 0.6471153846153846,
+          "failed_mutations": 96,
+          "recovery_s": 2.0466766357421875
+        },
+        {
+          "scenario": "one_drop",
+          "config": "B3",
+          "signal_s": 1.15938138961792,
+          "withdraw_s": 46.77904272079468,
+          "unserved_host_s": 1270.5,
+          "unserved_frac": 0.12215171826436784,
+          "dup_samples": 20,
+          "samples": 519,
+          "probe_fail_frac": 0.6139423076923077,
+          "failed_mutations": 94,
+          "recovery_s": 54.931373834609985
+        },
+        {
+          "scenario": "one_drop",
+          "config": "B3",
+          "signal_s": 0.9079470634460449,
+          "withdraw_s": 44.478288888931274,
+          "unserved_host_s": 1286.5,
+          "unserved_frac": 0.12368672830572093,
+          "dup_samples": 6,
+          "samples": 519,
+          "probe_fail_frac": 0.6211538461538462,
+          "failed_mutations": 96,
+          "recovery_s": 34.48575806617737
+        },
+        {
+          "scenario": "one_drop",
+          "config": "B3",
+          "signal_s": 0.7305154800415039,
+          "withdraw_s": 41.48950266838074,
+          "unserved_host_s": 1301.0,
+          "unserved_frac": 0.12506154961565163,
+          "dup_samples": 0,
+          "samples": 517,
+          "probe_fail_frac": 0.6264423076923077,
+          "failed_mutations": 93,
+          "recovery_s": 36.02703666687012
+        },
+        {
+          "scenario": "one_drop",
+          "config": "B3",
+          "signal_s": 0.8730895519256592,
+          "withdraw_s": 34.30540871620178,
+          "unserved_host_s": 1362.0,
+          "unserved_frac": 0.13093302641680676,
+          "dup_samples": 0,
+          "samples": 519,
+          "probe_fail_frac": 0.6567307692307692,
+          "failed_mutations": 95,
+          "recovery_s": 1.5128624439239502
+        }
+      ],
+      "signal_s": {
+        "mean": 1.1660876512527465,
+        "lo": 0.9489271531941876,
+        "hi": 1.3832481493113054,
+        "n": 10
+      },
+      "withdraw_s": {
+        "mean": 38.89263262748718,
+        "lo": 34.829442849987714,
+        "hi": 42.95582240498665,
+        "n": 10
+      },
+      "unserved_frac": {
+        "mean": 0.12557384013427303,
+        "lo": 0.12254902576699156,
+        "hi": 0.1285986545015545,
+        "n": 10
+      },
+      "probe_fail_frac": {
+        "mean": 0.632952498617683,
+        "lo": 0.6180224766829734,
+        "hi": 0.6478825205523926,
+        "n": 10
+      },
+      "failed_mutations": {
+        "mean": 94.8,
+        "lo": 93.69185084036489,
+        "hi": 95.9081491596351,
+        "n": 10
+      },
+      "recovery_s": {
+        "mean": 27.130894923210143,
+        "lo": 10.87473623545766,
+        "hi": 43.387053610962624,
+        "n": 10
+      },
+      "dup_samples": {
+        "mean": 9.2,
+        "lo": 2.5255027335386515,
+        "hi": 15.874497266461347,
+        "n": 10
+      }
+    },
+    {
+      "config": "B3",
+      "scenario": "all_drop",
+      "runs": [
+        {
+          "scenario": "all_drop",
+          "config": "B3",
+          "signal_s": 0.9989173412322998,
+          "withdraw_s": 34.83882474899292,
+          "unserved_host_s": 6357.0,
+          "unserved_frac": 0.6111913485128783,
+          "dup_samples": 0,
+          "samples": 519,
+          "probe_fail_frac": 0.6141346153846153,
+          "failed_mutations": 476,
+          "recovery_s": 1.7782890796661377
+        },
+        {
+          "scenario": "all_drop",
+          "config": "B3",
+          "signal_s": 0.7582378387451172,
+          "withdraw_s": 13.394861459732056,
+          "unserved_host_s": 6455.0,
+          "unserved_frac": 0.620566646906592,
+          "dup_samples": 0,
+          "samples": 518,
+          "probe_fail_frac": 0.6231730769230769,
+          "failed_mutations": 470,
+          "recovery_s": 54.16513252258301
+        },
+        {
+          "scenario": "all_drop",
+          "config": "B3",
+          "signal_s": 1.0443437099456787,
+          "withdraw_s": 15.557098865509033,
+          "unserved_host_s": 6669.5,
+          "unserved_frac": 0.6412685243982882,
+          "dup_samples": 0,
+          "samples": 519,
+          "probe_fail_frac": 0.6429807692307692,
+          "failed_mutations": 471,
+          "recovery_s": 12.208830118179321
+        },
+        {
+          "scenario": "all_drop",
+          "config": "B3",
+          "signal_s": 0.8979465961456299,
+          "withdraw_s": 30.994991540908813,
+          "unserved_host_s": 6538.5,
+          "unserved_frac": 0.6286027854155988,
+          "dup_samples": 0,
+          "samples": 519,
+          "probe_fail_frac": 0.6304807692307692,
+          "failed_mutations": 479,
+          "recovery_s": 34.28608441352844
+        },
+        {
+          "scenario": "all_drop",
+          "config": "B3",
+          "signal_s": 0.8467438220977783,
+          "withdraw_s": 31.486377239227295,
+          "unserved_host_s": 6445.0,
+          "unserved_frac": 0.6196774542395334,
+          "dup_samples": 0,
+          "samples": 519,
+          "probe_fail_frac": 0.6211538461538462,
+          "failed_mutations": 479,
+          "recovery_s": 55.957881689071655
+        },
+        {
+          "scenario": "all_drop",
+          "config": "B3",
+          "signal_s": 0.6390097141265869,
+          "withdraw_s": 29.53450107574463,
+          "unserved_host_s": 6528.0,
+          "unserved_frac": 0.6276217401834169,
+          "dup_samples": 0,
+          "samples": 519,
+          "probe_fail_frac": 0.6293269230769231,
+          "failed_mutations": 477,
+          "recovery_s": 33.1966290473938
+        },
+        {
+          "scenario": "all_drop",
+          "config": "B3",
+          "signal_s": 0.6656234264373779,
+          "withdraw_s": 35.90598654747009,
+          "unserved_host_s": 6518.0,
+          "unserved_frac": 0.6266721716648389,
+          "dup_samples": 0,
+          "samples": 518,
+          "probe_fail_frac": 0.6295192307692308,
+          "failed_mutations": 475,
+          "recovery_s": 58.883740186691284
+        },
+        {
+          "scenario": "all_drop",
+          "config": "B3",
+          "signal_s": 1.1207292079925537,
+          "withdraw_s": 21.806628942489624,
+          "unserved_host_s": 6566.5,
+          "unserved_frac": 0.631341944063922,
+          "dup_samples": 0,
+          "samples": 519,
+          "probe_fail_frac": 0.6343269230769231,
+          "failed_mutations": 479,
+          "recovery_s": 1.8551602363586426
+        },
+        {
+          "scenario": "all_drop",
+          "config": "B3",
+          "signal_s": 0.6014094352722168,
+          "withdraw_s": 18.106945037841797,
+          "unserved_host_s": 6833.0,
+          "unserved_frac": 0.6568626640676225,
+          "dup_samples": 0,
+          "samples": 519,
+          "probe_fail_frac": 0.6584615384615384,
+          "failed_mutations": 475,
+          "recovery_s": 11.548220157623291
+        },
+        {
+          "scenario": "all_drop",
+          "config": "B3",
+          "signal_s": 0.8126449584960938,
+          "withdraw_s": 31.672625064849854,
+          "unserved_host_s": 6474.0,
+          "unserved_frac": 0.6224358459925159,
+          "dup_samples": 0,
+          "samples": 517,
+          "probe_fail_frac": 0.6256730769230769,
+          "failed_mutations": 475,
+          "recovery_s": 25.270079612731934
+        }
+      ],
+      "signal_s": {
+        "mean": 0.8385606050491333,
+        "lo": 0.7114125002580636,
+        "hi": 0.9657087098402031,
+        "n": 10
+      },
+      "withdraw_s": {
+        "mean": 26.32988405227661,
+        "lo": 20.3798962678285,
+        "hi": 32.27987183672472,
+        "n": 10
+      },
+      "unserved_frac": {
+        "mean": 0.6286241125445207,
+        "lo": 0.6195239223270417,
+        "hi": 0.6377243027619997,
+        "n": 10
+      },
+      "probe_fail_frac": {
+        "mean": 0.6309230769230769,
+        "lo": 0.6220496455687473,
+        "hi": 0.6397965082774065,
+        "n": 10
+      },
+      "failed_mutations": {
+        "mean": 475.6,
+        "lo": 473.33297890614136,
+        "hi": 477.8670210938587,
+        "n": 10
+      },
+      "recovery_s": {
+        "mean": 28.915004706382753,
+        "lo": 13.140691221490986,
+        "hi": 44.68931819127452,
+        "n": 10
+      },
+      "dup_samples": {
+        "mean": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "n": 10
+      }
+    },
+    {
+      "config": "B3",
+      "scenario": "degraded",
+      "runs": [
+        {
+          "scenario": "degraded",
+          "config": "B3",
+          "signal_s": 2.2919821739196777,
+          "withdraw_s": null,
+          "unserved_host_s": 131.5,
+          "unserved_frac": 0.012643919598584737,
+          "dup_samples": 0,
+          "samples": 519,
+          "probe_fail_frac": 0.013076923076923076,
+          "failed_mutations": 16,
+          "recovery_s": 30.49119210243225
+        },
+        {
+          "scenario": "degraded",
+          "config": "B3",
+          "signal_s": 2.4479784965515137,
+          "withdraw_s": null,
+          "unserved_host_s": 136.5,
+          "unserved_frac": 0.01312422244100599,
+          "dup_samples": 0,
+          "samples": 519,
+          "probe_fail_frac": 0.012211538461538461,
+          "failed_mutations": 12,
+          "recovery_s": 42.934624910354614
+        },
+        {
+          "scenario": "degraded",
+          "config": "B3",
+          "signal_s": 2.5390191078186035,
+          "withdraw_s": null,
+          "unserved_host_s": 130.5,
+          "unserved_frac": 0.012547749076426548,
+          "dup_samples": 0,
+          "samples": 519,
+          "probe_fail_frac": 0.014807692307692308,
+          "failed_mutations": 11,
+          "recovery_s": 54.33838248252869
+        },
+        {
+          "scenario": "degraded",
+          "config": "B3",
+          "signal_s": 2.406419038772583,
+          "withdraw_s": null,
+          "unserved_host_s": 136.0,
+          "unserved_frac": 0.013076545452549465,
+          "dup_samples": 0,
+          "samples": 519,
+          "probe_fail_frac": 0.012403846153846154,
+          "failed_mutations": 16,
+          "recovery_s": 20.844651222229004
+        },
+        {
+          "scenario": "degraded",
+          "config": "B3",
+          "signal_s": 7.050422430038452,
+          "withdraw_s": null,
+          "unserved_host_s": 130.0,
+          "unserved_frac": 0.012499657110762166,
+          "dup_samples": 0,
+          "samples": 518,
+          "probe_fail_frac": 0.013173076923076923,
+          "failed_mutations": 10,
+          "recovery_s": 0.16846299171447754
+        },
+        {
+          "scenario": "degraded",
+          "config": "B3",
+          "signal_s": 3.1942543983459473,
+          "withdraw_s": null,
+          "unserved_host_s": 130.5,
+          "unserved_frac": 0.012547721301205107,
+          "dup_samples": 0,
+          "samples": 518,
+          "probe_fail_frac": 0.014903846153846155,
+          "failed_mutations": 13,
+          "recovery_s": 58.04195427894592
+        },
+        {
+          "scenario": "degraded",
+          "config": "B3",
+          "signal_s": 1.6759700775146484,
+          "withdraw_s": null,
+          "unserved_host_s": 131.5,
+          "unserved_frac": 0.012643587203907495,
+          "dup_samples": 0,
+          "samples": 518,
+          "probe_fail_frac": 0.012788461538461538,
+          "failed_mutations": 15,
+          "recovery_s": 57.90285325050354
+        },
+        {
+          "scenario": "degraded",
+          "config": "B3",
+          "signal_s": 3.288221836090088,
+          "withdraw_s": null,
+          "unserved_host_s": 127.0,
+          "unserved_frac": 0.012211149805510411,
+          "dup_samples": 0,
+          "samples": 519,
+          "probe_fail_frac": 0.012211538461538461,
+          "failed_mutations": 13,
+          "recovery_s": 59.41553449630737
+        },
+        {
+          "scenario": "degraded",
+          "config": "B3",
+          "signal_s": 4.527934789657593,
+          "withdraw_s": null,
+          "unserved_host_s": 149.0,
+          "unserved_frac": 0.014326580098934685,
+          "dup_samples": 0,
+          "samples": 518,
+          "probe_fail_frac": 0.015578421002019425,
+          "failed_mutations": 22,
+          "recovery_s": 39.10720920562744
+        },
+        {
+          "scenario": "degraded",
+          "config": "B3",
+          "signal_s": 2.0966949462890625,
+          "withdraw_s": null,
+          "unserved_host_s": 129.0,
+          "unserved_frac": 0.01240339170059902,
+          "dup_samples": 0,
+          "samples": 518,
+          "probe_fail_frac": 0.01375,
+          "failed_mutations": 10,
+          "recovery_s": 52.33905291557312
+        }
+      ],
+      "signal_s": {
+        "mean": 3.1518897294998167,
+        "lo": 2.0191196604737085,
+        "hi": 4.284659798525925,
+        "n": 10
+      },
+      "withdraw_s": {
+        "mean": null,
+        "lo": null,
+        "hi": null,
+        "n": 0
+      },
+      "unserved_frac": {
+        "mean": 0.012802452378948562,
+        "lo": 0.012370473288838628,
+        "hi": 0.013234431469058497,
+        "n": 10
+      },
+      "probe_fail_frac": {
+        "mean": 0.01349053440789425,
+        "lo": 0.01261848979653918,
+        "hi": 0.01436257901924932,
+        "n": 10
+      },
+      "failed_mutations": {
+        "mean": 13.8,
+        "lo": 11.19242423695878,
+        "hi": 16.40757576304122,
+        "n": 10
+      },
+      "recovery_s": {
+        "mean": 41.558391785621644,
+        "lo": 27.635198194862145,
+        "hi": 55.48158537638115,
+        "n": 10
+      },
+      "dup_samples": {
+        "mean": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "n": 10
+      }
+    },
+    {
+      "config": "B3",
+      "scenario": "restart",
+      "runs": [
+        {
+          "scenario": "restart",
+          "config": "B3",
+          "signal_s": 0.21177053451538086,
+          "withdraw_s": 4.579467058181763,
+          "unserved_host_s": 1.5,
+          "unserved_frac": 0.0001409382317543335,
+          "dup_samples": 0,
+          "samples": 531,
+          "probe_fail_frac": 0.0006554307116104869,
+          "failed_mutations": 89,
+          "recovery_s": 214.92170763015747
+        },
+        {
+          "scenario": "restart",
+          "config": "B3",
+          "signal_s": 0.27439069747924805,
+          "withdraw_s": null,
+          "unserved_host_s": 0.0,
+          "unserved_frac": 0.0,
+          "dup_samples": 0,
+          "samples": 531,
+          "probe_fail_frac": 0.00046992481203007516,
+          "failed_mutations": 50,
+          "recovery_s": 254.6637191772461
+        },
+        {
+          "scenario": "restart",
+          "config": "B3",
+          "signal_s": 0.2598841190338135,
+          "withdraw_s": null,
+          "unserved_host_s": 0.0,
+          "unserved_frac": 0.0,
+          "dup_samples": 0,
+          "samples": 531,
+          "probe_fail_frac": 0.00018747656542932134,
+          "failed_mutations": 91,
+          "recovery_s": 216.39976906776428
+        },
+        {
+          "scenario": "restart",
+          "config": "B3",
+          "signal_s": 0.31055140495300293,
+          "withdraw_s": null,
+          "unserved_host_s": 3.0,
+          "unserved_frac": 0.00028187535065198353,
+          "dup_samples": 0,
+          "samples": 525,
+          "probe_fail_frac": 0.0640435721664006,
+          "failed_mutations": 79,
+          "recovery_s": 243.83512663841248
+        },
+        {
+          "scenario": "restart",
+          "config": "B3",
+          "signal_s": 0.36278820037841797,
+          "withdraw_s": null,
+          "unserved_host_s": 0.0,
+          "unserved_frac": 0.0,
+          "dup_samples": 0,
+          "samples": 531,
+          "probe_fail_frac": 0.00056216621381055,
+          "failed_mutations": 53,
+          "recovery_s": 256.71033477783203
+        },
+        {
+          "scenario": "restart",
+          "config": "B3",
+          "signal_s": 0.3369779586791992,
+          "withdraw_s": null,
+          "unserved_host_s": 0.5,
+          "unserved_frac": 4.693467151766771e-05,
+          "dup_samples": 0,
+          "samples": 531,
+          "probe_fail_frac": 0.0003745318352059925,
+          "failed_mutations": 50,
+          "recovery_s": 254.16591501235962
+        },
+        {
+          "scenario": "restart",
+          "config": "B3",
+          "signal_s": 0.32750606536865234,
+          "withdraw_s": null,
+          "unserved_host_s": 0.0,
+          "unserved_frac": 0.0,
+          "dup_samples": 0,
+          "samples": 531,
+          "probe_fail_frac": 0.0005617977528089888,
+          "failed_mutations": 69,
+          "recovery_s": 252.28792142868042
+        },
+        {
+          "scenario": "restart",
+          "config": "B3",
+          "signal_s": 0.43909287452697754,
+          "withdraw_s": null,
+          "unserved_host_s": 0.0,
+          "unserved_frac": 0.0,
+          "dup_samples": 0,
+          "samples": 530,
+          "probe_fail_frac": 0.0008426966292134832,
+          "failed_mutations": 94,
+          "recovery_s": 239.61421275138855
+        },
+        {
+          "scenario": "restart",
+          "config": "B3",
+          "signal_s": 0.2735424041748047,
+          "withdraw_s": null,
+          "unserved_host_s": 0.0,
+          "unserved_frac": 0.0,
+          "dup_samples": 0,
+          "samples": 531,
+          "probe_fail_frac": 0.0003745318352059925,
+          "failed_mutations": 90,
+          "recovery_s": 221.75773000717163
+        },
+        {
+          "scenario": "restart",
+          "config": "B3",
+          "signal_s": 0.1462090015411377,
+          "withdraw_s": null,
+          "unserved_host_s": 0.0,
+          "unserved_frac": 0.0,
+          "dup_samples": 0,
+          "samples": 531,
+          "probe_fail_frac": 0.00018726591760299626,
+          "failed_mutations": 61,
+          "recovery_s": 193.71560072898865
+        }
+      ],
+      "signal_s": {
+        "mean": 0.29427132606506345,
+        "lo": 0.23606295168015687,
+        "hi": 0.35247970044997007,
+        "n": 10
+      },
+      "withdraw_s": {
+        "mean": 4.579467058181763,
+        "lo": 4.579467058181763,
+        "hi": 4.579467058181763,
+        "n": 1
+      },
+      "unserved_frac": {
+        "mean": 4.697482539239847e-05,
+        "lo": -2.023437616318019e-05,
+        "hi": 0.00011418402694797714,
+        "n": 10
+      },
+      "probe_fail_frac": {
+        "mean": 0.006825939443931848,
+        "lo": -0.007555486648989178,
+        "hi": 0.021207365536852874,
+        "n": 10
+      },
+      "failed_mutations": {
+        "mean": 72.6,
+        "lo": 59.62243551971326,
+        "hi": 85.57756448028672,
+        "n": 10
+      },
+      "recovery_s": {
+        "mean": 234.8072037220001,
+        "lo": 219.25934803457787,
+        "hi": 250.35505940942235,
+        "n": 10
+      },
+      "dup_samples": {
+        "mean": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "n": 10
+      }
+    },
+    {
+      "config": "B4",
+      "scenario": "one_drop",
+      "runs": [
+        {
+          "scenario": "one_drop",
+          "config": "B4",
+          "signal_s": 1.2904987335205078,
+          "withdraw_s": 33.83053207397461,
+          "unserved_host_s": 1358.0,
+          "unserved_frac": 0.13056229915747927,
+          "dup_samples": 0,
+          "samples": 519,
+          "probe_fail_frac": 0.6572115384615385,
+          "failed_mutations": 351,
+          "recovery_s": 0.5521261692047119
+        },
+        {
+          "scenario": "one_drop",
+          "config": "B4",
+          "signal_s": 0.8939254283905029,
+          "withdraw_s": 21.860936641693115,
+          "unserved_host_s": 1356.0,
+          "unserved_frac": 0.1303768255501322,
+          "dup_samples": 13,
+          "samples": 518,
+          "probe_fail_frac": 0.6543269230769231,
+          "failed_mutations": 339,
+          "recovery_s": 11.362175941467285
+        },
+        {
+          "scenario": "one_drop",
+          "config": "B4",
+          "signal_s": 0.7310600280761719,
+          "withdraw_s": 33.086575746536255,
+          "unserved_host_s": 1363.5,
+          "unserved_frac": 0.13109695421149045,
+          "dup_samples": 4,
+          "samples": 518,
+          "probe_fail_frac": 0.65625,
+          "failed_mutations": 358,
+          "recovery_s": 45.97466826438904
+        },
+        {
+          "scenario": "one_drop",
+          "config": "B4",
+          "signal_s": 1.0242114067077637,
+          "withdraw_s": 13.876687049865723,
+          "unserved_host_s": 1286.5,
+          "unserved_frac": 0.12369188555074488,
+          "dup_samples": 0,
+          "samples": 518,
+          "probe_fail_frac": 0.6211538461538462,
+          "failed_mutations": 374,
+          "recovery_s": 1.7764978408813477
+        },
+        {
+          "scenario": "one_drop",
+          "config": "B4",
+          "signal_s": 0.9436235427856445,
+          "withdraw_s": 17.647616624832153,
+          "unserved_host_s": 1373.5,
+          "unserved_frac": 0.1320588761739433,
+          "dup_samples": 0,
+          "samples": 518,
+          "probe_fail_frac": 0.6610576923076923,
+          "failed_mutations": 360,
+          "recovery_s": 35.91816473007202
+        },
+        {
+          "scenario": "one_drop",
+          "config": "B4",
+          "signal_s": 1.5524721145629883,
+          "withdraw_s": 32.960476875305176,
+          "unserved_host_s": 1286.5,
+          "unserved_frac": 0.12368690147711182,
+          "dup_samples": 18,
+          "samples": 518,
+          "probe_fail_frac": 0.6206730769230769,
+          "failed_mutations": 363,
+          "recovery_s": 35.716389417648315
+        },
+        {
+          "scenario": "one_drop",
+          "config": "B4",
+          "signal_s": 1.2013442516326904,
+          "withdraw_s": 46.595884799957275,
+          "unserved_host_s": 1266.0,
+          "unserved_frac": 0.12172153540990915,
+          "dup_samples": 20,
+          "samples": 518,
+          "probe_fail_frac": 0.6110576923076924,
+          "failed_mutations": 323,
+          "recovery_s": 1.07680082321167
+        },
+        {
+          "scenario": "one_drop",
+          "config": "B4",
+          "signal_s": 0.7107315063476562,
+          "withdraw_s": 21.2041118144989,
+          "unserved_host_s": 1343.5,
+          "unserved_frac": 0.1291708349755771,
+          "dup_samples": 7,
+          "samples": 519,
+          "probe_fail_frac": 0.6485576923076923,
+          "failed_mutations": 345,
+          "recovery_s": 0.3059580326080322
+        },
+        {
+          "scenario": "one_drop",
+          "config": "B4",
+          "signal_s": 0.7200617790222168,
+          "withdraw_s": 41.374131202697754,
+          "unserved_host_s": 1316.0,
+          "unserved_frac": 0.12652602855728756,
+          "dup_samples": 0,
+          "samples": 519,
+          "probe_fail_frac": 0.6331730769230769,
+          "failed_mutations": 338,
+          "recovery_s": 1.7409555912017822
+        },
+        {
+          "scenario": "one_drop",
+          "config": "B4",
+          "signal_s": 1.2525289058685303,
+          "withdraw_s": 32.42396068572998,
+          "unserved_host_s": 1371.5,
+          "unserved_frac": 0.13186525447535108,
+          "dup_samples": 0,
+          "samples": 518,
+          "probe_fail_frac": 0.6600961538461538,
+          "failed_mutations": 358,
+          "recovery_s": 1.1891148090362549
+        }
+      ],
+      "signal_s": {
+        "mean": 1.0320457696914673,
+        "lo": 0.8279020717346831,
+        "hi": 1.2361894676482514,
+        "n": 10
+      },
+      "withdraw_s": {
+        "mean": 29.486091351509096,
+        "lo": 21.95685196221941,
+        "hi": 37.01533074079878,
+        "n": 10
+      },
+      "unserved_frac": {
+        "mean": 0.12807573955390267,
+        "lo": 0.12532298542664255,
+        "hi": 0.13082849368116278,
+        "n": 10
+      },
+      "probe_fail_frac": {
+        "mean": 0.6423557692307693,
+        "lo": 0.6287763334338556,
+        "hi": 0.655935205027683,
+        "n": 10
+      },
+      "failed_mutations": {
+        "mean": 350.9,
+        "lo": 340.27715947403897,
+        "hi": 361.522840525961,
+        "n": 10
+      },
+      "recovery_s": {
+        "mean": 13.561285161972046,
+        "lo": 0.5482445759573285,
+        "hi": 26.574325747986762,
+        "n": 10
+      },
+      "dup_samples": {
+        "mean": 6.2,
+        "lo": 0.48947657740553563,
+        "hi": 11.910523422594466,
+        "n": 10
+      }
+    },
+    {
+      "config": "B4",
+      "scenario": "all_drop",
+      "runs": [
+        {
+          "scenario": "all_drop",
+          "config": "B4",
+          "signal_s": 0.6246511936187744,
+          "withdraw_s": 26.93474531173706,
+          "unserved_host_s": 6346.0,
+          "unserved_frac": 0.6101124277186349,
+          "dup_samples": 0,
+          "samples": 519,
+          "probe_fail_frac": 0.6124038461538461,
+          "failed_mutations": 1769,
+          "recovery_s": 46.64189100265503
+        },
+        {
+          "scenario": "all_drop",
+          "config": "B4",
+          "signal_s": 0.6953041553497314,
+          "withdraw_s": 28.280738353729248,
+          "unserved_host_s": 6351.5,
+          "unserved_frac": 0.6106680756493545,
+          "dup_samples": 0,
+          "samples": 518,
+          "probe_fail_frac": 0.6130769230769231,
+          "failed_mutations": 1829,
+          "recovery_s": 1.6765882968902588
+        },
+        {
+          "scenario": "all_drop",
+          "config": "B4",
+          "signal_s": 0.5413997173309326,
+          "withdraw_s": 18.007084131240845,
+          "unserved_host_s": 6610.5,
+          "unserved_frac": 0.63554948894736,
+          "dup_samples": 0,
+          "samples": 519,
+          "probe_fail_frac": 0.6370192307692307,
+          "failed_mutations": 1802,
+          "recovery_s": 11.552984476089478
+        },
+        {
+          "scenario": "all_drop",
+          "config": "B4",
+          "signal_s": 1.0308139324188232,
+          "withdraw_s": 26.05831241607666,
+          "unserved_host_s": 6477.5,
+          "unserved_frac": 0.6227836670216296,
+          "dup_samples": 0,
+          "samples": 516,
+          "probe_fail_frac": 0.6288461538461538,
+          "failed_mutations": 1717,
+          "recovery_s": 59.626527070999146
+        },
+        {
+          "scenario": "all_drop",
+          "config": "B4",
+          "signal_s": 0.8497252464294434,
+          "withdraw_s": 20.15235996246338,
+          "unserved_host_s": 6439.5,
+          "unserved_frac": 0.6191089881159872,
+          "dup_samples": 0,
+          "samples": 519,
+          "probe_fail_frac": 0.62125,
+          "failed_mutations": 1746,
+          "recovery_s": 56.205652475357056
+        },
+        {
+          "scenario": "all_drop",
+          "config": "B4",
+          "signal_s": 0.7291641235351562,
+          "withdraw_s": 31.43902349472046,
+          "unserved_host_s": 6731.0,
+          "unserved_frac": 0.6471684320400329,
+          "dup_samples": 0,
+          "samples": 518,
+          "probe_fail_frac": 0.6504807692307693,
+          "failed_mutations": 1767,
+          "recovery_s": 58.13998103141785
+        },
+        {
+          "scenario": "all_drop",
+          "config": "B4",
+          "signal_s": 0.9314148426055908,
+          "withdraw_s": 26.131638288497925,
+          "unserved_host_s": 6422.5,
+          "unserved_frac": 0.6174290355128208,
+          "dup_samples": 0,
+          "samples": 519,
+          "probe_fail_frac": 0.6200961538461538,
+          "failed_mutations": 1764,
+          "recovery_s": 36.27222537994385
+        },
+        {
+          "scenario": "all_drop",
+          "config": "B4",
+          "signal_s": 0.6796762943267822,
+          "withdraw_s": 34.969730854034424,
+          "unserved_host_s": 6482.5,
+          "unserved_frac": 0.6232771391679527,
+          "dup_samples": 0,
+          "samples": 518,
+          "probe_fail_frac": 0.6276923076923077,
+          "failed_mutations": 1773,
+          "recovery_s": 22.552226781845093
+        },
+        {
+          "scenario": "all_drop",
+          "config": "B4",
+          "signal_s": 0.7921087741851807,
+          "withdraw_s": 24.770761251449585,
+          "unserved_host_s": 6615.5,
+          "unserved_frac": 0.6359963570222862,
+          "dup_samples": 0,
+          "samples": 518,
+          "probe_fail_frac": 0.6402884615384615,
+          "failed_mutations": 1756,
+          "recovery_s": 47.61984992027283
+        },
+        {
+          "scenario": "all_drop",
+          "config": "B4",
+          "signal_s": 0.7684178352355957,
+          "withdraw_s": 37.06370663642883,
+          "unserved_host_s": 6542.5,
+          "unserved_frac": 0.6290238805861653,
+          "dup_samples": 0,
+          "samples": 519,
+          "probe_fail_frac": 0.6303846153846154,
+          "failed_mutations": 1681,
+          "recovery_s": 56.245336055755615
+        }
+      ],
+      "signal_s": {
+        "mean": 0.7642676115036011,
+        "lo": 0.6605036100893963,
+        "hi": 0.868031612917806,
+        "n": 10
+      },
+      "withdraw_s": {
+        "mean": 27.380810070037843,
+        "lo": 23.121763402010473,
+        "hi": 31.639856738065212,
+        "n": 10
+      },
+      "unserved_frac": {
+        "mean": 0.6251117491782224,
+        "lo": 0.6166257631648453,
+        "hi": 0.6335977351915996,
+        "n": 10
+      },
+      "probe_fail_frac": {
+        "mean": 0.6281538461538461,
+        "lo": 0.619497710483121,
+        "hi": 0.6368099818245712,
+        "n": 10
+      },
+      "failed_mutations": {
+        "mean": 1760.4,
+        "lo": 1731.0613571438623,
+        "hi": 1789.7386428561379,
+        "n": 10
+      },
+      "recovery_s": {
+        "mean": 39.65332624912262,
+        "lo": 24.69064076222054,
+        "hi": 54.6160117360247,
+        "n": 10
+      },
+      "dup_samples": {
+        "mean": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "n": 10
+      }
+    },
+    {
+      "config": "B4",
+      "scenario": "degraded",
+      "runs": [
+        {
+          "scenario": "degraded",
+          "config": "B4",
+          "signal_s": 0.9727323055267334,
+          "withdraw_s": null,
+          "unserved_host_s": 128.0,
+          "unserved_frac": 0.01230735836145152,
+          "dup_samples": 0,
+          "samples": 518,
+          "probe_fail_frac": 0.01125,
+          "failed_mutations": 14,
+          "recovery_s": 54.00668811798096
+        },
+        {
+          "scenario": "degraded",
+          "config": "B4",
+          "signal_s": 1.6981630325317383,
+          "withdraw_s": null,
+          "unserved_host_s": 131.5,
+          "unserved_frac": 0.012643760761138352,
+          "dup_samples": 0,
+          "samples": 518,
+          "probe_fail_frac": 0.014038461538461538,
+          "failed_mutations": 11,
+          "recovery_s": 44.70257544517517
+        },
+        {
+          "scenario": "degraded",
+          "config": "B4",
+          "signal_s": 1.9561913013458252,
+          "withdraw_s": null,
+          "unserved_host_s": 130.5,
+          "unserved_frac": 0.012547778197969312,
+          "dup_samples": 0,
+          "samples": 519,
+          "probe_fail_frac": 0.013653846153846154,
+          "failed_mutations": 11,
+          "recovery_s": 10.030948162078857
+        },
+        {
+          "scenario": "degraded",
+          "config": "B4",
+          "signal_s": 2.0747485160827637,
+          "withdraw_s": null,
+          "unserved_host_s": 131.0,
+          "unserved_frac": 0.012595642671807248,
+          "dup_samples": 0,
+          "samples": 518,
+          "probe_fail_frac": 0.014807692307692308,
+          "failed_mutations": 13,
+          "recovery_s": 17.363685607910156
+        },
+        {
+          "scenario": "degraded",
+          "config": "B4",
+          "signal_s": 1.6758108139038086,
+          "withdraw_s": null,
+          "unserved_host_s": 123.5,
+          "unserved_frac": 0.011874636591286295,
+          "dup_samples": 0,
+          "samples": 518,
+          "probe_fail_frac": 0.013557692307692307,
+          "failed_mutations": 12,
+          "recovery_s": 39.847635984420776
+        },
+        {
+          "scenario": "degraded",
+          "config": "B4",
+          "signal_s": 1.025904893875122,
+          "withdraw_s": null,
+          "unserved_host_s": 135.5,
+          "unserved_frac": 0.013027451267290826,
+          "dup_samples": 0,
+          "samples": 518,
+          "probe_fail_frac": 0.015192307692307692,
+          "failed_mutations": 17,
+          "recovery_s": 35.744576930999756
+        },
+        {
+          "scenario": "degraded",
+          "config": "B4",
+          "signal_s": 4.503973722457886,
+          "withdraw_s": null,
+          "unserved_host_s": 132.5,
+          "unserved_frac": 0.01273922279051464,
+          "dup_samples": 0,
+          "samples": 518,
+          "probe_fail_frac": 0.012307692307692308,
+          "failed_mutations": 14,
+          "recovery_s": 49.87825584411621
+        },
+        {
+          "scenario": "degraded",
+          "config": "B4",
+          "signal_s": 2.8036952018737793,
+          "withdraw_s": null,
+          "unserved_host_s": 132.5,
+          "unserved_frac": 0.012740053379780075,
+          "dup_samples": 0,
+          "samples": 518,
+          "probe_fail_frac": 0.012884615384615385,
+          "failed_mutations": 11,
+          "recovery_s": 31.058582544326782
+        },
+        {
+          "scenario": "degraded",
+          "config": "B4",
+          "signal_s": 3.2260727882385254,
+          "withdraw_s": null,
+          "unserved_host_s": 132.0,
+          "unserved_frac": 0.012691934377883851,
+          "dup_samples": 0,
+          "samples": 518,
+          "probe_fail_frac": 0.01423076923076923,
+          "failed_mutations": 7,
+          "recovery_s": 57.03453040122986
+        },
+        {
+          "scenario": "degraded",
+          "config": "B4",
+          "signal_s": 2.462369918823242,
+          "withdraw_s": null,
+          "unserved_host_s": 137.5,
+          "unserved_frac": 0.013220219621488965,
+          "dup_samples": 0,
+          "samples": 518,
+          "probe_fail_frac": 0.013076923076923076,
+          "failed_mutations": 12,
+          "recovery_s": 13.361744403839111
+        }
+      ],
+      "signal_s": {
+        "mean": 2.2399662494659425,
+        "lo": 1.4760461450824147,
+        "hi": 3.0038863538494702,
+        "n": 10
+      },
+      "withdraw_s": {
+        "mean": null,
+        "lo": null,
+        "hi": null,
+        "n": 0
+      },
+      "unserved_frac": {
+        "mean": 0.01263880580206111,
+        "lo": 0.012375852127553003,
+        "hi": 0.012901759476569217,
+        "n": 10
+      },
+      "probe_fail_frac": {
+        "mean": 0.013500000000000002,
+        "lo": 0.012658125454714304,
+        "hi": 0.0143418745452857,
+        "n": 10
+      },
+      "failed_mutations": {
+        "mean": 12.2,
+        "lo": 10.328621214184578,
+        "hi": 14.071378785815421,
+        "n": 10
+      },
+      "recovery_s": {
+        "mean": 35.302922344207765,
+        "lo": 23.13649378055557,
+        "hi": 47.46935090785996,
+        "n": 10
+      },
+      "dup_samples": {
+        "mean": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "n": 10
+      }
+    },
+    {
+      "config": "B4",
+      "scenario": "restart",
+      "runs": [
+        {
+          "scenario": "restart",
+          "config": "B4",
+          "signal_s": 0.672065258026123,
+          "withdraw_s": 27.255784034729004,
+          "unserved_host_s": 0.5,
+          "unserved_frac": 4.698073417574899e-05,
+          "dup_samples": 2,
+          "samples": 531,
+          "probe_fail_frac": 0.0009398496240601503,
+          "failed_mutations": 85,
+          "recovery_s": 259.4284498691559
+        },
+        {
+          "scenario": "restart",
+          "config": "B4",
+          "signal_s": 0.6001570224761963,
+          "withdraw_s": 27.336121320724487,
+          "unserved_host_s": 0.5,
+          "unserved_frac": 4.6983396149277635e-05,
+          "dup_samples": 1,
+          "samples": 530,
+          "probe_fail_frac": 0.0005639097744360903,
+          "failed_mutations": 77,
+          "recovery_s": 249.44418382644653
+        },
+        {
+          "scenario": "restart",
+          "config": "B4",
+          "signal_s": 0.3116607666015625,
+          "withdraw_s": 27.481471300125122,
+          "unserved_host_s": 0.0,
+          "unserved_frac": 0.0,
+          "dup_samples": 2,
+          "samples": 530,
+          "probe_fail_frac": 0.0010338345864661653,
+          "failed_mutations": 86,
+          "recovery_s": 245.7474091053009
+        },
+        {
+          "scenario": "restart",
+          "config": "B4",
+          "signal_s": 0.30051255226135254,
+          "withdraw_s": 27.41774559020996,
+          "unserved_host_s": 0.5,
+          "unserved_frac": 4.6931996409264724e-05,
+          "dup_samples": 2,
+          "samples": 531,
+          "probe_fail_frac": 0.00046816479400749064,
+          "failed_mutations": 83,
+          "recovery_s": 203.26480650901794
+        },
+        {
+          "scenario": "restart",
+          "config": "B4",
+          "signal_s": 0.34619903564453125,
+          "withdraw_s": 4.125045299530029,
+          "unserved_host_s": 4.0,
+          "unserved_frac": 0.0003754266209771153,
+          "dup_samples": 1,
+          "samples": 531,
+          "probe_fail_frac": 0.00149812734082397,
+          "failed_mutations": 85,
+          "recovery_s": 231.4145450592041
+        },
+        {
+          "scenario": "restart",
+          "config": "B4",
+          "signal_s": 0.3557162284851074,
+          "withdraw_s": 27.337224006652832,
+          "unserved_host_s": 0.5,
+          "unserved_frac": 4.6937679698300784e-05,
+          "dup_samples": 1,
+          "samples": 531,
+          "probe_fail_frac": 0.00046816479400749064,
+          "failed_mutations": 95,
+          "recovery_s": 243.9059281349182
+        },
+        {
+          "scenario": "restart",
+          "config": "B4",
+          "signal_s": 0.4934117794036865,
+          "withdraw_s": 27.543912887573242,
+          "unserved_host_s": 3.5,
+          "unserved_frac": 0.00032882626280939924,
+          "dup_samples": 2,
+          "samples": 530,
+          "probe_fail_frac": 0.00037548108514033607,
+          "failed_mutations": 90,
+          "recovery_s": 252.8216369152069
+        },
+        {
+          "scenario": "restart",
+          "config": "B4",
+          "signal_s": 0.331585168838501,
+          "withdraw_s": 27.70956778526306,
+          "unserved_host_s": 0.0,
+          "unserved_frac": 0.0,
+          "dup_samples": 0,
+          "samples": 531,
+          "probe_fail_frac": 0.0002808988764044944,
+          "failed_mutations": 43,
+          "recovery_s": 166.37095165252686
+        },
+        {
+          "scenario": "restart",
+          "config": "B4",
+          "signal_s": 0.2749452590942383,
+          "withdraw_s": 27.667372703552246,
+          "unserved_host_s": 0.0,
+          "unserved_frac": 0.0,
+          "dup_samples": 0,
+          "samples": 530,
+          "probe_fail_frac": 0.0,
+          "failed_mutations": 60,
+          "recovery_s": 252.53539156913757
+        },
+        {
+          "scenario": "restart",
+          "config": "B4",
+          "signal_s": 0.32369208335876465,
+          "withdraw_s": 26.085070848464966,
+          "unserved_host_s": 6.5,
+          "unserved_frac": 0.0006095274147692748,
+          "dup_samples": 1,
+          "samples": 531,
+          "probe_fail_frac": 0.0005617977528089888,
+          "failed_mutations": 77,
+          "recovery_s": 249.5311677455902
+        }
+      ],
+      "signal_s": {
+        "mean": 0.4009945154190063,
+        "lo": 0.3022528816301331,
+        "hi": 0.49973614920787957,
+        "n": 10
+      },
+      "withdraw_s": {
+        "mean": 24.995931577682494,
+        "lo": 19.740162646418142,
+        "hi": 30.251700508946847,
+        "n": 10
+      },
+      "unserved_frac": {
+        "mean": 0.00015016141049883816,
+        "lo": -1.3778507359803302e-06,
+        "hi": 0.00030170067173365667,
+        "n": 10
+      },
+      "probe_fail_frac": {
+        "mean": 0.0006190228628155176,
+        "lo": 0.00031214565275786203,
+        "hi": 0.0009259000728731731,
+        "n": 10
+      },
+      "failed_mutations": {
+        "mean": 78.1,
+        "lo": 66.99058334384743,
+        "hi": 89.20941665615256,
+        "n": 10
+      },
+      "recovery_s": {
+        "mean": 235.44644703865052,
+        "lo": 214.70885258517086,
+        "hi": 256.1840414921302,
+        "n": 10
+      },
+      "dup_samples": {
+        "mean": 1.2,
+        "lo": 0.6357580660744896,
+        "hi": 1.7642419339255104,
+        "n": 10
+      }
+    }
+  ],
+  "raw_dir": "/home/kali/Desktop/Github/beyond_cryptographic_quality_codebase/concrete_reimplementation_OF-RHM/results/v2_cost/raw/e18_20261101T043411Z",
+  "checkpoint": {
+    "sessions": [
+      1793507651.0777833,
+      1793576679.5657768
+    ],
+    "runs": {
+      "B3_one_drop_0": {
+        "ts": 1793507651.0777974,
+        "s": 363.0157120227814,
+        "session": 0
+      },
+      "B3_all_drop_0": {
+        "ts": 1793508014.0939057,
+        "s": 363.5910482406616,
+        "session": 0
+      },
+      "B3_degraded_0": {
+        "ts": 1793508377.6854882,
+        "s": 363.4784297943115,
+        "session": 0
+      },
+      "B3_restart_0": {
+        "ts": 1793508741.1644,
+        "s": 369.348753452301,
+        "session": 0
+      },
+      "B4_one_drop_0": {
+        "ts": 1793509110.5136929,
+        "s": 364.1386728286743,
+        "session": 0
+      },
+      "B4_all_drop_0": {
+        "ts": 1793509474.6531382,
+        "s": 364.2374098300934,
+        "session": 0
+      },
+      "B4_degraded_0": {
+        "ts": 1793509838.8917468,
+        "s": 364.6039102077484,
+        "session": 0
+      },
+      "B4_restart_0": {
+        "ts": 1793510203.4963574,
+        "s": 370.52239632606506,
+        "session": 0
+      },
+      "B3_one_drop_1": {
+        "ts": 1793510574.0195217,
+        "s": 364.14110493659973,
+        "session": 0
+      },
+      "B3_all_drop_1": {
+        "ts": 1793510938.161516,
+        "s": 364.3201653957367,
+        "session": 0
+      },
+      "B3_degraded_1": {
+        "ts": 1793511302.4824998,
+        "s": 364.609179019928,
+        "session": 0
+      },
+      "B3_restart_1": {
+        "ts": 1793511667.0925312,
+        "s": 370.56105613708496,
+        "session": 0
+      },
+      "B4_one_drop_1": {
+        "ts": 1793512037.654474,
+        "s": 364.89933156967163,
+        "session": 0
+      },
+      "B4_all_drop_1": {
+        "ts": 1793512402.5550294,
+        "s": 367.43694376945496,
+        "session": 0
+      },
+      "B4_degraded_1": {
+        "ts": 1793512769.992965,
+        "s": 364.71696496009827,
+        "session": 0
+      },
+      "B4_restart_1": {
+        "ts": 1793513134.7109272,
+        "s": 370.8425943851471,
+        "session": 0
+      },
+      "B3_one_drop_2": {
+        "ts": 1793513505.554598,
+        "s": 364.89986300468445,
+        "session": 0
+      },
+      "B3_all_drop_2": {
+        "ts": 1793513870.4556968,
+        "s": 364.33852982521057,
+        "session": 0
+      },
+      "B3_degraded_2": {
+        "ts": 1793514234.7953393,
+        "s": 365.7652676105499,
+        "session": 0
+      },
+      "B3_restart_2": {
+        "ts": 1793514600.5618448,
+        "s": 371.26087403297424,
+        "session": 0
+      },
+      "B4_one_drop_2": {
+        "ts": 1793514971.8239317,
+        "s": 364.7109537124634,
+        "session": 0
+      },
+      "B4_all_drop_2": {
+        "ts": 1793515336.5360634,
+        "s": 365.36234998703003,
+        "session": 0
+      },
+      "B4_degraded_2": {
+        "ts": 1793515701.899955,
+        "s": 364.9931035041809,
+        "session": 0
+      },
+      "B4_restart_2": {
+        "ts": 1793516066.8945775,
+        "s": 371.38294410705566,
+        "session": 0
+      },
+      "B3_one_drop_3": {
+        "ts": 1793516438.2790227,
+        "s": 365.8731029033661,
+        "session": 0
+      },
+      "B3_all_drop_3": {
+        "ts": 1793516804.1535208,
+        "s": 366.27418994903564,
+        "session": 0
+      },
+      "B3_degraded_3": {
+        "ts": 1793517170.4296386,
+        "s": 365.29800391197205,
+        "session": 0
+      },
+      "B3_restart_3": {
+        "ts": 1793517535.7289724,
+        "s": 373.29284381866455,
+        "session": 0
+      },
+      "B4_one_drop_3": {
+        "ts": 1793517909.023739,
+        "s": 367.87714672088623,
+        "session": 0
+      },
+      "B4_all_drop_3": {
+        "ts": 1793518276.9025607,
+        "s": 367.3661506175995,
+        "session": 0
+      },
+      "B4_degraded_3": {
+        "ts": 1793518644.2706695,
+        "s": 367.73629689216614,
+        "session": 0
+      },
+      "B4_restart_3": {
+        "ts": 1793519012.0088098,
+        "s": 374.22002696990967,
+        "session": 0
+      },
+      "B3_one_drop_4": {
+        "ts": 1793519386.2309613,
+        "s": 366.80372285842896,
+        "session": 0
+      },
+      "B3_all_drop_4": {
+        "ts": 1793519753.0366917,
+        "s": 366.89986419677734,
+        "session": 0
+      },
+      "B3_degraded_4": {
+        "ts": 1793520119.9389067,
+        "s": 367.0755879878998,
+        "session": 0
+      },
+      "B3_restart_4": {
+        "ts": 1793520487.0164561,
+        "s": 373.02871799468994,
+        "session": 0
+      },
+      "B4_one_drop_4": {
+        "ts": 1793520860.0473742,
+        "s": 366.7894616127014,
+        "session": 0
+      },
+      "B4_all_drop_4": {
+        "ts": 1793521226.8392997,
+        "s": 367.1195328235626,
+        "session": 0
+      },
+      "B4_degraded_4": {
+        "ts": 1793521593.9607677,
+        "s": 367.1813168525696,
+        "session": 0
+      },
+      "B4_restart_4": {
+        "ts": 1793521961.1441898,
+        "s": 373.9321098327637,
+        "session": 0
+      },
+      "B3_one_drop_5": {
+        "ts": 1793522335.0786169,
+        "s": 367.8822958469391,
+        "session": 0
+      },
+      "B3_all_drop_5": {
+        "ts": 1793522702.963093,
+        "s": 367.70052909851074,
+        "session": 0
+      },
+      "B3_degraded_5": {
+        "ts": 1793523070.6656816,
+        "s": 367.93402338027954,
+        "session": 0
+      },
+      "B3_restart_5": {
+        "ts": 1793523438.6022427,
+        "s": 373.9976863861084,
+        "session": 0
+      },
+      "B4_one_drop_5": {
+        "ts": 1793523812.6022837,
+        "s": 367.3991575241089,
+        "session": 0
+      },
+      "B4_all_drop_5": {
+        "ts": 1793524180.003753,
+        "s": 367.564573764801,
+        "session": 0
+      },
+      "B4_degraded_5": {
+        "ts": 1793524547.570575,
+        "s": 367.84938859939575,
+        "session": 0
+      },
+      "B4_restart_5": {
+        "ts": 1793524915.4227755,
+        "s": 374.4120171070099,
+        "session": 0
+      },
+      "B3_one_drop_6": {
+        "ts": 1793525289.837091,
+        "s": 368.00126552581787,
+        "session": 0
+      },
+      "B3_all_drop_6": {
+        "ts": 1793525657.8407495,
+        "s": 367.9567458629608,
+        "session": 0
+      },
+      "B3_degraded_6": {
+        "ts": 1793526025.799873,
+        "s": 367.7832226753235,
+        "session": 0
+      },
+      "B3_restart_6": {
+        "ts": 1793526393.585846,
+        "s": 374.10563492774963,
+        "session": 0
+      },
+      "B4_one_drop_6": {
+        "ts": 1793526767.6941037,
+        "s": 368.83551573753357,
+        "session": 0
+      },
+      "B4_all_drop_6": {
+        "ts": 1793527136.5325074,
+        "s": 368.137344121933,
+        "session": 0
+      },
+      "B4_degraded_6": {
+        "ts": 1793527504.672703,
+        "s": 368.0973117351532,
+        "session": 0
+      },
+      "B4_restart_6": {
+        "ts": 1793527872.7731411,
+        "s": 374.5086581707001,
+        "session": 0
+      },
+      "B3_one_drop_7": {
+        "ts": 1793528247.284405,
+        "s": 368.0494954586029,
+        "session": 0
+      },
+      "B3_all_drop_7": {
+        "ts": 1793528615.3370006,
+        "s": 368.3705585002899,
+        "session": 0
+      },
+      "B3_degraded_7": {
+        "ts": 1793528983.7105026,
+        "s": 368.5242569446564,
+        "session": 0
+      },
+      "B3_restart_7": {
+        "ts": 1793529352.2378573,
+        "s": 374.9497787952423,
+        "session": 0
+      },
+      "B4_one_drop_7": {
+        "ts": 1793529727.1905015,
+        "s": 368.70561051368713,
+        "session": 0
+      },
+      "B4_all_drop_7": {
+        "ts": 1793530095.8991635,
+        "s": 368.5739450454712,
+        "session": 0
+      },
+      "B4_degraded_7": {
+        "ts": 1793530464.4761484,
+        "s": 368.8711185455322,
+        "session": 0
+      },
+      "B4_restart_7": {
+        "ts": 1793530833.3501575,
+        "s": 375.385591506958,
+        "session": 0
+      },
+      "B3_one_drop_8": {
+        "ts": 1793531208.7385874,
+        "s": 368.72909116744995,
+        "session": 0
+      },
+      "B3_all_drop_8": {
+        "ts": 1793531577.4704964,
+        "s": 368.48960614204407,
+        "session": 0
+      },
+      "B3_degraded_8": {
+        "ts": 1793531945.9630406,
+        "s": 368.37952399253845,
+        "session": 0
+      },
+      "B3_restart_8": {
+        "ts": 1793532314.3455698,
+        "s": 375.37132453918457,
+        "session": 0
+      },
+      "B4_one_drop_8": {
+        "ts": 1793532689.7199478,
+        "s": 368.6933264732361,
+        "session": 0
+      },
+      "B4_all_drop_8": {
+        "ts": 1793533058.4162304,
+        "s": 368.80662274360657,
+        "session": 0
+      },
+      "B4_degraded_8": {
+        "ts": 1793533427.2263727,
+        "s": 368.23637533187866,
+        "session": 0
+      },
+      "B4_restart_8": {
+        "ts": 1793533795.466119,
+        "s": 374.1111013889313,
+        "session": 0
+      },
+      "B3_one_drop_9": {
+        "ts": 1793534169.5802214,
+        "s": 368.76275396347046,
+        "session": 0
+      },
+      "B3_all_drop_9": {
+        "ts": 1793534538.3460512,
+        "s": 368.3940472602844,
+        "session": 0
+      },
+      "B3_degraded_9": {
+        "ts": 1793534906.7431593,
+        "s": 368.92341446876526,
+        "session": 0
+      },
+      "B3_restart_9": {
+        "ts": 1793535275.6696208,
+        "s": 374.77407360076904,
+        "session": 0
+      },
+      "B4_one_drop_9": {
+        "ts": 1793535650.4472458,
+        "s": 368.33847403526306,
+        "session": 0
+      },
+      "B4_all_drop_9": {
+        "ts": 1793536018.7888112,
+        "s": 368.8903295993805,
+        "session": 0
+      },
+      "B4_degraded_9": {
+        "ts": 1793536387.6823566,
+        "s": 370.90342831611633,
+        "session": 0
+      },
+      "B4_restart_9": {
+        "ts": 1793576679.565963,
+        "s": 389.96022868156433,
+        "session": 1
+      }
+    }
+  }
+}

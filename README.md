@@ -1,47 +1,43 @@
 # Strong Entropy, Weak Guarantees
 
-Evaluation code for: Strong Entropy, Weak Guarantees: Governance Failures in
-Distributed Moving Target Defence. ESORICS 2026.
+Research artefact for two papers on entropy governance in distributed moving target defence:
 
-## Requirements
+- Strong Entropy, Weak Guarantees: Governance Failures in Distributed Moving Target Defence. ESORICS 2026. The code as accepted is tagged `esorics2026`.
+- Entropy Lifecycle Failures in Distributed Moving Target Defence, the journal extension (in preparation). DEAD v2.0 and experiments E1 to E22.
 
-Python 3.13.3
+Every result in both papers comes from the unauthenticated plaintext research prototype in this repo. The packaged service is a separate project, `dead-entropy-service`.
 
-```bash
-pip install -r requirements.txt
-```
+## Layout
 
-## Reproducing Table 2 (S2 cross-replica collision)
+- `logical_reimplementation_OF-RHM/` in-process OF-RHM model, DEAD v1.0, v1.1 and v2.0 (`controller/lanes.py`, `membership.py`, `health.py`, `wiring.py`, `controller/dead/epoch.py`, `leases.py`), and the logical experiments E1 to E11 and E20 to E22. Results in `documentation/results/`.
+- `concrete_reimplementation_OF-RHM/` Mininet/OVS/os-ken testbed with five controller replicas, and the testbed experiments E12 to E19. `shared/v2/` is the v2.0 code vendored from the logical tree by `tools/sync_v2.py`. Results in `results/v2_cost/`, write-up in `documentation/V2_COST_RESULTS.md`.
+- `dead/`, `eval/`, `nist/` standalone conference reproductions (ESORICS Table 2, the Table 3 S4c row and the EMN statistical tests).
 
-```bash
-python eval/s2_collision.py
-```
+Which script gives which experiment is in [`ARTIFACT.md`](ARTIFACT.md).
 
-## Reproducing Table 3 S4c row (clone deadline divergence)
+## Setup
 
-```bash
-python eval/s4c_deadline.py
-```
-
-## Reproducing the EMN statistical-quality results (Section 5.3 / Appendix A)
+Python 3.13 or later.
 
 ```bash
-python nist/run_nist.py
+pip install -r logical_reimplementation_OF-RHM/requirements.txt
 ```
 
-## Network-level validation (Mininet/OVS/os-ken)
+The top-level `requirements.txt` pins the versions the conference modules ran with. The testbed needs Linux with Mininet, Open vSwitch and sudo, plus `os-ken`, `psutil` and `httpx` (`make install` in `concrete_reimplementation_OF-RHM/`).
 
-The full per-mode comparison of logical findings against the network layer is in
-[`concrete_reimplementation_OF-RHM/results/network_validation_comparison.md`](concrete_reimplementation_OF-RHM/results/network_validation_comparison.md).
-Driver scripts are under `concrete_reimplementation_OF-RHM/experiments/` and raw results
-under `concrete_reimplementation_OF-RHM/results/`.
-
-## DEAD daemon
+## Tests
 
 ```bash
-python dead/daemon.py [--port PORT]
+cd logical_reimplementation_OF-RHM && python3 -m pytest tests --ignore=tests/e2e
+cd concrete_reimplementation_OF-RHM && make test-v2
 ```
+
+`test_v2_stack.py::test_two_static_lane_replicas_never_collide` runs two live stacks on wall-clock time and can fail on a loaded machine.
+
+## Raw testbed data
+
+`results/v2_cost/raw/` only holds the campaign checkpoints. The full per-run logs for E12 to E19 are too big for git and will go on Zenodo with the journal version. `experiments/v2_checks.py` and `experiments/e18_investigate.py` need that archive unpacked.
 
 ## Notes
 
-Linux is recommended for full `/dev/urandom` kernel entropy pool behaviour. Mininet/OVS network-level validation requires Linux with Mininet and Open vSwitch installed.
+Linux is recommended for full `/dev/urandom` kernel entropy pool behaviour. The prototype's DEAD daemon has no authentication or TLS, so keep it on loopback.

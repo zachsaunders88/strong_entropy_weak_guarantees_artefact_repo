@@ -1,0 +1,2714 @@
+{
+ "meta": {
+  "runs": 10,
+  "samples": 1000000,
+  "bits_per_symbol": 8,
+  "tool_commit": "87c104d0ed4cbc96103e7b8b38d6f2c7e0a6b289",
+  "elapsed_s": 651.5,
+  "python": "3.14.3"
+ },
+ "summary": {
+  "dead_http": {
+   "iid_pass": 10,
+   "runs": 10,
+   "non_iid": {
+    "Collision [bitstring]": {
+     "mean": 0.9411018,
+     "lo": 0.9352679564955046,
+     "hi": 0.9469356435044953,
+     "n": 10
+    },
+    "Compression [bitstring]": {
+     "mean": 0.9027624,
+     "lo": 0.8919803612190598,
+     "hi": 0.9135444387809402,
+     "n": 10
+    },
+    "LRS [bitstring]": {
+     "mean": 0.9904878,
+     "lo": 0.9837157973509526,
+     "hi": 0.9972598026490475,
+     "n": 10
+    },
+    "LRS [symbol]": {
+     "mean": 7.8668043999999995,
+     "lo": 7.767780817287585,
+     "hi": 7.965827982712414,
+     "n": 10
+    },
+    "LZ78Y Prediction [bitstring]": {
+     "mean": 0.9986511,
+     "lo": 0.9982757467964756,
+     "hi": 0.9990264532035245,
+     "n": 10
+    },
+    "LZ78Y Prediction [symbol]": {
+     "mean": 7.9375312,
+     "lo": 7.9247083245218155,
+     "hi": 7.950354075478184,
+     "n": 10
+    },
+    "Lag Prediction [bitstring]": {
+     "mean": 0.9971308000000001,
+     "lo": 0.993959224196226,
+     "hi": 1.0003023758037743,
+     "n": 10
+    },
+    "Lag Prediction [symbol]": {
+     "mean": 7.941219800000001,
+     "lo": 7.92367476551371,
+     "hi": 7.958764834486291,
+     "n": 10
+    },
+    "Markov [bitstring]": {
+     "mean": 0.9991346,
+     "lo": 0.9988737667364943,
+     "hi": 0.9993954332635057,
+     "n": 10
+    },
+    "Multi Markov Model with Counting (MultiMMC) Prediction [bitstring]": {
+     "mean": 0.9985531,
+     "lo": 0.9981711287125292,
+     "hi": 0.9989350712874707,
+     "n": 10
+    },
+    "Multi Markov Model with Counting (MultiMMC) Prediction [symbol]": {
+     "mean": 7.9373369,
+     "lo": 7.9244790868313,
+     "hi": 7.9501947131687,
+     "n": 10
+    },
+    "Multi Most Common in Window (MultiMCW) Prediction [bitstring]": {
+     "mean": 0.9984816000000001,
+     "lo": 0.9982127491010411,
+     "hi": 0.9987504508989591,
+     "n": 10
+    },
+    "Multi Most Common in Window (MultiMCW) Prediction [symbol]": {
+     "mean": 7.812804300000001,
+     "lo": 7.5170363389363075,
+     "hi": 8.108572261063694,
+     "n": 10
+    },
+    "T-Tuple [bitstring]": {
+     "mean": 0.9307397999999999,
+     "lo": 0.9283898007645222,
+     "hi": 0.9330897992354776,
+     "n": 10
+    },
+    "T-Tuple [symbol]": {
+     "mean": 7.608997100000001,
+     "lo": 7.401436102792791,
+     "hi": 7.816558097207211,
+     "n": 10
+    },
+    "H_original": {
+     "mean": 7.4840761,
+     "lo": 7.19536070964413,
+     "hi": 7.77279149035587,
+     "n": 10
+    },
+    "H_bitstring": {
+     "mean": 0.9027624,
+     "lo": 0.8919803612190598,
+     "hi": 0.9135444387809402,
+     "n": 10
+    },
+    "min": {
+     "mean": 7.1551247,
+     "lo": 7.0007222713769055,
+     "hi": 7.3095271286230945,
+     "n": 10
+    }
+   },
+   "conditioned": {
+    "Collision [bitstring]": {
+     "mean": 0.9411018,
+     "lo": 0.9352679564955046,
+     "hi": 0.9469356435044953,
+     "n": 10
+    },
+    "Compression [bitstring]": {
+     "mean": 0.9027624,
+     "lo": 0.8919803612190598,
+     "hi": 0.9135444387809402,
+     "n": 10
+    },
+    "LRS [bitstring]": {
+     "mean": 0.9904878,
+     "lo": 0.9837157973509526,
+     "hi": 0.9972598026490475,
+     "n": 10
+    },
+    "LZ78Y Prediction [bitstring]": {
+     "mean": 0.9986511,
+     "lo": 0.9982757467964756,
+     "hi": 0.9990264532035245,
+     "n": 10
+    },
+    "Lag Prediction [bitstring]": {
+     "mean": 0.9971308000000001,
+     "lo": 0.993959224196226,
+     "hi": 1.0003023758037743,
+     "n": 10
+    },
+    "Markov [bitstring]": {
+     "mean": 0.9991346,
+     "lo": 0.9988737667364943,
+     "hi": 0.9993954332635057,
+     "n": 10
+    },
+    "Multi Markov Model with Counting (MultiMMC) Prediction [bitstring]": {
+     "mean": 0.9985531,
+     "lo": 0.9981711287125292,
+     "hi": 0.9989350712874707,
+     "n": 10
+    },
+    "Multi Most Common in Window (MultiMCW) Prediction [bitstring]": {
+     "mean": 0.9984816000000001,
+     "lo": 0.9982127491010411,
+     "hi": 0.9987504508989591,
+     "n": 10
+    },
+    "T-Tuple [bitstring]": {
+     "mean": 0.9307397999999999,
+     "lo": 0.9283898007645222,
+     "hi": 0.9330897992354776,
+     "n": 10
+    },
+    "h'": {
+     "mean": 0.9027624,
+     "lo": 0.8919803612190598,
+     "hi": 0.9135444387809402,
+     "n": 10
+    }
+   },
+   "iid": {
+    "H_original": {
+     "mean": 7.8828024,
+     "lo": 7.878706908267551,
+     "hi": 7.886897891732449,
+     "n": 10
+    },
+    "H_bitstring": {
+     "mean": 0.9981457,
+     "lo": 0.9979786649009712,
+     "hi": 0.9983127350990288,
+     "n": 10
+    },
+    "min": {
+     "mean": 7.8828024,
+     "lo": 7.878706908267551,
+     "hi": 7.886897891732449,
+     "n": 10
+    },
+    "mcv_literal": {
+     "mean": 7.882802389281538,
+     "lo": 7.878706814033814,
+     "hi": 7.886897964529263,
+     "n": 10
+    },
+    "mcv_bitstring": {
+     "mean": 0.9981455527875556,
+     "lo": 0.9979783942835592,
+     "hi": 0.998312711291552,
+     "n": 10
+    }
+   },
+   "minus_urandom": {
+    "non_iid:Collision [bitstring]": {
+     "mean": -0.011421399999999993,
+     "lo": -0.017684521659284524,
+     "hi": -0.0051582783407154624,
+     "n": 10,
+     "indistinguishable": false
+    },
+    "non_iid:Compression [bitstring]": {
+     "mean": 0.0009001999999999954,
+     "lo": -0.01258778205639954,
+     "hi": 0.01438818205639953,
+     "n": 10,
+     "indistinguishable": true
+    },
+    "non_iid:LRS [bitstring]": {
+     "mean": 0.013792099999999984,
+     "lo": 0.0017040813123873413,
+     "hi": 0.025880118687612627,
+     "n": 10,
+     "indistinguishable": false
+    },
+    "non_iid:LRS [symbol]": {
+     "mean": 0.04435599999999988,
+     "lo": -0.12746766819140098,
+     "hi": 0.21617966819140078,
+     "n": 10,
+     "indistinguishable": true
+    },
+    "non_iid:LZ78Y Prediction [bitstring]": {
+     "mean": 0.0001738999999999935,
+     "lo": -0.0003620194645982245,
+     "hi": 0.0007098194645982115,
+     "n": 10,
+     "indistinguishable": true
+    },
+    "non_iid:LZ78Y Prediction [symbol]": {
+     "mean": 0.1339198999999999,
+     "lo": -0.16424880896150393,
+     "hi": 0.4320886089615037,
+     "n": 10,
+     "indistinguishable": true
+    },
+    "non_iid:Lag Prediction [bitstring]": {
+     "mean": 1.0100000000001774e-05,
+     "lo": -0.0046897747535524096,
+     "hi": 0.004709974753552413,
+     "n": 10,
+     "indistinguishable": true
+    },
+    "non_iid:Lag Prediction [symbol]": {
+     "mean": 0.12468919999999999,
+     "lo": -0.17630842943716174,
+     "hi": 0.42568682943716174,
+     "n": 10,
+     "indistinguishable": true
+    },
+    "non_iid:Markov [bitstring]": {
+     "mean": -0.00021260000000001834,
+     "lo": -0.0005314548592069151,
+     "hi": 0.00010625485920687846,
+     "n": 10,
+     "indistinguishable": true
+    },
+    "non_iid:Multi Markov Model with Counting (MultiMMC) Prediction [bitstring]": {
+     "mean": 3.609999999999447e-05,
+     "lo": -0.0008070958401648031,
+     "hi": 0.000879295840164792,
+     "n": 10,
+     "indistinguishable": true
+    },
+    "non_iid:Multi Markov Model with Counting (MultiMMC) Prediction [symbol]": {
+     "mean": 0.13374210000000025,
+     "lo": -0.16475682642995826,
+     "hi": 0.43224102642995876,
+     "n": 10,
+     "indistinguishable": true
+    },
+    "non_iid:Multi Most Common in Window (MultiMCW) Prediction [bitstring]": {
+     "mean": -0.0002734999999999932,
+     "lo": -0.0008278130114498415,
+     "hi": 0.0002808130114498551,
+     "n": 10,
+     "indistinguishable": true
+    },
+    "non_iid:Multi Most Common in Window (MultiMCW) Prediction [symbol]": {
+     "mean": -0.1261992,
+     "lo": -0.42160479419224856,
+     "hi": 0.16920639419224853,
+     "n": 10,
+     "indistinguishable": true
+    },
+    "non_iid:T-Tuple [bitstring]": {
+     "mean": -0.00019920000000001048,
+     "lo": -0.0024646958285099766,
+     "hi": 0.0020662958285099556,
+     "n": 10,
+     "indistinguishable": true
+    },
+    "non_iid:T-Tuple [symbol]": {
+     "mean": -0.0055436000000001154,
+     "lo": -0.2601541209399923,
+     "hi": 0.24906692093999208,
+     "n": 10,
+     "indistinguishable": true
+    },
+    "non_iid:H_original": {
+     "mean": 0.1516337,
+     "lo": -0.2125850959798116,
+     "hi": 0.5158524959798116,
+     "n": 10,
+     "indistinguishable": true
+    },
+    "non_iid:H_bitstring": {
+     "mean": 0.0009001999999999954,
+     "lo": -0.01258778205639954,
+     "hi": 0.01438818205639953,
+     "n": 10,
+     "indistinguishable": true
+    },
+    "non_iid:min": {
+     "mean": 0.061727499999999935,
+     "lo": -0.05944240828823598,
+     "hi": 0.18289740828823586,
+     "n": 10,
+     "indistinguishable": true
+    },
+    "conditioned:Collision [bitstring]": {
+     "mean": -0.011421399999999993,
+     "lo": -0.017684521659284524,
+     "hi": -0.0051582783407154624,
+     "n": 10,
+     "indistinguishable": false
+    },
+    "conditioned:Compression [bitstring]": {
+     "mean": 0.0009001999999999954,
+     "lo": -0.01258778205639954,
+     "hi": 0.01438818205639953,
+     "n": 10,
+     "indistinguishable": true
+    },
+    "conditioned:LRS [bitstring]": {
+     "mean": 0.013792099999999984,
+     "lo": 0.0017040813123873413,
+     "hi": 0.025880118687612627,
+     "n": 10,
+     "indistinguishable": false
+    },
+    "conditioned:LZ78Y Prediction [bitstring]": {
+     "mean": 0.0001738999999999935,
+     "lo": -0.0003620194645982245,
+     "hi": 0.0007098194645982115,
+     "n": 10,
+     "indistinguishable": true
+    },
+    "conditioned:Lag Prediction [bitstring]": {
+     "mean": 1.0100000000001774e-05,
+     "lo": -0.0046897747535524096,
+     "hi": 0.004709974753552413,
+     "n": 10,
+     "indistinguishable": true
+    },
+    "conditioned:Markov [bitstring]": {
+     "mean": -0.00021260000000001834,
+     "lo": -0.0005314548592069151,
+     "hi": 0.00010625485920687846,
+     "n": 10,
+     "indistinguishable": true
+    },
+    "conditioned:Multi Markov Model with Counting (MultiMMC) Prediction [bitstring]": {
+     "mean": 3.609999999999447e-05,
+     "lo": -0.0008070958401648031,
+     "hi": 0.000879295840164792,
+     "n": 10,
+     "indistinguishable": true
+    },
+    "conditioned:Multi Most Common in Window (MultiMCW) Prediction [bitstring]": {
+     "mean": -0.0002734999999999932,
+     "lo": -0.0008278130114498415,
+     "hi": 0.0002808130114498551,
+     "n": 10,
+     "indistinguishable": true
+    },
+    "conditioned:T-Tuple [bitstring]": {
+     "mean": -0.00019920000000001048,
+     "lo": -0.0024646958285099766,
+     "hi": 0.0020662958285099556,
+     "n": 10,
+     "indistinguishable": true
+    },
+    "conditioned:h'": {
+     "mean": 0.0009001999999999954,
+     "lo": -0.01258778205639954,
+     "hi": 0.01438818205639953,
+     "n": 10,
+     "indistinguishable": true
+    }
+   }
+  },
+  "emn": {
+   "iid_pass": 10,
+   "runs": 10,
+   "non_iid": {
+    "Collision [bitstring]": {
+     "mean": 0.9501927,
+     "lo": 0.9434937705375384,
+     "hi": 0.9568916294624616,
+     "n": 10
+    },
+    "Compression [bitstring]": {
+     "mean": 0.9058101000000001,
+     "lo": 0.8934557876517548,
+     "hi": 0.9181644123482453,
+     "n": 10
+    },
+    "LRS [bitstring]": {
+     "mean": 0.9884721000000001,
+     "lo": 0.9792940491651143,
+     "hi": 0.9976501508348858,
+     "n": 10
+    },
+    "LRS [symbol]": {
+     "mean": 7.790791799999999,
+     "lo": 7.652566464543582,
+     "hi": 7.929017135456417,
+     "n": 10
+    },
+    "LZ78Y Prediction [bitstring]": {
+     "mean": 0.9987978,
+     "lo": 0.99841989149922,
+     "hi": 0.99917570850078,
+     "n": 10
+    },
+    "LZ78Y Prediction [symbol]": {
+     "mean": 7.809035,
+     "lo": 7.514398668444276,
+     "hi": 8.103671331555724,
+     "n": 10
+    },
+    "Lag Prediction [bitstring]": {
+     "mean": 0.9987664,
+     "lo": 0.9985144143280696,
+     "hi": 0.9990183856719305,
+     "n": 10
+    },
+    "Lag Prediction [symbol]": {
+     "mean": 7.9501238999999995,
+     "lo": 7.930450089755448,
+     "hi": 7.969797710244551,
+     "n": 10
+    },
+    "Markov [bitstring]": {
+     "mean": 0.9994638,
+     "lo": 0.999364023376292,
+     "hi": 0.999563576623708,
+     "n": 10
+    },
+    "Multi Markov Model with Counting (MultiMMC) Prediction [bitstring]": {
+     "mean": 0.9990016,
+     "lo": 0.9987011811541734,
+     "hi": 0.9993020188458267,
+     "n": 10
+    },
+    "Multi Markov Model with Counting (MultiMMC) Prediction [symbol]": {
+     "mean": 7.8093085,
+     "lo": 7.514603608616429,
+     "hi": 8.104013391383571,
+     "n": 10
+    },
+    "Multi Most Common in Window (MultiMCW) Prediction [bitstring]": {
+     "mean": 0.9959982999999999,
+     "lo": 0.9916709826153087,
+     "hi": 1.000325617384691,
+     "n": 10
+    },
+    "Multi Most Common in Window (MultiMCW) Prediction [symbol]": {
+     "mean": 7.8212244,
+     "lo": 7.5236769920443365,
+     "hi": 8.118771807955664,
+     "n": 10
+    },
+    "T-Tuple [bitstring]": {
+     "mean": 0.932558,
+     "lo": 0.93082128006145,
+     "hi": 0.93429471993855,
+     "n": 10
+    },
+    "T-Tuple [symbol]": {
+     "mean": 7.506762499999999,
+     "lo": 7.32056594466721,
+     "hi": 7.692959055332788,
+     "n": 10
+    },
+    "H_original": {
+     "mean": 7.327480400000001,
+     "lo": 7.025192834633004,
+     "hi": 7.629767965366997,
+     "n": 10
+    },
+    "H_bitstring": {
+     "mean": 0.9045199,
+     "lo": 0.8942951644213226,
+     "hi": 0.9147446355786775,
+     "n": 10
+    },
+    "min": {
+     "mean": 7.1018333,
+     "lo": 6.914971355427028,
+     "hi": 7.288695244572972,
+     "n": 10
+    }
+   },
+   "conditioned": {
+    "Collision [bitstring]": {
+     "mean": 0.9501927,
+     "lo": 0.9434937705375384,
+     "hi": 0.9568916294624616,
+     "n": 10
+    },
+    "Compression [bitstring]": {
+     "mean": 0.9058101000000001,
+     "lo": 0.8934557876517548,
+     "hi": 0.9181644123482453,
+     "n": 10
+    },
+    "LRS [bitstring]": {
+     "mean": 0.9884721000000001,
+     "lo": 0.9792940491651143,
+     "hi": 0.9976501508348858,
+     "n": 10
+    },
+    "LZ78Y Prediction [bitstring]": {
+     "mean": 0.9987978,
+     "lo": 0.99841989149922,
+     "hi": 0.99917570850078,
+     "n": 10
+    },
+    "Lag Prediction [bitstring]": {
+     "mean": 0.9987664,
+     "lo": 0.9985144143280696,
+     "hi": 0.9990183856719305,
+     "n": 10
+    },
+    "Markov [bitstring]": {
+     "mean": 0.9994638,
+     "lo": 0.999364023376292,
+     "hi": 0.999563576623708,
+     "n": 10
+    },
+    "Multi Markov Model with Counting (MultiMMC) Prediction [bitstring]": {
+     "mean": 0.9990016,
+     "lo": 0.9987011811541734,
+     "hi": 0.9993020188458267,
+     "n": 10
+    },
+    "Multi Most Common in Window (MultiMCW) Prediction [bitstring]": {
+     "mean": 0.9959982999999999,
+     "lo": 0.9916709826153087,
+     "hi": 1.000325617384691,
+     "n": 10
+    },
+    "T-Tuple [bitstring]": {
+     "mean": 0.932558,
+     "lo": 0.93082128006145,
+     "hi": 0.93429471993855,
+     "n": 10
+    },
+    "h'": {
+     "mean": 0.9045199,
+     "lo": 0.8942951644213226,
+     "hi": 0.9147446355786775,
+     "n": 10
+    }
+   },
+   "iid": {
+    "H_original": {
+     "mean": 7.880785400000001,
+     "lo": 7.877492951544882,
+     "hi": 7.884077848455119,
+     "n": 10
+    },
+    "H_bitstring": {
+     "mean": 0.9982491,
+     "lo": 0.9980732942807733,
+     "hi": 0.9984249057192267,
+     "n": 10
+    },
+    "min": {
+     "mean": 7.880785400000001,
+     "lo": 7.877492951544882,
+     "hi": 7.884077848455119,
+     "n": 10
+    },
+    "mcv_literal": {
+     "mean": 7.88078556793855,
+     "lo": 7.877493165637423,
+     "hi": 7.884077970239677,
+     "n": 10
+    },
+    "mcv_bitstring": {
+     "mean": 0.998248974721229,
+     "lo": 0.998073022769947,
+     "hi": 0.9984249266725109,
+     "n": 10
+    }
+   },
+   "minus_urandom": {
+    "non_iid:Collision [bitstring]": {
+     "mean": -0.002330499999999991,
+     "lo": -0.009340369324999744,
+     "hi": 0.004679369324999762,
+     "n": 10,
+     "indistinguishable": true
+    },
+    "non_iid:Compression [bitstring]": {
+     "mean": 0.003947900000000004,
+     "lo": -0.016029967696669676,
+     "hi": 0.023925767696669684,
+     "n": 10,
+     "indistinguishable": true
+    },
+    "non_iid:LRS [bitstring]": {
+     "mean": 0.01177640000000001,
+     "lo": -6.775006583866275e-05,
+     "hi": 0.023620550065838682,
+     "n": 10,
+     "indistinguishable": true
+    },
+    "non_iid:LRS [symbol]": {
+     "mean": -0.031656600000000076,
+     "lo": -0.10376708445441866,
+     "hi": 0.04045388445441851,
+     "n": 10,
+     "indistinguishable": true
+    },
+    "non_iid:LZ78Y Prediction [bitstring]": {
+     "mean": 0.0003205999999999931,
+     "lo": -0.00021291381941449238,
+     "hi": 0.0008541138194144786,
+     "n": 10,
+     "indistinguishable": true
+    },
+    "non_iid:LZ78Y Prediction [symbol]": {
+     "mean": 0.005423699999999876,
+     "lo": -0.43041051477572373,
+     "hi": 0.44125791477572346,
+     "n": 10,
+     "indistinguishable": true
+    },
+    "non_iid:Lag Prediction [bitstring]": {
+     "mean": 0.0016457000000000056,
+     "lo": -0.0015005625210181535,
+     "hi": 0.004791962521018165,
+     "n": 10,
+     "indistinguishable": true
+    },
+    "non_iid:Lag Prediction [symbol]": {
+     "mean": 0.1335932999999999,
+     "lo": -0.1653600471584277,
+     "hi": 0.4325466471584275,
+     "n": 10,
+     "indistinguishable": true
+    },
+    "non_iid:Markov [bitstring]": {
+     "mean": 0.00011660000000001114,
+     "lo": -0.00019253654261479662,
+     "hi": 0.00042573654261481887,
+     "n": 10,
+     "indistinguishable": true
+    },
+    "non_iid:Multi Markov Model with Counting (MultiMMC) Prediction [bitstring]": {
+     "mean": 0.0004845999999999906,
+     "lo": -0.00014061234436426798,
+     "hi": 0.001109812344364249,
+     "n": 10,
+     "indistinguishable": true
+    },
+    "non_iid:Multi Markov Model with Counting (MultiMMC) Prediction [symbol]": {
+     "mean": 0.005713700000000088,
+     "lo": -0.43031917280778587,
+     "hi": 0.44174657280778606,
+     "n": 10,
+     "indistinguishable": true
+    },
+    "non_iid:Multi Most Common in Window (MultiMCW) Prediction [bitstring]": {
+     "mean": -0.002756800000000015,
+     "lo": -0.006971503664170405,
+     "hi": 0.001457903664170375,
+     "n": 10,
+     "indistinguishable": true
+    },
+    "non_iid:Multi Most Common in Window (MultiMCW) Prediction [symbol]": {
+     "mean": -0.1177791,
+     "lo": -0.41486127312838095,
+     "hi": 0.17930307312838092,
+     "n": 10,
+     "indistinguishable": true
+    },
+    "non_iid:T-Tuple [bitstring]": {
+     "mean": 0.0016189999999999926,
+     "lo": 0.00012781841092267027,
+     "hi": 0.0031101815890773148,
+     "n": 10,
+     "indistinguishable": false
+    },
+    "non_iid:T-Tuple [symbol]": {
+     "mean": -0.10777820000000009,
+     "lo": -0.4107104083197769,
+     "hi": 0.1951540083197767,
+     "n": 10,
+     "indistinguishable": true
+    },
+    "non_iid:H_original": {
+     "mean": -0.004961999999999999,
+     "lo": -0.305265905760569,
+     "hi": 0.29534190576056896,
+     "n": 10,
+     "indistinguishable": true
+    },
+    "non_iid:H_bitstring": {
+     "mean": 0.0026576999999999964,
+     "lo": -0.01556714423179123,
+     "hi": 0.02088254423179122,
+     "n": 10,
+     "indistinguishable": true
+    },
+    "non_iid:min": {
+     "mean": 0.008436099999999946,
+     "lo": -0.20642076381031838,
+     "hi": 0.22329296381031827,
+     "n": 10,
+     "indistinguishable": true
+    },
+    "conditioned:Collision [bitstring]": {
+     "mean": -0.002330499999999991,
+     "lo": -0.009340369324999744,
+     "hi": 0.004679369324999762,
+     "n": 10,
+     "indistinguishable": true
+    },
+    "conditioned:Compression [bitstring]": {
+     "mean": 0.003947900000000004,
+     "lo": -0.016029967696669676,
+     "hi": 0.023925767696669684,
+     "n": 10,
+     "indistinguishable": true
+    },
+    "conditioned:LRS [bitstring]": {
+     "mean": 0.01177640000000001,
+     "lo": -6.775006583866275e-05,
+     "hi": 0.023620550065838682,
+     "n": 10,
+     "indistinguishable": true
+    },
+    "conditioned:LZ78Y Prediction [bitstring]": {
+     "mean": 0.0003205999999999931,
+     "lo": -0.00021291381941449238,
+     "hi": 0.0008541138194144786,
+     "n": 10,
+     "indistinguishable": true
+    },
+    "conditioned:Lag Prediction [bitstring]": {
+     "mean": 0.0016457000000000056,
+     "lo": -0.0015005625210181535,
+     "hi": 0.004791962521018165,
+     "n": 10,
+     "indistinguishable": true
+    },
+    "conditioned:Markov [bitstring]": {
+     "mean": 0.00011660000000001114,
+     "lo": -0.00019253654261479662,
+     "hi": 0.00042573654261481887,
+     "n": 10,
+     "indistinguishable": true
+    },
+    "conditioned:Multi Markov Model with Counting (MultiMMC) Prediction [bitstring]": {
+     "mean": 0.0004845999999999906,
+     "lo": -0.00014061234436426798,
+     "hi": 0.001109812344364249,
+     "n": 10,
+     "indistinguishable": true
+    },
+    "conditioned:Multi Most Common in Window (MultiMCW) Prediction [bitstring]": {
+     "mean": -0.002756800000000015,
+     "lo": -0.006971503664170405,
+     "hi": 0.001457903664170375,
+     "n": 10,
+     "indistinguishable": true
+    },
+    "conditioned:T-Tuple [bitstring]": {
+     "mean": 0.0016189999999999926,
+     "lo": 0.00012781841092267027,
+     "hi": 0.0031101815890773148,
+     "n": 10,
+     "indistinguishable": false
+    },
+    "conditioned:h'": {
+     "mean": 0.0026576999999999964,
+     "lo": -0.01556714423179123,
+     "hi": 0.02088254423179122,
+     "n": 10,
+     "indistinguishable": true
+    }
+   }
+  },
+  "urandom": {
+   "iid_pass": 9,
+   "runs": 10,
+   "non_iid": {
+    "Collision [bitstring]": {
+     "mean": 0.9525232000000001,
+     "lo": 0.9488845317912782,
+     "hi": 0.9561618682087221,
+     "n": 10
+    },
+    "Compression [bitstring]": {
+     "mean": 0.9018622000000001,
+     "lo": 0.8926201704970242,
+     "hi": 0.9111042295029759,
+     "n": 10
+    },
+    "LRS [bitstring]": {
+     "mean": 0.9766956999999999,
+     "lo": 0.9631555508831835,
+     "hi": 0.9902358491168164,
+     "n": 10
+    },
+    "LRS [symbol]": {
+     "mean": 7.822448400000001,
+     "lo": 7.718677187768302,
+     "hi": 7.9262196122317,
+     "n": 10
+    },
+    "LZ78Y Prediction [bitstring]": {
+     "mean": 0.9984772,
+     "lo": 0.9981392658470539,
+     "hi": 0.998815134152946,
+     "n": 10
+    },
+    "LZ78Y Prediction [symbol]": {
+     "mean": 7.8036113,
+     "lo": 7.510580931527298,
+     "hi": 8.096641668472703,
+     "n": 10
+    },
+    "Lag Prediction [bitstring]": {
+     "mean": 0.9971207,
+     "lo": 0.9939552156074263,
+     "hi": 1.0002861843925737,
+     "n": 10
+    },
+    "Lag Prediction [symbol]": {
+     "mean": 7.8165306,
+     "lo": 7.519887479837737,
+     "hi": 8.113173720162262,
+     "n": 10
+    },
+    "Markov [bitstring]": {
+     "mean": 0.9993472000000001,
+     "lo": 0.9990948300387666,
+     "hi": 0.9995995699612336,
+     "n": 10
+    },
+    "Multi Markov Model with Counting (MultiMMC) Prediction [bitstring]": {
+     "mean": 0.998517,
+     "lo": 0.9979346197518617,
+     "hi": 0.9990993802481383,
+     "n": 10
+    },
+    "Multi Markov Model with Counting (MultiMMC) Prediction [symbol]": {
+     "mean": 7.803594800000001,
+     "lo": 7.510572193833222,
+     "hi": 8.096617406166779,
+     "n": 10
+    },
+    "Multi Most Common in Window (MultiMCW) Prediction [bitstring]": {
+     "mean": 0.9987551,
+     "lo": 0.9982958713557897,
+     "hi": 0.9992143286442103,
+     "n": 10
+    },
+    "Multi Most Common in Window (MultiMCW) Prediction [symbol]": {
+     "mean": 7.9390035,
+     "lo": 7.927090337708411,
+     "hi": 7.950916662291589,
+     "n": 10
+    },
+    "T-Tuple [bitstring]": {
+     "mean": 0.9309390000000001,
+     "lo": 0.928641530202058,
+     "hi": 0.9332364697979422,
+     "n": 10
+    },
+    "T-Tuple [symbol]": {
+     "mean": 7.614540700000001,
+     "lo": 7.4117845849477435,
+     "hi": 7.817296815052258,
+     "n": 10
+    },
+    "H_original": {
+     "mean": 7.3324424,
+     "lo": 7.034195926804628,
+     "hi": 7.630688873195371,
+     "n": 10
+    },
+    "H_bitstring": {
+     "mean": 0.9018622000000001,
+     "lo": 0.8926201704970242,
+     "hi": 0.9111042295029759,
+     "n": 10
+    },
+    "min": {
+     "mean": 7.0933972,
+     "lo": 6.910174237870972,
+     "hi": 7.276620162129028,
+     "n": 10
+    }
+   },
+   "conditioned": {
+    "Collision [bitstring]": {
+     "mean": 0.9525232000000001,
+     "lo": 0.9488845317912782,
+     "hi": 0.9561618682087221,
+     "n": 10
+    },
+    "Compression [bitstring]": {
+     "mean": 0.9018622000000001,
+     "lo": 0.8926201704970242,
+     "hi": 0.9111042295029759,
+     "n": 10
+    },
+    "LRS [bitstring]": {
+     "mean": 0.9766956999999999,
+     "lo": 0.9631555508831835,
+     "hi": 0.9902358491168164,
+     "n": 10
+    },
+    "LZ78Y Prediction [bitstring]": {
+     "mean": 0.9984772,
+     "lo": 0.9981392658470539,
+     "hi": 0.998815134152946,
+     "n": 10
+    },
+    "Lag Prediction [bitstring]": {
+     "mean": 0.9971207,
+     "lo": 0.9939552156074263,
+     "hi": 1.0002861843925737,
+     "n": 10
+    },
+    "Markov [bitstring]": {
+     "mean": 0.9993472000000001,
+     "lo": 0.9990948300387666,
+     "hi": 0.9995995699612336,
+     "n": 10
+    },
+    "Multi Markov Model with Counting (MultiMMC) Prediction [bitstring]": {
+     "mean": 0.998517,
+     "lo": 0.9979346197518617,
+     "hi": 0.9990993802481383,
+     "n": 10
+    },
+    "Multi Most Common in Window (MultiMCW) Prediction [bitstring]": {
+     "mean": 0.9987551,
+     "lo": 0.9982958713557897,
+     "hi": 0.9992143286442103,
+     "n": 10
+    },
+    "T-Tuple [bitstring]": {
+     "mean": 0.9309390000000001,
+     "lo": 0.928641530202058,
+     "hi": 0.9332364697979422,
+     "n": 10
+    },
+    "h'": {
+     "mean": 0.9018622000000001,
+     "lo": 0.8926201704970242,
+     "hi": 0.9111042295029759,
+     "n": 10
+    }
+   },
+   "iid": {
+    "H_original": {
+     "mean": 7.8826026,
+     "lo": 7.877078309696553,
+     "hi": 7.888126890303448,
+     "n": 10
+    },
+    "H_bitstring": {
+     "mean": 0.9980995,
+     "lo": 0.9978757595361134,
+     "hi": 0.9983232404638867,
+     "n": 10
+    },
+    "min": {
+     "mean": 7.8826026,
+     "lo": 7.877078309696553,
+     "hi": 7.888126890303448,
+     "n": 10
+    },
+    "mcv_literal": {
+     "mean": 7.882602485077882,
+     "lo": 7.87707823500435,
+     "hi": 7.888126735151414,
+     "n": 10
+    },
+    "mcv_bitstring": {
+     "mean": 0.9980994600862948,
+     "lo": 0.9978757703900666,
+     "hi": 0.998323149782523,
+     "n": 10
+    }
+   }
+  }
+ },
+ "restart": {
+  "emn": {
+   "runs": [
+    {
+     "passed": true,
+     "sanity_failed": false,
+     "H_I_given": 7.1018333,
+     "H_I": 7.101833,
+     "H_r": 7.353758,
+     "H_c": 7.353758,
+     "min": 7.101833
+    },
+    {
+     "passed": true,
+     "sanity_failed": false,
+     "H_I_given": 7.1018333,
+     "H_I": 7.101833,
+     "H_r": 7.333766,
+     "H_c": 7.885156,
+     "min": 7.101833
+    },
+    {
+     "passed": true,
+     "sanity_failed": false,
+     "H_I_given": 7.1018333,
+     "H_I": 7.101833,
+     "H_r": 7.353758,
+     "H_c": 7.333766,
+     "min": 7.101833
+    },
+    {
+     "passed": true,
+     "sanity_failed": false,
+     "H_I_given": 7.1018333,
+     "H_I": 7.101833,
+     "H_r": 7.353758,
+     "H_c": 7.718814,
+     "min": 7.101833
+    },
+    {
+     "passed": true,
+     "sanity_failed": false,
+     "H_I_given": 7.1018333,
+     "H_I": 7.101833,
+     "H_r": 7.718814,
+     "H_c": 7.718814,
+     "min": 7.101833
+    },
+    {
+     "passed": true,
+     "sanity_failed": false,
+     "H_I_given": 7.1018333,
+     "H_I": 7.101833,
+     "H_r": 6.442724,
+     "H_c": 7.353758,
+     "min": 6.442724
+    },
+    {
+     "passed": true,
+     "sanity_failed": false,
+     "H_I_given": 7.1018333,
+     "H_I": 7.101833,
+     "H_r": 7.353758,
+     "H_c": 7.888988,
+     "min": 7.101833
+    },
+    {
+     "passed": true,
+     "sanity_failed": false,
+     "H_I_given": 7.1018333,
+     "H_I": 7.101833,
+     "H_r": 7.874066,
+     "H_c": 7.874066,
+     "min": 7.101833
+    },
+    {
+     "passed": true,
+     "sanity_failed": false,
+     "H_I_given": 7.1018333,
+     "H_I": 7.101833,
+     "H_r": 7.333766,
+     "H_c": 7.29539,
+     "min": 7.101833
+    },
+    {
+     "passed": true,
+     "sanity_failed": false,
+     "H_I_given": 7.1018333,
+     "H_I": 7.101833,
+     "H_r": 7.353758,
+     "H_c": 6.638383,
+     "min": 6.638383
+    }
+   ],
+   "passed": 10,
+   "of": 10,
+   "H_r": {
+    "mean": 7.3471926,
+    "lo": 7.082288720509854,
+    "hi": 7.612096479490146,
+    "n": 10
+   },
+   "H_c": {
+    "mean": 7.506089300000001,
+    "lo": 7.2250154525515855,
+    "hi": 7.787163147448417,
+    "n": 10
+   },
+   "H_I": 7.1018333,
+   "H_r_minus_urandom": {
+    "mean": -0.09348709999999993,
+    "lo": -0.5642981477677491,
+    "hi": 0.3773239477677493,
+    "n": 10,
+    "indistinguishable": true
+   },
+   "H_c_minus_urandom": {
+    "mean": 0.1026116000000001,
+    "lo": -0.308018030823851,
+    "hi": 0.5132412308238512,
+    "n": 10,
+    "indistinguishable": true
+   }
+  },
+  "urandom": {
+   "runs": [
+    {
+     "passed": true,
+     "sanity_failed": false,
+     "H_I_given": 7.0933972,
+     "H_I": 7.093397,
+     "H_r": 7.353758,
+     "H_c": 7.353758,
+     "min": 7.093397
+    },
+    {
+     "passed": true,
+     "sanity_failed": false,
+     "H_I_given": 7.0933972,
+     "H_I": 7.093397,
+     "H_r": 6.638399,
+     "H_c": 7.895632,
+     "min": 6.638399
+    },
+    {
+     "passed": true,
+     "sanity_failed": false,
+     "H_I_given": 7.0933972,
+     "H_I": 7.093397,
+     "H_r": 7.353758,
+     "H_c": 7.353758,
+     "min": 7.093397
+    },
+    {
+     "passed": true,
+     "sanity_failed": false,
+     "H_I_given": 7.0933972,
+     "H_I": 7.093397,
+     "H_r": 7.718814,
+     "H_c": 7.333766,
+     "min": 7.093397
+    },
+    {
+     "passed": true,
+     "sanity_failed": false,
+     "H_I_given": 7.0933972,
+     "H_I": 7.093397,
+     "H_r": 7.718814,
+     "H_c": 7.31432,
+     "min": 7.093397
+    },
+    {
+     "passed": true,
+     "sanity_failed": false,
+     "H_I_given": 7.0933972,
+     "H_I": 7.093397,
+     "H_r": 7.882375,
+     "H_c": 7.353758,
+     "min": 7.093397
+    },
+    {
+     "passed": true,
+     "sanity_failed": false,
+     "H_I_given": 7.0933972,
+     "H_I": 7.093397,
+     "H_r": 7.892831,
+     "H_c": 6.638399,
+     "min": 6.638399
+    },
+    {
+     "passed": true,
+     "sanity_failed": false,
+     "H_I_given": 7.0933972,
+     "H_I": 7.093397,
+     "H_r": 7.353758,
+     "H_c": 7.718814,
+     "min": 7.093397
+    },
+    {
+     "passed": true,
+     "sanity_failed": false,
+     "H_I_given": 7.0933972,
+     "H_I": 7.093397,
+     "H_r": 6.638405,
+     "H_c": 7.353758,
+     "min": 6.638405
+    },
+    {
+     "passed": true,
+     "sanity_failed": false,
+     "H_I_given": 7.0933972,
+     "H_I": 7.093397,
+     "H_r": 7.855885,
+     "H_c": 7.718814,
+     "min": 7.093397
+    }
+   ],
+   "passed": 10,
+   "of": 10,
+   "H_r": {
+    "mean": 7.4406797,
+    "lo": 7.100408136391839,
+    "hi": 7.78095126360816,
+    "n": 10
+   },
+   "H_c": {
+    "mean": 7.403477700000001,
+    "lo": 7.159254754992565,
+    "hi": 7.647700645007436,
+    "n": 10
+   },
+   "H_I": 7.0933972
+  }
+ },
+ "captures": {
+  "dead_http": [
+   {
+    "sha256": "282ace0693a266046462b4ce3cc03d7f490aae4a20244bb5ab1e79a787755b9e",
+    "iid": {
+     "passed": true,
+     "failed": false,
+     "mcv_literal": 7.887593418642187,
+     "mcv_bitstring": 0.998420114194791,
+     "H_original": 7.887593,
+     "H_bitstring": 0.99842,
+     "min": 7.887593
+    },
+    "non_iid": {
+     "estimators": {
+      "Collision [bitstring]": 0.941985,
+      "Markov [bitstring]": 0.999273,
+      "Compression [bitstring]": 0.913516,
+      "T-Tuple [bitstring]": 0.923703,
+      "T-Tuple [symbol]": 7.887593,
+      "LRS [bitstring]": 0.995579,
+      "LRS [symbol]": 7.928188,
+      "Multi Most Common in Window (MultiMCW) Prediction [bitstring]": 0.998901,
+      "Multi Most Common in Window (MultiMCW) Prediction [symbol]": 6.638383,
+      "Lag Prediction [bitstring]": 0.999154,
+      "Lag Prediction [symbol]": 7.954297,
+      "Multi Markov Model with Counting (MultiMMC) Prediction [bitstring]": 0.999493,
+      "Multi Markov Model with Counting (MultiMMC) Prediction [symbol]": 7.918237,
+      "LZ78Y Prediction [bitstring]": 0.999343,
+      "LZ78Y Prediction [symbol]": 7.918928
+     },
+     "H_original": 6.638383,
+     "H_bitstring": 0.913516,
+     "min": 6.638383
+    },
+    "conditioned": {
+     "estimators": {
+      "Collision [bitstring]": 0.941985,
+      "Markov [bitstring]": 0.999273,
+      "Compression [bitstring]": 0.913516,
+      "T-Tuple [bitstring]": 0.923703,
+      "LRS [bitstring]": 0.995579,
+      "Multi Most Common in Window (MultiMCW) Prediction [bitstring]": 0.998901,
+      "Lag Prediction [bitstring]": 0.999154,
+      "Multi Markov Model with Counting (MultiMMC) Prediction [bitstring]": 0.999493,
+      "LZ78Y Prediction [bitstring]": 0.999343
+     },
+     "h'": 0.913516
+    }
+   },
+   {
+    "sha256": "61c179224f32f63e961e934eb4e4a1be6a6adb58f036e2f97c9eea01baa57ebd",
+    "iid": {
+     "passed": true,
+     "failed": false,
+     "mcv_literal": 7.888290610082056,
+     "mcv_bitstring": 0.9982399859783704,
+     "H_original": 7.888291,
+     "H_bitstring": 0.99824,
+     "min": 7.888291
+    },
+    "non_iid": {
+     "estimators": {
+      "Collision [bitstring]": 0.942303,
+      "Markov [bitstring]": 0.999369,
+      "Compression [bitstring]": 0.894668,
+      "T-Tuple [bitstring]": 0.931491,
+      "T-Tuple [symbol]": 7.888291,
+      "LRS [bitstring]": 0.995918,
+      "LRS [symbol]": 7.928188,
+      "Multi Most Common in Window (MultiMCW) Prediction [bitstring]": 0.998026,
+      "Multi Most Common in Window (MultiMCW) Prediction [symbol]": 7.924573,
+      "Lag Prediction [bitstring]": 0.998251,
+      "Lag Prediction [symbol]": 7.906184,
+      "Multi Markov Model with Counting (MultiMMC) Prediction [bitstring]": 0.998449,
+      "Multi Markov Model with Counting (MultiMMC) Prediction [symbol]": 7.928601,
+      "LZ78Y Prediction [bitstring]": 0.999059,
+      "LZ78Y Prediction [symbol]": 7.928221
+     },
+     "H_original": 7.888291,
+     "H_bitstring": 0.894668,
+     "min": 7.157343
+    },
+    "conditioned": {
+     "estimators": {
+      "Collision [bitstring]": 0.942303,
+      "Markov [bitstring]": 0.999369,
+      "Compression [bitstring]": 0.894668,
+      "T-Tuple [bitstring]": 0.931491,
+      "LRS [bitstring]": 0.995918,
+      "Multi Most Common in Window (MultiMCW) Prediction [bitstring]": 0.998026,
+      "Lag Prediction [bitstring]": 0.998251,
+      "Multi Markov Model with Counting (MultiMMC) Prediction [bitstring]": 0.998449,
+      "LZ78Y Prediction [bitstring]": 0.999059
+     },
+     "h'": 0.894668
+    }
+   },
+   {
+    "sha256": "ba5538f16cbdbe24feb92b838662e15e4410348366175bb5a475f00436b318e6",
+    "iid": {
+     "passed": true,
+     "failed": false,
+     "mcv_literal": 7.88480805137483,
+     "mcv_bitstring": 0.9979446244254438,
+     "H_original": 7.884808,
+     "H_bitstring": 0.997945,
+     "min": 7.884808
+    },
+    "non_iid": {
+     "estimators": {
+      "Collision [bitstring]": 0.942809,
+      "Markov [bitstring]": 0.998647,
+      "Compression [bitstring]": 0.895925,
+      "T-Tuple [bitstring]": 0.927497,
+      "T-Tuple [symbol]": 7.353758,
+      "LRS [bitstring]": 0.973446,
+      "LRS [symbol]": 7.940072,
+      "Multi Most Common in Window (MultiMCW) Prediction [bitstring]": 0.997894,
+      "Multi Most Common in Window (MultiMCW) Prediction [symbol]": 7.946923,
+      "Lag Prediction [bitstring]": 0.998225,
+      "Lag Prediction [symbol]": 7.913972,
+      "Multi Markov Model with Counting (MultiMMC) Prediction [bitstring]": 0.998238,
+      "Multi Markov Model with Counting (MultiMMC) Prediction [symbol]": 7.95722,
+      "LZ78Y Prediction [bitstring]": 0.998406,
+      "LZ78Y Prediction [symbol]": 7.958297
+     },
+     "H_original": 7.353758,
+     "H_bitstring": 0.895925,
+     "min": 7.167402
+    },
+    "conditioned": {
+     "estimators": {
+      "Collision [bitstring]": 0.942809,
+      "Markov [bitstring]": 0.998647,
+      "Compression [bitstring]": 0.895925,
+      "T-Tuple [bitstring]": 0.927497,
+      "LRS [bitstring]": 0.973446,
+      "Multi Most Common in Window (MultiMCW) Prediction [bitstring]": 0.997894,
+      "Lag Prediction [bitstring]": 0.998225,
+      "Multi Markov Model with Counting (MultiMMC) Prediction [bitstring]": 0.998238,
+      "LZ78Y Prediction [bitstring]": 0.998406
+     },
+     "h'": 0.895925
+    }
+   },
+   {
+    "sha256": "044a2d0dccab4354263e524bb51972ce451e04fa497109c82ad75a05fb84aa27",
+    "iid": {
+     "passed": true,
+     "failed": false,
+     "mcv_literal": 7.878907121291836,
+     "mcv_bitstring": 0.9984853261588622,
+     "H_original": 7.878907,
+     "H_bitstring": 0.998485,
+     "min": 7.878907
+    },
+    "non_iid": {
+     "estimators": {
+      "Collision [bitstring]": 0.924001,
+      "Markov [bitstring]": 0.998724,
+      "Compression [bitstring]": 0.913982,
+      "T-Tuple [bitstring]": 0.935706,
+      "T-Tuple [symbol]": 7.878907,
+      "LRS [bitstring]": 0.995506,
+      "LRS [symbol]": 7.940396,
+      "Multi Most Common in Window (MultiMCW) Prediction [bitstring]": 0.998438,
+      "Multi Most Common in Window (MultiMCW) Prediction [symbol]": 7.968153,
+      "Lag Prediction [bitstring]": 0.99819,
+      "Lag Prediction [symbol]": 7.96898,
+      "Multi Markov Model with Counting (MultiMMC) Prediction [bitstring]": 0.998522,
+      "Multi Markov Model with Counting (MultiMMC) Prediction [symbol]": 7.956489,
+      "LZ78Y Prediction [bitstring]": 0.997895,
+      "LZ78Y Prediction [symbol]": 7.957565
+     },
+     "H_original": 7.878907,
+     "H_bitstring": 0.913982,
+     "min": 7.311856
+    },
+    "conditioned": {
+     "estimators": {
+      "Collision [bitstring]": 0.924001,
+      "Markov [bitstring]": 0.998724,
+      "Compression [bitstring]": 0.913982,
+      "T-Tuple [bitstring]": 0.935706,
+      "LRS [bitstring]": 0.995506,
+      "Multi Most Common in Window (MultiMCW) Prediction [bitstring]": 0.998438,
+      "Lag Prediction [bitstring]": 0.99819,
+      "Multi Markov Model with Counting (MultiMMC) Prediction [bitstring]": 0.998522,
+      "LZ78Y Prediction [bitstring]": 0.997895
+     },
+     "h'": 0.913982
+    }
+   },
+   {
+    "sha256": "eff73452568b75ac38fe45d000a4c5fdc0e6ccb2c8e57323d7773b8114b7b2d3",
+    "iid": {
+     "passed": true,
+     "failed": false,
+     "mcv_literal": 7.886896567383926,
+     "mcv_bitstring": 0.9978466642035346,
+     "H_original": 7.886897,
+     "H_bitstring": 0.997847,
+     "min": 7.886897
+    },
+    "non_iid": {
+     "estimators": {
+      "Collision [bitstring]": 0.942809,
+      "Markov [bitstring]": 0.99929,
+      "Compression [bitstring]": 0.925946,
+      "T-Tuple [bitstring]": 0.933569,
+      "T-Tuple [symbol]": 7.886897,
+      "LRS [bitstring]": 0.996892,
+      "LRS [symbol]": 7.941763,
+      "Multi Most Common in Window (MultiMCW) Prediction [bitstring]": 0.998842,
+      "Multi Most Common in Window (MultiMCW) Prediction [symbol]": 7.972215,
+      "Lag Prediction [bitstring]": 0.999246,
+      "Lag Prediction [symbol]": 7.958686,
+      "Multi Markov Model with Counting (MultiMMC) Prediction [bitstring]": 0.997847,
+      "Multi Markov Model with Counting (MultiMMC) Prediction [symbol]": 7.922517,
+      "LZ78Y Prediction [bitstring]": 0.997924,
+      "LZ78Y Prediction [symbol]": 7.922138
+     },
+     "H_original": 7.886897,
+     "H_bitstring": 0.925946,
+     "min": 7.407571
+    },
+    "conditioned": {
+     "estimators": {
+      "Collision [bitstring]": 0.942809,
+      "Markov [bitstring]": 0.99929,
+      "Compression [bitstring]": 0.925946,
+      "T-Tuple [bitstring]": 0.933569,
+      "LRS [bitstring]": 0.996892,
+      "Multi Most Common in Window (MultiMCW) Prediction [bitstring]": 0.998842,
+      "Lag Prediction [bitstring]": 0.999246,
+      "Multi Markov Model with Counting (MultiMMC) Prediction [bitstring]": 0.997847,
+      "LZ78Y Prediction [bitstring]": 0.997924
+     },
+     "h'": 0.925946
+    }
+   },
+   {
+    "sha256": "59db079c33dce5bc422e736640b5cff8459a425aa93c4b240f74654a833cb0b3",
+    "iid": {
+     "passed": true,
+     "failed": false,
+     "mcv_literal": 7.876138626788902,
+     "mcv_bitstring": 0.9982947425747722,
+     "H_original": 7.876139,
+     "H_bitstring": 0.998295,
+     "min": 7.876139
+    },
+    "non_iid": {
+     "estimators": {
+      "Collision [bitstring]": 0.949764,
+      "Markov [bitstring]": 0.999572,
+      "Compression [bitstring]": 0.908316,
+      "T-Tuple [bitstring]": 0.931491,
+      "T-Tuple [symbol]": 7.31432,
+      "LRS [bitstring]": 0.995431,
+      "LRS [symbol]": 7.522373,
+      "Multi Most Common in Window (MultiMCW) Prediction [bitstring]": 0.998458,
+      "Multi Most Common in Window (MultiMCW) Prediction [symbol]": 7.919218,
+      "Lag Prediction [bitstring]": 0.998028,
+      "Lag Prediction [symbol]": 7.92002,
+      "Multi Markov Model with Counting (MultiMMC) Prediction [bitstring]": 0.999366,
+      "Multi Markov Model with Counting (MultiMMC) Prediction [symbol]": 7.926451,
+      "LZ78Y Prediction [bitstring]": 0.998946,
+      "LZ78Y Prediction [symbol]": 7.925713
+     },
+     "H_original": 7.31432,
+     "H_bitstring": 0.908316,
+     "min": 7.266524
+    },
+    "conditioned": {
+     "estimators": {
+      "Collision [bitstring]": 0.949764,
+      "Markov [bitstring]": 0.999572,
+      "Compression [bitstring]": 0.908316,
+      "T-Tuple [bitstring]": 0.931491,
+      "LRS [bitstring]": 0.995431,
+      "Multi Most Common in Window (MultiMCW) Prediction [bitstring]": 0.998458,
+      "Lag Prediction [bitstring]": 0.998028,
+      "Multi Markov Model with Counting (MultiMMC) Prediction [bitstring]": 0.999366,
+      "LZ78Y Prediction [bitstring]": 0.998946
+     },
+     "h'": 0.908316
+    }
+   },
+   {
+    "sha256": "0c9f844c819f71efe12e9daa0cc6c98a2f0dc290946405ee96d821eb7a8aa7cd",
+    "iid": {
+     "passed": true,
+     "failed": false,
+     "mcv_literal": 7.887593418642187,
+     "mcv_bitstring": 0.9981315596456874,
+     "H_original": 7.887593,
+     "H_bitstring": 0.998132,
+     "min": 7.887593
+    },
+    "non_iid": {
+     "estimators": {
+      "Collision [bitstring]": 0.939737,
+      "Markov [bitstring]": 0.999037,
+      "Compression [bitstring]": 0.91134,
+      "T-Tuple [bitstring]": 0.931491,
+      "T-Tuple [symbol]": 7.333766,
+      "LRS [bitstring]": 0.992486,
+      "LRS [symbol]": 7.90011,
+      "Multi Most Common in Window (MultiMCW) Prediction [bitstring]": 0.998251,
+      "Multi Most Common in Window (MultiMCW) Prediction [symbol]": 7.957864,
+      "Lag Prediction [bitstring]": 0.998215,
+      "Lag Prediction [symbol]": 7.922161,
+      "Multi Markov Model with Counting (MultiMMC) Prediction [bitstring]": 0.998579,
+      "Multi Markov Model with Counting (MultiMMC) Prediction [symbol]": 7.944833,
+      "LZ78Y Prediction [bitstring]": 0.998683,
+      "LZ78Y Prediction [symbol]": 7.944811
+     },
+     "H_original": 7.333766,
+     "H_bitstring": 0.91134,
+     "min": 7.290722
+    },
+    "conditioned": {
+     "estimators": {
+      "Collision [bitstring]": 0.939737,
+      "Markov [bitstring]": 0.999037,
+      "Compression [bitstring]": 0.91134,
+      "T-Tuple [bitstring]": 0.931491,
+      "LRS [bitstring]": 0.992486,
+      "Multi Most Common in Window (MultiMCW) Prediction [bitstring]": 0.998251,
+      "Lag Prediction [bitstring]": 0.998215,
+      "Multi Markov Model with Counting (MultiMMC) Prediction [bitstring]": 0.998579,
+      "LZ78Y Prediction [bitstring]": 0.998683
+     },
+     "h'": 0.91134
+    }
+   },
+   {
+    "sha256": "6013c4a817705f5607be276d138495deabbad1546019884ef7ef474874331ac7",
+    "iid": {
+     "passed": true,
+     "failed": false,
+     "mcv_literal": 7.886548269218929,
+     "mcv_bitstring": 0.9982828544527175,
+     "H_original": 7.886548,
+     "H_bitstring": 0.998283,
+     "min": 7.886548
+    },
+    "non_iid": {
+     "estimators": {
+      "Collision [bitstring]": 0.950165,
+      "Markov [bitstring]": 0.999677,
+      "Compression [bitstring]": 0.875992,
+      "T-Tuple [bitstring]": 0.931491,
+      "T-Tuple [symbol]": 7.333766,
+      "LRS [bitstring]": 0.998667,
+      "LRS [symbol]": 7.937064,
+      "Multi Most Common in Window (MultiMCW) Prediction [bitstring]": 0.998982,
+      "Multi Most Common in Window (MultiMCW) Prediction [symbol]": 7.887154,
+      "Lag Prediction [bitstring]": 0.998517,
+      "Lag Prediction [symbol]": 7.977491,
+      "Multi Markov Model with Counting (MultiMMC) Prediction [bitstring]": 0.998377,
+      "Multi Markov Model with Counting (MultiMMC) Prediction [symbol]": 7.949557,
+      "LZ78Y Prediction [bitstring]": 0.999359,
+      "LZ78Y Prediction [symbol]": 7.949899
+     },
+     "H_original": 7.333766,
+     "H_bitstring": 0.875992,
+     "min": 7.007934
+    },
+    "conditioned": {
+     "estimators": {
+      "Collision [bitstring]": 0.950165,
+      "Markov [bitstring]": 0.999677,
+      "Compression [bitstring]": 0.875992,
+      "T-Tuple [bitstring]": 0.931491,
+      "LRS [bitstring]": 0.998667,
+      "Multi Most Common in Window (MultiMCW) Prediction [bitstring]": 0.998982,
+      "Lag Prediction [bitstring]": 0.998517,
+      "Multi Markov Model with Counting (MultiMMC) Prediction [bitstring]": 0.998377,
+      "LZ78Y Prediction [bitstring]": 0.999359
+     },
+     "h'": 0.875992
+    }
+   },
+   {
+    "sha256": "9a34d7141f1d1ac5ab87bb113a05682d5c9cd1a8c74d6a0a8acf0fbcc47a399c",
+    "iid": {
+     "passed": true,
+     "failed": false,
+     "mcv_literal": 7.878907121291836,
+     "mcv_bitstring": 0.9979539886188068,
+     "H_original": 7.878907,
+     "H_bitstring": 0.997954,
+     "min": 7.878907
+    },
+    "non_iid": {
+     "estimators": {
+      "Collision [bitstring]": 0.930729,
+      "Markov [bitstring]": 0.998697,
+      "Compression [bitstring]": 0.884539,
+      "T-Tuple [bitstring]": 0.929468,
+      "T-Tuple [symbol]": 7.878907,
+      "LRS [bitstring]": 0.973446,
+      "LRS [symbol]": 7.911076,
+      "Multi Most Common in Window (MultiMCW) Prediction [bitstring]": 0.998283,
+      "Multi Most Common in Window (MultiMCW) Prediction [symbol]": 7.962999,
+      "Lag Prediction [bitstring]": 0.984572,
+      "Lag Prediction [symbol]": 7.949558,
+      "Multi Markov Model with Counting (MultiMMC) Prediction [bitstring]": 0.997955,
+      "Multi Markov Model with Counting (MultiMMC) Prediction [symbol]": 7.958685,
+      "LZ78Y Prediction [bitstring]": 0.998425,
+      "LZ78Y Prediction [symbol]": 7.957565
+     },
+     "H_original": 7.878907,
+     "H_bitstring": 0.884539,
+     "min": 7.076312
+    },
+    "conditioned": {
+     "estimators": {
+      "Collision [bitstring]": 0.930729,
+      "Markov [bitstring]": 0.998697,
+      "Compression [bitstring]": 0.884539,
+      "T-Tuple [bitstring]": 0.929468,
+      "LRS [bitstring]": 0.973446,
+      "Multi Most Common in Window (MultiMCW) Prediction [bitstring]": 0.998283,
+      "Lag Prediction [bitstring]": 0.984572,
+      "Multi Markov Model with Counting (MultiMMC) Prediction [bitstring]": 0.997955,
+      "LZ78Y Prediction [bitstring]": 0.998425
+     },
+     "h'": 0.884539
+    }
+   },
+   {
+    "sha256": "4b1f28e490a15153bade6597ac94af421ad0b19b6a6acaf1edca3279750ad705",
+    "iid": {
+     "passed": true,
+     "failed": false,
+     "mcv_literal": 7.8723406880986895,
+     "mcv_bitstring": 0.9978556676225695,
+     "H_original": 7.872341,
+     "H_bitstring": 0.997856,
+     "min": 7.872341
+    },
+    "non_iid": {
+     "estimators": {
+      "Collision [bitstring]": 0.946716,
+      "Markov [bitstring]": 0.99906,
+      "Compression [bitstring]": 0.9034,
+      "T-Tuple [bitstring]": 0.931491,
+      "T-Tuple [symbol]": 7.333766,
+      "LRS [bitstring]": 0.987507,
+      "LRS [symbol]": 7.718814,
+      "Multi Most Common in Window (MultiMCW) Prediction [bitstring]": 0.998741,
+      "Multi Most Common in Window (MultiMCW) Prediction [symbol]": 7.950561,
+      "Lag Prediction [bitstring]": 0.99891,
+      "Lag Prediction [symbol]": 7.940849,
+      "Multi Markov Model with Counting (MultiMMC) Prediction [bitstring]": 0.998705,
+      "Multi Markov Model with Counting (MultiMMC) Prediction [symbol]": 7.910779,
+      "LZ78Y Prediction [bitstring]": 0.998471,
+      "LZ78Y Prediction [symbol]": 7.912175
+     },
+     "H_original": 7.333766,
+     "H_bitstring": 0.9034,
+     "min": 7.2272
+    },
+    "conditioned": {
+     "estimators": {
+      "Collision [bitstring]": 0.946716,
+      "Markov [bitstring]": 0.99906,
+      "Compression [bitstring]": 0.9034,
+      "T-Tuple [bitstring]": 0.931491,
+      "LRS [bitstring]": 0.987507,
+      "Multi Most Common in Window (MultiMCW) Prediction [bitstring]": 0.998741,
+      "Lag Prediction [bitstring]": 0.99891,
+      "Multi Markov Model with Counting (MultiMMC) Prediction [bitstring]": 0.998705,
+      "LZ78Y Prediction [bitstring]": 0.998471
+     },
+     "h'": 0.9034
+    }
+   }
+  ],
+  "emn": [
+   {
+    "sha256": "8e3ca939cdd5268fac3fe25d84a14a63b4c43fc497d59ab74d9b390c492fe536",
+    "iid": {
+     "passed": true,
+     "failed": false,
+     "mcv_literal": 7.88029338358936,
+     "mcv_bitstring": 0.998349861512741,
+     "H_original": 7.880293,
+     "H_bitstring": 0.99835,
+     "min": 7.880293
+    },
+    "non_iid": {
+     "estimators": {
+      "Collision [bitstring]": 0.946297,
+      "Markov [bitstring]": 0.999351,
+      "Compression [bitstring]": 0.907791,
+      "T-Tuple [bitstring]": 0.931491,
+      "T-Tuple [symbol]": 7.353758,
+      "LRS [bitstring]": 0.997807,
+      "LRS [symbol]": 7.925278,
+      "Multi Most Common in Window (MultiMCW) Prediction [bitstring]": 0.999072,
+      "Multi Most Common in Window (MultiMCW) Prediction [symbol]": 6.638383,
+      "Lag Prediction [bitstring]": 0.999297,
+      "Lag Prediction [symbol]": 7.957222,
+      "Multi Markov Model with Counting (MultiMMC) Prediction [bitstring]": 0.998492,
+      "Multi Markov Model with Counting (MultiMMC) Prediction [symbol]": 7.943745,
+      "LZ78Y Prediction [bitstring]": 0.999657,
+      "LZ78Y Prediction [symbol]": 7.943361
+     },
+     "H_original": 6.638383,
+     "H_bitstring": 0.907791,
+     "min": 6.638383
+    },
+    "conditioned": {
+     "estimators": {
+      "Collision [bitstring]": 0.946297,
+      "Markov [bitstring]": 0.999351,
+      "Compression [bitstring]": 0.907791,
+      "T-Tuple [bitstring]": 0.931491,
+      "LRS [bitstring]": 0.997807,
+      "Multi Most Common in Window (MultiMCW) Prediction [bitstring]": 0.999072,
+      "Lag Prediction [bitstring]": 0.999297,
+      "Multi Markov Model with Counting (MultiMMC) Prediction [bitstring]": 0.998492,
+      "LZ78Y Prediction [bitstring]": 0.999657
+     },
+     "h'": 0.907791
+    }
+   },
+   {
+    "sha256": "6349c9c6a4e7171490faaff7eb3ccc06a4eecf64ca780cac80a1b9473d952a16",
+    "iid": {
+     "passed": true,
+     "failed": false,
+     "mcv_literal": 7.8837649375616845,
+     "mcv_bitstring": 0.9979745180248328,
+     "H_original": 7.883765,
+     "H_bitstring": 0.997975,
+     "min": 7.883765
+    },
+    "non_iid": {
+     "estimators": {
+      "Collision [bitstring]": 0.968576,
+      "Markov [bitstring]": 0.999369,
+      "Compression [bitstring]": 0.898437,
+      "T-Tuple [bitstring]": 0.927497,
+      "T-Tuple [symbol]": 7.883765,
+      "LRS [bitstring]": 0.995685,
+      "LRS [symbol]": 7.94196,
+      "Multi Most Common in Window (MultiMCW) Prediction [bitstring]": 0.984571,
+      "Multi Most Common in Window (MultiMCW) Prediction [symbol]": 7.971475,
+      "Lag Prediction [bitstring]": 0.999176,
+      "Lag Prediction [symbol]": 7.955393,
+      "Multi Markov Model with Counting (MultiMMC) Prediction [bitstring]": 0.999057,
+      "Multi Markov Model with Counting (MultiMMC) Prediction [symbol]": 7.987546,
+      "LZ78Y Prediction [bitstring]": 0.998317,
+      "LZ78Y Prediction [symbol]": 7.986777
+     },
+     "H_original": 7.883765,
+     "H_bitstring": 0.898437,
+     "min": 7.187498
+    },
+    "conditioned": {
+     "estimators": {
+      "Collision [bitstring]": 0.968576,
+      "Markov [bitstring]": 0.999369,
+      "Compression [bitstring]": 0.898437,
+      "T-Tuple [bitstring]": 0.927497,
+      "LRS [bitstring]": 0.995685,
+      "Multi Most Common in Window (MultiMCW) Prediction [bitstring]": 0.984571,
+      "Lag Prediction [bitstring]": 0.999176,
+      "Multi Markov Model with Counting (MultiMMC) Prediction [bitstring]": 0.999057,
+      "LZ78Y Prediction [bitstring]": 0.998317
+     },
+     "h'": 0.898437
+    }
+   },
+   {
+    "sha256": "d7ed7ce267b9426db285a5a16038b669db51d68e943d6b74aa305bf270351041",
+    "iid": {
+     "passed": true,
+     "failed": false,
+     "mcv_literal": 7.874411038931859,
+     "mcv_bitstring": 0.9983502217741707,
+     "H_original": 7.874411,
+     "H_bitstring": 0.99835,
+     "min": 7.874411
+    },
+    "non_iid": {
+     "estimators": {
+      "Collision [bitstring]": 0.942745,
+      "Markov [bitstring]": 0.999415,
+      "Compression [bitstring]": 0.913167,
+      "T-Tuple [bitstring]": 0.931491,
+      "T-Tuple [symbol]": 7.353758,
+      "LRS [bitstring]": 0.965562,
+      "LRS [symbol]": 7.718814,
+      "Multi Most Common in Window (MultiMCW) Prediction [bitstring]": 0.998524,
+      "Multi Most Common in Window (MultiMCW) Prediction [symbol]": 7.952019,
+      "Lag Prediction [bitstring]": 0.998637,
+      "Lag Prediction [symbol]": 7.990915,
+      "Multi Markov Model with Counting (MultiMMC) Prediction [bitstring]": 0.99906,
+      "Multi Markov Model with Counting (MultiMMC) Prediction [symbol]": 7.948101,
+      "LZ78Y Prediction [bitstring]": 0.998775,
+      "LZ78Y Prediction [symbol]": 7.94808
+     },
+     "H_original": 7.353758,
+     "H_bitstring": 0.913167,
+     "min": 7.305338
+    },
+    "conditioned": {
+     "estimators": {
+      "Collision [bitstring]": 0.942745,
+      "Markov [bitstring]": 0.999415,
+      "Compression [bitstring]": 0.913167,
+      "T-Tuple [bitstring]": 0.931491,
+      "LRS [bitstring]": 0.965562,
+      "Multi Most Common in Window (MultiMCW) Prediction [bitstring]": 0.998524,
+      "Lag Prediction [bitstring]": 0.998637,
+      "Multi Markov Model with Counting (MultiMMC) Prediction [bitstring]": 0.99906,
+      "LZ78Y Prediction [bitstring]": 0.998775
+     },
+     "h'": 0.913167
+    }
+   },
+   {
+    "sha256": "9c5d54a312fed2701d4d117d17b802bc01aa72845c5720519abe6567046dfc08",
+    "iid": {
+     "passed": true,
+     "failed": false,
+     "mcv_literal": 7.884460262112087,
+     "mcv_bitstring": 0.9979856832631471,
+     "H_original": 7.88446,
+     "H_bitstring": 0.997986,
+     "min": 7.88446
+    },
+    "non_iid": {
+     "estimators": {
+      "Collision [bitstring]": 0.95032,
+      "Markov [bitstring]": 0.999351,
+      "Compression [bitstring]": 0.910575,
+      "T-Tuple [bitstring]": 0.935706,
+      "T-Tuple [symbol]": 7.88446,
+      "LRS [bitstring]": 0.994793,
+      "LRS [symbol]": 7.522373,
+      "Multi Most Common in Window (MultiMCW) Prediction [bitstring]": 0.998839,
+      "Multi Most Common in Window (MultiMCW) Prediction [symbol]": 7.975176,
+      "Lag Prediction [bitstring]": 0.998855,
+      "Lag Prediction [symbol]": 7.898788,
+      "Multi Markov Model with Counting (MultiMMC) Prediction [bitstring]": 0.999446,
+      "Multi Markov Model with Counting (MultiMMC) Prediction [symbol]": 7.930036,
+      "LZ78Y Prediction [bitstring]": 0.998372,
+      "LZ78Y Prediction [symbol]": 7.931452
+     },
+     "H_original": 7.522373,
+     "H_bitstring": 0.910575,
+     "min": 7.284596
+    },
+    "conditioned": {
+     "estimators": {
+      "Collision [bitstring]": 0.95032,
+      "Markov [bitstring]": 0.999351,
+      "Compression [bitstring]": 0.910575,
+      "T-Tuple [bitstring]": 0.935706,
+      "LRS [bitstring]": 0.994793,
+      "Multi Most Common in Window (MultiMCW) Prediction [bitstring]": 0.998839,
+      "Lag Prediction [bitstring]": 0.998855,
+      "Multi Markov Model with Counting (MultiMMC) Prediction [bitstring]": 0.999446,
+      "LZ78Y Prediction [bitstring]": 0.998372
+     },
+     "h'": 0.910575
+    }
+   },
+   {
+    "sha256": "6573a88a3ccc2dce266429f233d91d09f1f179ccbe3525ba2c722098b70bd955",
+    "iid": {
+     "passed": true,
+     "failed": false,
+     "mcv_literal": 7.876484395264145,
+     "mcv_bitstring": 0.9985674758155977,
+     "H_original": 7.876484,
+     "H_bitstring": 0.998567,
+     "min": 7.876484
+    },
+    "non_iid": {
+     "estimators": {
+      "Collision [bitstring]": 0.94636,
+      "Markov [bitstring]": 0.999629,
+      "Compression [bitstring]": 0.887677,
+      "T-Tuple [bitstring]": 0.933569,
+      "T-Tuple [symbol]": 7.333766,
+      "LRS [bitstring]": 0.972872,
+      "LRS [symbol]": 7.718814,
+      "Multi Most Common in Window (MultiMCW) Prediction [bitstring]": 0.984571,
+      "Multi Most Common in Window (MultiMCW) Prediction [symbol]": 7.957132,
+      "Lag Prediction [bitstring]": 0.99898,
+      "Lag Prediction [symbol]": 7.992415,
+      "Multi Markov Model with Counting (MultiMMC) Prediction [bitstring]": 0.998468,
+      "Multi Markov Model with Counting (MultiMMC) Prediction [symbol]": 7.907242,
+      "LZ78Y Prediction [bitstring]": 0.998644,
+      "LZ78Y Prediction [symbol]": 7.90722
+     },
+     "H_original": 7.333766,
+     "H_bitstring": 0.887677,
+     "min": 7.101414
+    },
+    "conditioned": {
+     "estimators": {
+      "Collision [bitstring]": 0.94636,
+      "Markov [bitstring]": 0.999629,
+      "Compression [bitstring]": 0.887677,
+      "T-Tuple [bitstring]": 0.933569,
+      "LRS [bitstring]": 0.972872,
+      "Multi Most Common in Window (MultiMCW) Prediction [bitstring]": 0.984571,
+      "Lag Prediction [bitstring]": 0.99898,
+      "Multi Markov Model with Counting (MultiMMC) Prediction [bitstring]": 0.998468,
+      "LZ78Y Prediction [bitstring]": 0.998644
+     },
+     "h'": 0.887677
+    }
+   },
+   {
+    "sha256": "25ae47a01a652d10cf0ae06f90bdf3684971818f9509bfce3ed493331b7990b8",
+    "iid": {
+     "passed": true,
+     "failed": false,
+     "mcv_literal": 7.874756389369239,
+     "mcv_bitstring": 0.998004772419313,
+     "H_original": 7.874756,
+     "H_bitstring": 0.998005,
+     "min": 7.874756
+    },
+    "non_iid": {
+     "estimators": {
+      "Collision [bitstring]": 0.947198,
+      "Markov [bitstring]": 0.999322,
+      "Compression [bitstring]": 0.91505,
+      "T-Tuple [bitstring]": 0.935706,
+      "T-Tuple [symbol]": 7.353758,
+      "LRS [bitstring]": 0.994387,
+      "LRS [symbol]": 7.931122,
+      "Multi Most Common in Window (MultiMCW) Prediction [bitstring]": 0.997826,
+      "Multi Most Common in Window (MultiMCW) Prediction [symbol]": 7.944745,
+      "Lag Prediction [bitstring]": 0.99821,
+      "Lag Prediction [symbol]": 7.953567,
+      "Multi Markov Model with Counting (MultiMMC) Prediction [bitstring]": 0.998648,
+      "Multi Markov Model with Counting (MultiMMC) Prediction [symbol]": 7.953201,
+      "LZ78Y Prediction [bitstring]": 0.998298,
+      "LZ78Y Prediction [symbol]": 7.953544
+     },
+     "H_original": 7.353758,
+     "H_bitstring": 0.91505,
+     "min": 7.320403
+    },
+    "conditioned": {
+     "estimators": {
+      "Collision [bitstring]": 0.947198,
+      "Markov [bitstring]": 0.999322,
+      "Compression [bitstring]": 0.91505,
+      "T-Tuple [bitstring]": 0.935706,
+      "LRS [bitstring]": 0.994387,
+      "Multi Most Common in Window (MultiMCW) Prediction [bitstring]": 0.997826,
+      "Lag Prediction [bitstring]": 0.99821,
+      "Multi Markov Model with Counting (MultiMMC) Prediction [bitstring]": 0.998648,
+      "LZ78Y Prediction [bitstring]": 0.998298
+     },
+     "h'": 0.91505
+    }
+   },
+   {
+    "sha256": "dc83b15c901a5915a6907e6cd87d5bc9be2e8e4c2e5ce4d9d87f03f7a6d20887",
+    "iid": {
+     "passed": true,
+     "failed": false,
+     "mcv_literal": 7.880640159507053,
+     "mcv_bitstring": 0.9983260844574625,
+     "H_original": 7.88064,
+     "H_bitstring": 0.998326,
+     "min": 7.88064
+    },
+    "non_iid": {
+     "estimators": {
+      "Collision [bitstring]": 0.939383,
+      "Markov [bitstring]": 0.999434,
+      "Compression [bitstring]": 0.904944,
+      "T-Tuple [bitstring]": 0.933569,
+      "T-Tuple [symbol]": 7.353758,
+      "LRS [bitstring]": 0.998665,
+      "LRS [symbol]": 7.407354,
+      "Multi Most Common in Window (MultiMCW) Prediction [bitstring]": 0.998281,
+      "Multi Most Common in Window (MultiMCW) Prediction [symbol]": 7.943657,
+      "Lag Prediction [bitstring]": 0.998461,
+      "Lag Prediction [symbol]": 7.932913,
+      "Multi Markov Model with Counting (MultiMMC) Prediction [bitstring]": 0.99937,
+      "Multi Markov Model with Counting (MultiMMC) Prediction [symbol]": 6.638405,
+      "LZ78Y Prediction [bitstring]": 0.998564,
+      "LZ78Y Prediction [symbol]": 6.638399
+     },
+     "H_original": 6.638399,
+     "H_bitstring": 0.904944,
+     "min": 6.638399
+    },
+    "conditioned": {
+     "estimators": {
+      "Collision [bitstring]": 0.939383,
+      "Markov [bitstring]": 0.999434,
+      "Compression [bitstring]": 0.904944,
+      "T-Tuple [bitstring]": 0.933569,
+      "LRS [bitstring]": 0.998665,
+      "Multi Most Common in Window (MultiMCW) Prediction [bitstring]": 0.998281,
+      "Lag Prediction [bitstring]": 0.998461,
+      "Multi Markov Model with Counting (MultiMMC) Prediction [bitstring]": 0.99937,
+      "LZ78Y Prediction [bitstring]": 0.998564
+     },
+     "h'": 0.904944
+    }
+   },
+   {
+    "sha256": "dc9ee681a092bcecce145c3240b18c24d17e9496bd4fe68433d71183ef4e555c",
+    "iid": {
+     "passed": true,
+     "failed": false,
+     "mcv_literal": 7.883069951369399,
+     "mcv_bitstring": 0.9984017400857468,
+     "H_original": 7.88307,
+     "H_bitstring": 0.998402,
+     "min": 7.88307
+    },
+    "non_iid": {
+     "estimators": {
+      "Collision [bitstring]": 0.951952,
+      "Markov [bitstring]": 0.999655,
+      "Compression [bitstring]": 0.885389,
+      "T-Tuple [bitstring]": 0.933569,
+      "T-Tuple [symbol]": 7.88307,
+      "LRS [bitstring]": 0.972272,
+      "LRS [symbol]": 7.897421,
+      "Multi Most Common in Window (MultiMCW) Prediction [bitstring]": 0.999701,
+      "Multi Most Common in Window (MultiMCW) Prediction [symbol]": 7.927796,
+      "Lag Prediction [bitstring]": 0.999018,
+      "Lag Prediction [symbol]": 7.942659,
+      "Multi Markov Model with Counting (MultiMMC) Prediction [bitstring]": 0.998809,
+      "Multi Markov Model with Counting (MultiMMC) Prediction [symbol]": 7.938679,
+      "LZ78Y Prediction [bitstring]": 0.999008,
+      "LZ78Y Prediction [symbol]": 7.937574
+     },
+     "H_original": 7.88307,
+     "H_bitstring": 0.885389,
+     "min": 7.083115
+    },
+    "conditioned": {
+     "estimators": {
+      "Collision [bitstring]": 0.951952,
+      "Markov [bitstring]": 0.999655,
+      "Compression [bitstring]": 0.885389,
+      "T-Tuple [bitstring]": 0.933569,
+      "LRS [bitstring]": 0.972272,
+      "Multi Most Common in Window (MultiMCW) Prediction [bitstring]": 0.999701,
+      "Lag Prediction [bitstring]": 0.999018,
+      "Multi Markov Model with Counting (MultiMMC) Prediction [bitstring]": 0.998809,
+      "LZ78Y Prediction [bitstring]": 0.999008
+     },
+     "h'": 0.885389
+    }
+   },
+   {
+    "sha256": "6f99304833ec043b256635bc21d9d79c441fffa9c4d0c847c41d647b02ceb772",
+    "iid": {
+     "passed": true,
+     "failed": false,
+     "mcv_literal": 7.88898814203666,
+     "mcv_bitstring": 0.9985717996114399,
+     "H_original": 7.888988,
+     "H_bitstring": 0.998572,
+     "min": 7.888988
+    },
+    "non_iid": {
+     "estimators": {
+      "Collision [bitstring]": 0.944568,
+      "Markov [bitstring]": 0.999691,
+      "Compression [bitstring]": 0.890678,
+      "T-Tuple [bitstring]": 0.931491,
+      "T-Tuple [symbol]": 7.333766,
+      "LRS [bitstring]": 0.99419,
+      "LRS [symbol]": 7.922391,
+      "Multi Most Common in Window (MultiMCW) Prediction [bitstring]": 0.998935,
+      "Multi Most Common in Window (MultiMCW) Prediction [symbol]": 7.927796,
+      "Lag Prediction [bitstring]": 0.998466,
+      "Lag Prediction [symbol]": 7.941573,
+      "Multi Markov Model with Counting (MultiMMC) Prediction [bitstring]": 0.999734,
+      "Multi Markov Model with Counting (MultiMMC) Prediction [symbol]": 7.91717,
+      "LZ78Y Prediction [bitstring]": 0.999767,
+      "LZ78Y Prediction [symbol]": 7.916081
+     },
+     "H_original": 7.333766,
+     "H_bitstring": 0.890678,
+     "min": 7.125421
+    },
+    "conditioned": {
+     "estimators": {
+      "Collision [bitstring]": 0.944568,
+      "Markov [bitstring]": 0.999691,
+      "Compression [bitstring]": 0.890678,
+      "T-Tuple [bitstring]": 0.931491,
+      "LRS [bitstring]": 0.99419,
+      "Multi Most Common in Window (MultiMCW) Prediction [bitstring]": 0.998935,
+      "Lag Prediction [bitstring]": 0.998466,
+      "Multi Markov Model with Counting (MultiMMC) Prediction [bitstring]": 0.999734,
+      "LZ78Y Prediction [bitstring]": 0.999767
+     },
+     "h'": 0.890678
+    }
+   },
+   {
+    "sha256": "f65d8eb4a3bc482feef51687d197bb62b871ea515ada2eab981d0b35368f50aa",
+    "iid": {
+     "passed": true,
+     "failed": false,
+     "mcv_literal": 7.880987019644007,
+     "mcv_bitstring": 0.9979575902478379,
+     "H_original": 7.880987,
+     "H_bitstring": 0.997958,
+     "min": 7.880987
+    },
+    "non_iid": {
+     "estimators": {
+      "Collision [bitstring]": 0.964528,
+      "Markov [bitstring]": 0.999421,
+      "Compression [bitstring]": 0.944393,
+      "T-Tuple [bitstring]": 0.931491,
+      "T-Tuple [symbol]": 7.333766,
+      "LRS [bitstring]": 0.998488,
+      "LRS [symbol]": 7.922391,
+      "Multi Most Common in Window (MultiMCW) Prediction [bitstring]": 0.999663,
+      "Multi Most Common in Window (MultiMCW) Prediction [symbol]": 7.974065,
+      "Lag Prediction [bitstring]": 0.998564,
+      "Lag Prediction [symbol]": 7.935794,
+      "Multi Markov Model with Counting (MultiMMC) Prediction [bitstring]": 0.998932,
+      "Multi Markov Model with Counting (MultiMMC) Prediction [symbol]": 7.92896,
+      "LZ78Y Prediction [bitstring]": 0.998576,
+      "LZ78Y Prediction [symbol]": 7.927862
+     },
+     "H_original": 7.333766,
+     "H_bitstring": 0.931491,
+     "min": 7.333766
+    },
+    "conditioned": {
+     "estimators": {
+      "Collision [bitstring]": 0.964528,
+      "Markov [bitstring]": 0.999421,
+      "Compression [bitstring]": 0.944393,
+      "T-Tuple [bitstring]": 0.931491,
+      "LRS [bitstring]": 0.998488,
+      "Multi Most Common in Window (MultiMCW) Prediction [bitstring]": 0.999663,
+      "Lag Prediction [bitstring]": 0.998564,
+      "Multi Markov Model with Counting (MultiMMC) Prediction [bitstring]": 0.998932,
+      "LZ78Y Prediction [bitstring]": 0.998576
+     },
+     "h'": 0.931491
+    }
+   }
+  ],
+  "urandom": [
+   {
+    "sha256": "11a65adc2cd43142e5cd337ac9af804bed15a83b5971926a2d18fa3d8a1b13c2",
+    "iid": {
+     "passed": true,
+     "failed": false,
+     "mcv_literal": 7.882722585054418,
+     "mcv_bitstring": 0.997980640886747,
+     "H_original": 7.882723,
+     "H_bitstring": 0.997981,
+     "min": 7.882723
+    },
+    "non_iid": {
+     "estimators": {
+      "Collision [bitstring]": 0.94369,
+      "Markov [bitstring]": 0.998845,
+      "Compression [bitstring]": 0.892988,
+      "T-Tuple [bitstring]": 0.929468,
+      "T-Tuple [symbol]": 7.882723,
+      "LRS [bitstring]": 0.995351,
+      "LRS [symbol]": 7.866648,
+      "Multi Most Common in Window (MultiMCW) Prediction [bitstring]": 0.997773,
+      "Multi Most Common in Window (MultiMCW) Prediction [symbol]": 7.936065,
+      "Lag Prediction [bitstring]": 0.997871,
+      "Lag Prediction [symbol]": 6.638405,
+      "Multi Markov Model with Counting (MultiMMC) Prediction [bitstring]": 0.996842,
+      "Multi Markov Model with Counting (MultiMMC) Prediction [symbol]": 7.943382,
+      "LZ78Y Prediction [bitstring]": 0.998276,
+      "LZ78Y Prediction [symbol]": 7.943361
+     },
+     "H_original": 6.638405,
+     "H_bitstring": 0.892988,
+     "min": 6.638405
+    },
+    "conditioned": {
+     "estimators": {
+      "Collision [bitstring]": 0.94369,
+      "Markov [bitstring]": 0.998845,
+      "Compression [bitstring]": 0.892988,
+      "T-Tuple [bitstring]": 0.929468,
+      "LRS [bitstring]": 0.995351,
+      "Multi Most Common in Window (MultiMCW) Prediction [bitstring]": 0.997773,
+      "Lag Prediction [bitstring]": 0.997871,
+      "Multi Markov Model with Counting (MultiMMC) Prediction [bitstring]": 0.996842,
+      "LZ78Y Prediction [bitstring]": 0.998276
+     },
+     "h'": 0.892988
+    }
+   },
+   {
+    "sha256": "6b8fa947157805f96a38dc7ca2386407600d40a327d6a5f64a421cdfc650b764",
+    "iid": {
+     "passed": true,
+     "failed": false,
+     "mcv_literal": 7.894580696341655,
+     "mcv_bitstring": 0.998586572678432,
+     "H_original": 7.894581,
+     "H_bitstring": 0.998587,
+     "min": 7.894581
+    },
+    "non_iid": {
+     "estimators": {
+      "Collision [bitstring]": 0.952745,
+      "Markov [bitstring]": 0.999779,
+      "Compression [bitstring]": 0.901093,
+      "T-Tuple [bitstring]": 0.927497,
+      "T-Tuple [symbol]": 7.353758,
+      "LRS [bitstring]": 0.995143,
+      "LRS [symbol]": 7.943401,
+      "Multi Most Common in Window (MultiMCW) Prediction [bitstring]": 0.997648,
+      "Multi Most Common in Window (MultiMCW) Prediction [symbol]": 7.919218,
+      "Lag Prediction [bitstring]": 0.99906,
+      "Lag Prediction [symbol]": 7.997675,
+      "Multi Markov Model with Counting (MultiMMC) Prediction [bitstring]": 0.999297,
+      "Multi Markov Model with Counting (MultiMMC) Prediction [symbol]": 7.912552,
+      "LZ78Y Prediction [bitstring]": 0.998949,
+      "LZ78Y Prediction [symbol]": 7.912885
+     },
+     "H_original": 7.353758,
+     "H_bitstring": 0.901093,
+     "min": 7.208743
+    },
+    "conditioned": {
+     "estimators": {
+      "Collision [bitstring]": 0.952745,
+      "Markov [bitstring]": 0.999779,
+      "Compression [bitstring]": 0.901093,
+      "T-Tuple [bitstring]": 0.927497,
+      "LRS [bitstring]": 0.995143,
+      "Multi Most Common in Window (MultiMCW) Prediction [bitstring]": 0.997648,
+      "Lag Prediction [bitstring]": 0.99906,
+      "Multi Markov Model with Counting (MultiMMC) Prediction [bitstring]": 0.999297,
+      "LZ78Y Prediction [bitstring]": 0.998949
+     },
+     "h'": 0.901093
+    }
+   },
+   {
+    "sha256": "0b79f757f761f581bd48f09daedd5ae2b454d9939ab9e441e16a6cc558c55013",
+    "iid": {
+     "passed": false,
+     "failed": true,
+     "mcv_literal": 7.880640159507053,
+     "mcv_bitstring": 0.9985105470466381,
+     "H_original": 7.88064,
+     "H_bitstring": 0.998511,
+     "min": 7.88064
+    },
+    "non_iid": {
+     "estimators": {
+      "Collision [bitstring]": 0.954176,
+      "Markov [bitstring]": 0.999737,
+      "Compression [bitstring]": 0.889564,
+      "T-Tuple [bitstring]": 0.929468,
+      "T-Tuple [symbol]": 7.88064,
+      "LRS [bitstring]": 0.951244,
+      "LRS [symbol]": 7.718814,
+      "Multi Most Common in Window (MultiMCW) Prediction [bitstring]": 0.99927,
+      "Multi Most Common in Window (MultiMCW) Prediction [symbol]": 7.921001,
+      "Lag Prediction [bitstring]": 0.984572,
+      "Lag Prediction [symbol]": 7.966768,
+      "Multi Markov Model with Counting (MultiMMC) Prediction [bitstring]": 0.999222,
+      "Multi Markov Model with Counting (MultiMMC) Prediction [symbol]": 7.940486,
+      "LZ78Y Prediction [bitstring]": 0.999394,
+      "LZ78Y Prediction [symbol]": 7.940826
+     },
+     "H_original": 7.718814,
+     "H_bitstring": 0.889564,
+     "min": 7.116513
+    },
+    "conditioned": {
+     "estimators": {
+      "Collision [bitstring]": 0.954176,
+      "Markov [bitstring]": 0.999737,
+      "Compression [bitstring]": 0.889564,
+      "T-Tuple [bitstring]": 0.929468,
+      "LRS [bitstring]": 0.951244,
+      "Multi Most Common in Window (MultiMCW) Prediction [bitstring]": 0.99927,
+      "Lag Prediction [bitstring]": 0.984572,
+      "Multi Markov Model with Counting (MultiMMC) Prediction [bitstring]": 0.999222,
+      "LZ78Y Prediction [bitstring]": 0.999394
+     },
+     "h'": 0.889564
+    }
+   },
+   {
+    "sha256": "f6ba7e15f8a713ec2565143b584558e0a8deff5604bc9c791b276a8b157753fe",
+    "iid": {
+     "passed": true,
+     "failed": false,
+     "mcv_literal": 7.888290610082056,
+     "mcv_bitstring": 0.9982133289145473,
+     "H_original": 7.888291,
+     "H_bitstring": 0.998213,
+     "min": 7.888291
+    },
+    "non_iid": {
+     "estimators": {
+      "Collision [bitstring]": 0.954934,
+      "Markov [bitstring]": 0.999301,
+      "Compression [bitstring]": 0.892618,
+      "T-Tuple [bitstring]": 0.935706,
+      "T-Tuple [symbol]": 7.353758,
+      "LRS [bitstring]": 0.960458,
+      "LRS [symbol]": 7.522373,
+      "Multi Most Common in Window (MultiMCW) Prediction [bitstring]": 0.999354,
+      "Multi Most Common in Window (MultiMCW) Prediction [symbol]": 7.965942,
+      "Lag Prediction [bitstring]": 0.998556,
+      "Lag Prediction [symbol]": 7.955759,
+      "Multi Markov Model with Counting (MultiMMC) Prediction [bitstring]": 0.999126,
+      "Multi Markov Model with Counting (MultiMMC) Prediction [symbol]": 7.953931,
+      "LZ78Y Prediction [bitstring]": 0.998156,
+      "LZ78Y Prediction [symbol]": 7.954274
+     },
+     "H_original": 7.353758,
+     "H_bitstring": 0.892618,
+     "min": 7.140943
+    },
+    "conditioned": {
+     "estimators": {
+      "Collision [bitstring]": 0.954934,
+      "Markov [bitstring]": 0.999301,
+      "Compression [bitstring]": 0.892618,
+      "T-Tuple [bitstring]": 0.935706,
+      "LRS [bitstring]": 0.960458,
+      "Multi Most Common in Window (MultiMCW) Prediction [bitstring]": 0.999354,
+      "Lag Prediction [bitstring]": 0.998556,
+      "Multi Markov Model with Counting (MultiMMC) Prediction [bitstring]": 0.999126,
+      "LZ78Y Prediction [bitstring]": 0.998156
+     },
+     "h'": 0.892618
+    }
+   },
+   {
+    "sha256": "8b80c92e61b37370aeb01e5545c3401a867f0500ba789c68ecd5f5666100b5e0",
+    "iid": {
+     "passed": true,
+     "failed": false,
+     "mcv_literal": 7.886548269218929,
+     "mcv_bitstring": 0.9978851992317613,
+     "H_original": 7.886548,
+     "H_bitstring": 0.997885,
+     "min": 7.886548
+    },
+    "non_iid": {
+     "estimators": {
+      "Collision [bitstring]": 0.948972,
+      "Markov [bitstring]": 0.999238,
+      "Compression [bitstring]": 0.929109,
+      "T-Tuple [bitstring]": 0.933569,
+      "T-Tuple [symbol]": 7.886548,
+      "LRS [bitstring]": 0.98931,
+      "LRS [symbol]": 7.718814,
+      "Multi Most Common in Window (MultiMCW) Prediction [bitstring]": 0.999119,
+      "Multi Most Common in Window (MultiMCW) Prediction [symbol]": 7.923143,
+      "Lag Prediction [bitstring]": 0.998524,
+      "Lag Prediction [symbol]": 7.938681,
+      "Multi Markov Model with Counting (MultiMMC) Prediction [bitstring]": 0.998848,
+      "Multi Markov Model with Counting (MultiMMC) Prediction [symbol]": 7.94447,
+      "LZ78Y Prediction [bitstring]": 0.998843,
+      "LZ78Y Prediction [symbol]": 7.944448
+     },
+     "H_original": 7.718814,
+     "H_bitstring": 0.929109,
+     "min": 7.432875
+    },
+    "conditioned": {
+     "estimators": {
+      "Collision [bitstring]": 0.948972,
+      "Markov [bitstring]": 0.999238,
+      "Compression [bitstring]": 0.929109,
+      "T-Tuple [bitstring]": 0.933569,
+      "LRS [bitstring]": 0.98931,
+      "Multi Most Common in Window (MultiMCW) Prediction [bitstring]": 0.999119,
+      "Lag Prediction [bitstring]": 0.998524,
+      "Multi Markov Model with Counting (MultiMMC) Prediction [bitstring]": 0.998848,
+      "LZ78Y Prediction [bitstring]": 0.998843
+     },
+     "h'": 0.929109
+    }
+   },
+   {
+    "sha256": "5b29b8c760f1bd941b7e4d590922a90bf3659bac4a5dda4d30d736661134e88c",
+    "iid": {
+     "passed": true,
+     "failed": false,
+     "mcv_literal": 7.883069951369399,
+     "mcv_bitstring": 0.9980969802051738,
+     "H_original": 7.88307,
+     "H_bitstring": 0.998097,
+     "min": 7.88307
+    },
+    "non_iid": {
+     "estimators": {
+      "Collision [bitstring]": 0.955238,
+      "Markov [bitstring]": 0.999676,
+      "Compression [bitstring]": 0.901379,
+      "T-Tuple [bitstring]": 0.935706,
+      "T-Tuple [symbol]": 7.353758,
+      "LRS [bitstring]": 0.99322,
+      "LRS [symbol]": 7.943107,
+      "Multi Most Common in Window (MultiMCW) Prediction [bitstring]": 0.998462,
+      "Multi Most Common in Window (MultiMCW) Prediction [symbol]": 7.935704,
+      "Lag Prediction [bitstring]": 0.998393,
+      "Lag Prediction [symbol]": 7.92502,
+      "Multi Markov Model with Counting (MultiMMC) Prediction [bitstring]": 0.998654,
+      "Multi Markov Model with Counting (MultiMMC) Prediction [symbol]": 7.92216,
+      "LZ78Y Prediction [bitstring]": 0.998443,
+      "LZ78Y Prediction [symbol]": 7.922495
+     },
+     "H_original": 7.353758,
+     "H_bitstring": 0.901379,
+     "min": 7.211032
+    },
+    "conditioned": {
+     "estimators": {
+      "Collision [bitstring]": 0.955238,
+      "Markov [bitstring]": 0.999676,
+      "Compression [bitstring]": 0.901379,
+      "T-Tuple [bitstring]": 0.935706,
+      "LRS [bitstring]": 0.99322,
+      "Multi Most Common in Window (MultiMCW) Prediction [bitstring]": 0.998462,
+      "Lag Prediction [bitstring]": 0.998393,
+      "Multi Markov Model with Counting (MultiMMC) Prediction [bitstring]": 0.998654,
+      "LZ78Y Prediction [bitstring]": 0.998443
+     },
+     "h'": 0.901379
+    }
+   },
+   {
+    "sha256": "ffe1ebf1708e5c8cad85af33cb609033727425fe51ea0b7ab60d398d31a2147b",
+    "iid": {
+     "passed": true,
+     "failed": false,
+     "mcv_literal": 7.87925356074209,
+     "mcv_bitstring": 0.9974926943397275,
+     "H_original": 7.879254,
+     "H_bitstring": 0.997493,
+     "min": 7.879254
+    },
+    "non_iid": {
+     "estimators": {
+      "Collision [bitstring]": 0.959223,
+      "Markov [bitstring]": 0.9992,
+      "Compression [bitstring]": 0.90137,
+      "T-Tuple [bitstring]": 0.931491,
+      "T-Tuple [symbol]": 7.353758,
+      "LRS [bitstring]": 0.972272,
+      "LRS [symbol]": 7.718814,
+      "Multi Most Common in Window (MultiMCW) Prediction [bitstring]": 0.999194,
+      "Multi Most Common in Window (MultiMCW) Prediction [symbol]": 7.949833,
+      "Lag Prediction [bitstring]": 0.999093,
+      "Lag Prediction [symbol]": 7.935073,
+      "Multi Markov Model with Counting (MultiMMC) Prediction [bitstring]": 0.997343,
+      "Multi Markov Model with Counting (MultiMMC) Prediction [symbol]": 7.942296,
+      "LZ78Y Prediction [bitstring]": 0.997698,
+      "LZ78Y Prediction [symbol]": 7.942274
+     },
+     "H_original": 7.353758,
+     "H_bitstring": 0.90137,
+     "min": 7.210957
+    },
+    "conditioned": {
+     "estimators": {
+      "Collision [bitstring]": 0.959223,
+      "Markov [bitstring]": 0.9992,
+      "Compression [bitstring]": 0.90137,
+      "T-Tuple [bitstring]": 0.931491,
+      "LRS [bitstring]": 0.972272,
+      "Multi Most Common in Window (MultiMCW) Prediction [bitstring]": 0.999194,
+      "Lag Prediction [bitstring]": 0.999093,
+      "Multi Markov Model with Counting (MultiMMC) Prediction [bitstring]": 0.997343,
+      "LZ78Y Prediction [bitstring]": 0.997698
+     },
+     "h'": 0.90137
+    }
+   },
+   {
+    "sha256": "ad4cf857970b4b720954579a03a3ef02125895abbfbe792c25ade3f15926f9bf",
+    "iid": {
+     "passed": true,
+     "failed": false,
+     "mcv_literal": 7.880640159507053,
+     "mcv_bitstring": 0.9981031035873197,
+     "H_original": 7.88064,
+     "H_bitstring": 0.998103,
+     "min": 7.88064
+    },
+    "non_iid": {
+     "estimators": {
+      "Collision [bitstring]": 0.952896,
+      "Markov [bitstring]": 0.999386,
+      "Compression [bitstring]": 0.903025,
+      "T-Tuple [bitstring]": 0.927497,
+      "T-Tuple [symbol]": 7.88064,
+      "LRS [bitstring]": 0.953513,
+      "LRS [symbol]": 7.908303,
+      "Multi Most Common in Window (MultiMCW) Prediction [bitstring]": 0.999108,
+      "Multi Most Common in Window (MultiMCW) Prediction [symbol]": 7.962999,
+      "Lag Prediction [bitstring]": 0.998452,
+      "Lag Prediction [symbol]": 7.904067,
+      "Multi Markov Model with Counting (MultiMMC) Prediction [bitstring]": 0.99888,
+      "Multi Markov Model with Counting (MultiMMC) Prediction [symbol]": 7.915392,
+      "LZ78Y Prediction [bitstring]": 0.998327,
+      "LZ78Y Prediction [symbol]": 7.91537
+     },
+     "H_original": 7.88064,
+     "H_bitstring": 0.903025,
+     "min": 7.2242
+    },
+    "conditioned": {
+     "estimators": {
+      "Collision [bitstring]": 0.952896,
+      "Markov [bitstring]": 0.999386,
+      "Compression [bitstring]": 0.903025,
+      "T-Tuple [bitstring]": 0.927497,
+      "LRS [bitstring]": 0.953513,
+      "Multi Most Common in Window (MultiMCW) Prediction [bitstring]": 0.999108,
+      "Lag Prediction [bitstring]": 0.998452,
+      "Multi Markov Model with Counting (MultiMMC) Prediction [bitstring]": 0.99888,
+      "LZ78Y Prediction [bitstring]": 0.998327
+     },
+     "h'": 0.903025
+    }
+   },
+   {
+    "sha256": "671853a149d165dfb4a51de662024d51d4a63279748c64ae4994ee430c25e3fc",
+    "iid": {
+     "passed": true,
+     "failed": false,
+     "mcv_literal": 7.885503884082155,
+     "mcv_bitstring": 0.9979403025105641,
+     "H_original": 7.885504,
+     "H_bitstring": 0.99794,
+     "min": 7.885504
+    },
+    "non_iid": {
+     "estimators": {
+      "Collision [bitstring]": 0.945361,
+      "Markov [bitstring]": 0.998761,
+      "Compression [bitstring]": 0.918488,
+      "T-Tuple [bitstring]": 0.927497,
+      "T-Tuple [symbol]": 7.885504,
+      "LRS [bitstring]": 0.960458,
+      "LRS [symbol]": 7.942045,
+      "Multi Most Common in Window (MultiMCW) Prediction [bitstring]": 0.999232,
+      "Multi Most Common in Window (MultiMCW) Prediction [symbol]": 7.931385,
+      "Lag Prediction [bitstring]": 0.998627,
+      "Lag Prediction [symbol]": 7.94883,
+      "Multi Markov Model with Counting (MultiMMC) Prediction [bitstring]": 0.998333,
+      "Multi Markov Model with Counting (MultiMMC) Prediction [symbol]": 6.638405,
+      "LZ78Y Prediction [bitstring]": 0.998368,
+      "LZ78Y Prediction [symbol]": 6.638399
+     },
+     "H_original": 6.638399,
+     "H_bitstring": 0.918488,
+     "min": 6.638399
+    },
+    "conditioned": {
+     "estimators": {
+      "Collision [bitstring]": 0.945361,
+      "Markov [bitstring]": 0.998761,
+      "Compression [bitstring]": 0.918488,
+      "T-Tuple [bitstring]": 0.927497,
+      "LRS [bitstring]": 0.960458,
+      "Multi Most Common in Window (MultiMCW) Prediction [bitstring]": 0.999232,
+      "Lag Prediction [bitstring]": 0.998627,
+      "Multi Markov Model with Counting (MultiMMC) Prediction [bitstring]": 0.998333,
+      "LZ78Y Prediction [bitstring]": 0.998368
+     },
+     "h'": 0.918488
+    }
+   },
+   {
+    "sha256": "25c572f98be8892eab3e13ec9f5188c02aaf3fc083c40a67eb9dc2fd718d7ef8",
+    "iid": {
+     "passed": true,
+     "failed": false,
+     "mcv_literal": 7.86477497487402,
+     "mcv_bitstring": 0.9981852314620367,
+     "H_original": 7.864775,
+     "H_bitstring": 0.998185,
+     "min": 7.864775
+    },
+    "non_iid": {
+     "estimators": {
+      "Collision [bitstring]": 0.957997,
+      "Markov [bitstring]": 0.999549,
+      "Compression [bitstring]": 0.888988,
+      "T-Tuple [bitstring]": 0.931491,
+      "T-Tuple [symbol]": 7.31432,
+      "LRS [bitstring]": 0.995988,
+      "LRS [symbol]": 7.942165,
+      "Multi Most Common in Window (MultiMCW) Prediction [bitstring]": 0.998391,
+      "Multi Most Common in Window (MultiMCW) Prediction [symbol]": 7.944745,
+      "Lag Prediction [bitstring]": 0.998059,
+      "Lag Prediction [symbol]": 7.955028,
+      "Multi Markov Model with Counting (MultiMMC) Prediction [bitstring]": 0.998625,
+      "Multi Markov Model with Counting (MultiMMC) Prediction [symbol]": 7.922874,
+      "LZ78Y Prediction [bitstring]": 0.998318,
+      "LZ78Y Prediction [symbol]": 7.921781
+     },
+     "H_original": 7.31432,
+     "H_bitstring": 0.888988,
+     "min": 7.111905
+    },
+    "conditioned": {
+     "estimators": {
+      "Collision [bitstring]": 0.957997,
+      "Markov [bitstring]": 0.999549,
+      "Compression [bitstring]": 0.888988,
+      "T-Tuple [bitstring]": 0.931491,
+      "LRS [bitstring]": 0.995988,
+      "Multi Most Common in Window (MultiMCW) Prediction [bitstring]": 0.998391,
+      "Lag Prediction [bitstring]": 0.998059,
+      "Multi Markov Model with Counting (MultiMMC) Prediction [bitstring]": 0.998625,
+      "LZ78Y Prediction [bitstring]": 0.998318
+     },
+     "h'": 0.888988
+    }
+   }
+  ]
+ }
+}

@@ -1,0 +1,62 @@
+{
+  "description": "Drifting-lane partition cost, before (random.Random) and after (KeyedStream, transposition cache). tests/bench_lane_derivation.py, median of 30, local HMAC keys, W=120, S at mixing floor.",
+  "python": "3.14.3",
+  "before": [
+    {
+      "n": 9,
+      "k": 3,
+      "W": 120,
+      "S": 0.165,
+      "cold_ms": 0.6652920128544793,
+      "warm_ms": 0.6636045145569369,
+      "arrivals_ms": 2.6680625014705583
+    },
+    {
+      "n": 25,
+      "k": 5,
+      "W": 120,
+      "S": 0.671,
+      "cold_ms": 0.6822499999543652,
+      "warm_ms": 0.6805209995945916,
+      "arrivals_ms": 2.741541509749368
+    },
+    {
+      "n": 249,
+      "k": 5,
+      "W": 120,
+      "S": 11.449,
+      "cold_ms": 0.9650210122345015,
+      "warm_ms": 0.9445210016565397,
+      "arrivals_ms": 3.8260000001173466
+    }
+  ],
+  "after": [
+    {
+      "n": 9,
+      "k": 3,
+      "W": 120,
+      "S": 0.165,
+      "cold_ms": 0.16818700532894582,
+      "warm_ms": 0.011062496923841536,
+      "arrivals_ms": 0.20152049546595663
+    },
+    {
+      "n": 25,
+      "k": 5,
+      "W": 120,
+      "S": 0.671,
+      "cold_ms": 0.19731250358745456,
+      "warm_ms": 0.014000484952703118,
+      "arrivals_ms": 0.24539600417483598
+    },
+    {
+      "n": 249,
+      "k": 5,
+      "W": 120,
+      "S": 11.449,
+      "cold_ms": 1.3031245034653693,
+      "warm_ms": 0.055791999329812825,
+      "arrivals_ms": 1.4922710106475279
+    }
+  ]
+}

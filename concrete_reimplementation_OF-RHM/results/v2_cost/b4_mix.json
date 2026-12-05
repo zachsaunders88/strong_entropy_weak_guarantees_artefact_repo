@@ -1,0 +1,11 @@
+{
+  "per_mutation": {
+    "entropy_int": 1.9720646098815113
+  },
+  "per_replica_per_s": {
+    "entropy_int": 1.3963174119941029,
+    "epoch_keys": 0.033332954315910365,
+    "lease_renew": 0.030332990154134726
+  },
+  "source": "E13 B4, I=30 s, m=8, k=1"
+}

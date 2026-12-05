@@ -1,0 +1,1302 @@
+{
+  "experiment": "e17_client",
+  "reproducibility": {
+    "python_version": "3.14.8 (main, Oct  1 2026, 19:55:55) [GCC 16.2.0]",
+    "platform": "Linux-7.1.5+kali-amd64-x86_64-with-glibc2.43",
+    "machine": "x86_64",
+    "scipy_version": "1.16.3"
+  },
+  "hardware": {
+    "cpu_model": "AMD Ryzen 7 5800X 8-Core Processor",
+    "logical_cpus": 8,
+    "governor": null,
+    "mem_gb": 11.7,
+    "kernel": "7.1.5+kali-amd64",
+    "virtualisation": "oracle",
+    "ovs_version": [
+      "ovs-vsctl (Open vSwitch) 4.0.0"
+    ],
+    "os_ken_version": "4.2.2"
+  },
+  "k": 5,
+  "m": 8,
+  "interval_s": 30,
+  "runs": 5,
+  "duration_s": 900,
+  "cells": [
+    {
+      "config": "B0",
+      "runs": [
+        {
+          "config": "B0",
+          "mutations": 0,
+          "window_s": 900.0003757476807,
+          "packet_in_per_mut": 5315.0,
+          "flow_install_per_mut": 1091.0,
+          "of_tx_per_mut": 4364.0,
+          "flow_churn_per_s": 3.2999986222590794,
+          "always": {
+            "first_ms_median": null,
+            "first_ms_p99": null,
+            "first_n": 0,
+            "first_attempts": 0,
+            "first_slow": 0,
+            "steady_ms_median": 0.7150909950723872,
+            "steady_ms_p99": 2.0984699390828525,
+            "fail_frac": 0.0001388888888888889,
+            "misdelivered": 900
+          },
+          "ttl": {
+            "fail_frac": 0.0005833333333333334,
+            "resolutions_per_host_hour": 119.99994990033017
+          },
+          "long": {
+            "disruptions_per_host_hour": 0.0,
+            "outage_s_median": null,
+            "outage_s_p99": null,
+            "outages": 0
+          },
+          "dns_cpu_ms_per_1000": 1808.3333333333337
+        },
+        {
+          "config": "B0",
+          "mutations": 0,
+          "window_s": 900.0002334117889,
+          "packet_in_per_mut": 5760.0,
+          "flow_install_per_mut": 1152.0,
+          "of_tx_per_mut": 4608.0,
+          "flow_churn_per_s": 2.9866658920855236,
+          "always": {
+            "first_ms_median": null,
+            "first_ms_p99": null,
+            "first_n": 0,
+            "first_attempts": 0,
+            "first_slow": 0,
+            "steady_ms_median": 0.7570849993498996,
+            "steady_ms_p99": 2.890033152652903,
+            "fail_frac": 0.0003611111111111111,
+            "misdelivered": 0
+          },
+          "ttl": {
+            "fail_frac": 0.0,
+            "resolutions_per_host_hour": 119.99996887843622
+          },
+          "long": {
+            "disruptions_per_host_hour": 0.0,
+            "outage_s_median": null,
+            "outage_s_p99": null,
+            "outages": 0
+          },
+          "dns_cpu_ms_per_1000": 1890.0537634408602
+        },
+        {
+          "config": "B0",
+          "mutations": 0,
+          "window_s": 900.0001447200775,
+          "packet_in_per_mut": 6445.0,
+          "flow_install_per_mut": 1361.0,
+          "of_tx_per_mut": 5444.0,
+          "flow_churn_per_s": 2.473332935621184,
+          "always": {
+            "first_ms_median": null,
+            "first_ms_p99": null,
+            "first_n": 0,
+            "first_attempts": 0,
+            "first_slow": 0,
+            "steady_ms_median": 0.8968580077635124,
+            "steady_ms_p99": 14.612695199321035,
+            "fail_frac": 0.0010833333333333333,
+            "misdelivered": 1786
+          },
+          "ttl": {
+            "fail_frac": 0.0009166666666666666,
+            "resolutions_per_host_hour": 119.99998070399276
+          },
+          "long": {
+            "disruptions_per_host_hour": 0.4999999195999699,
+            "outage_s_median": 0.10192990303039551,
+            "outage_s_p99": 0.10192990303039551,
+            "outages": 1
+          },
+          "dns_cpu_ms_per_1000": 2063.172043010753
+        },
+        {
+          "config": "B0",
+          "mutations": 0,
+          "window_s": 900.0028719902039,
+          "packet_in_per_mut": 5230.0,
+          "flow_install_per_mut": 1128.0,
+          "of_tx_per_mut": 4512.0,
+          "flow_churn_per_s": 2.688880308402328,
+          "always": {
+            "first_ms_median": null,
+            "first_ms_p99": null,
+            "first_n": 0,
+            "first_attempts": 0,
+            "first_slow": 0,
+            "steady_ms_median": 0.9076249989448115,
+            "steady_ms_p99": 2.3468905102345157,
+            "fail_frac": 0.00016666666666666666,
+            "misdelivered": 2700
+          },
+          "ttl": {
+            "fail_frac": 0.0008888888888888889,
+            "resolutions_per_host_hour": 119.99961706919478
+          },
+          "long": {
+            "disruptions_per_host_hour": 15.499950538104327,
+            "outage_s_median": 0.10245680809020996,
+            "outage_s_p99": 0.12303366661071777,
+            "outages": 31
+          },
+          "dns_cpu_ms_per_1000": 2301.344086021505
+        },
+        {
+          "config": "B0",
+          "mutations": 0,
+          "window_s": 900.0000932216644,
+          "packet_in_per_mut": 5920.0,
+          "flow_install_per_mut": 1269.0,
+          "of_tx_per_mut": 5076.0,
+          "flow_churn_per_s": 3.211110778505454,
+          "always": {
+            "first_ms_median": null,
+            "first_ms_p99": null,
+            "first_n": 0,
+            "first_attempts": 0,
+            "first_slow": 0,
+            "steady_ms_median": 0.8647480135550722,
+            "steady_ms_p99": 3.1901876520714656,
+            "fail_frac": 0.0005555555555555556,
+            "misdelivered": 1793
+          },
+          "ttl": {
+            "fail_frac": 0.0010277777777777778,
+            "resolutions_per_host_hour": 119.99998757044604
+          },
+          "long": {
+            "disruptions_per_host_hour": 7.999999171363069,
+            "outage_s_median": 0.10259568691253662,
+            "outage_s_p99": 0.1097952127456665,
+            "outages": 16
+          },
+          "dns_cpu_ms_per_1000": 2096.5053763440865
+        }
+      ],
+      "packet_in_per_mut": {
+        "mean": 5734.0,
+        "lo": 5122.532829780699,
+        "hi": 6345.467170219301,
+        "n": 5
+      },
+      "flow_install_per_mut": {
+        "mean": 1200.2,
+        "lo": 1061.3295075005494,
+        "hi": 1339.0704924994507,
+        "n": 5
+      },
+      "flow_churn_per_s": {
+        "mean": 2.931997707374714,
+        "lo": 2.499352593357356,
+        "hi": 3.3646428213920716,
+        "n": 5
+      },
+      "first_ms_median": {
+        "mean": null,
+        "lo": null,
+        "hi": null,
+        "n": 0
+      },
+      "steady_ms_median": {
+        "mean": 0.8282814029371366,
+        "lo": 0.7203935870826647,
+        "hi": 0.9361692187916085,
+        "n": 5
+      },
+      "first_attempts": 0,
+      "first_slow": 0,
+      "always_fail": {
+        "mean": 0.0004611111111111111,
+        "lo": -1.8343926238071468e-05,
+        "hi": 0.0009405661484602936,
+        "n": 5
+      },
+      "ttl_fail": {
+        "mean": 0.0006833333333333333,
+        "lo": 0.00016686155455775988,
+        "hi": 0.0011998051121089068,
+        "n": 5
+      },
+      "resolutions_per_host_hour": {
+        "mean": 119.99990082447998,
+        "lo": 119.99970310151362,
+        "hi": 120.00009854744634,
+        "n": 5
+      },
+      "disruptions_per_host_hour": {
+        "mean": 4.799989925813473,
+        "lo": -3.7404167518774587,
+        "hi": 13.340396603504406,
+        "n": 5
+      },
+      "outage_s_median": {
+        "mean": 0.10232746601104736,
+        "lo": 0.10145488637932064,
+        "hi": 0.10320004564277409,
+        "n": 3
+      },
+      "dns_cpu_ms_per_1000": {
+        "mean": 2031.8817204301079,
+        "lo": 1793.198729824203,
+        "hi": 2270.564711036013,
+        "n": 5
+      }
+    },
+    {
+      "config": "B1",
+      "runs": [
+        {
+          "config": "B1",
+          "mutations": 1070,
+          "window_s": 900.0158824920654,
+          "packet_in_per_mut": 86.54579439252336,
+          "flow_install_per_mut": 1.5644859813084113,
+          "of_tx_per_mut": 12.594392523364485,
+          "flow_churn_per_s": 2.1644062487054763,
+          "always": {
+            "first_ms_median": 12.861080002039671,
+            "first_ms_p99": 16.268535034614604,
+            "first_n": 1065,
+            "first_attempts": 1070,
+            "first_slow": 5,
+            "steady_ms_median": 0.7741769950371236,
+            "steady_ms_p99": 2.9182571699493605,
+            "fail_frac": 0.0008888888888888889,
+            "misdelivered": 2307
+          },
+          "ttl": {
+            "fail_frac": 0.37322222222222223,
+            "resolutions_per_host_hour": 119.9978823717615
+          },
+          "long": {
+            "disruptions_per_host_hour": 119.9978823717615,
+            "outage_s_median": 0.10227358341217041,
+            "outage_s_p99": 0.12708208084106462,
+            "outages": 240
+          },
+          "dns_cpu_ms_per_1000": 1763.4408602150538
+        },
+        {
+          "config": "B1",
+          "mutations": 1066,
+          "window_s": 900.0012290477753,
+          "packet_in_per_mut": 84.46998123827392,
+          "flow_install_per_mut": 1.5684803001876173,
+          "of_tx_per_mut": 12.565666041275797,
+          "flow_churn_per_s": 2.068886063600207,
+          "always": {
+            "first_ms_median": 12.75344000896439,
+            "first_ms_p99": 16.425803941965608,
+            "first_n": 1059,
+            "first_attempts": 1064,
+            "first_slow": 5,
+            "steady_ms_median": 0.7689025005674921,
+            "steady_ms_p99": 2.749236321542403,
+            "fail_frac": 0.0005833333333333334,
+            "misdelivered": 2212
+          },
+          "ttl": {
+            "fail_frac": 0.3658285873037922,
+            "resolutions_per_host_hour": 119.99983612718708
+          },
+          "long": {
+            "disruptions_per_host_hour": 117.99983885840062,
+            "outage_s_median": 0.10212826728820801,
+            "outage_s_p99": 0.12379103899002077,
+            "outages": 236
+          },
+          "dns_cpu_ms_per_1000": 1857.2580645161286
+        },
+        {
+          "config": "B1",
+          "mutations": 1068,
+          "window_s": 900.0006330013275,
+          "packet_in_per_mut": 88.3567415730337,
+          "flow_install_per_mut": 1.5814606741573034,
+          "of_tx_per_mut": 12.7312734082397,
+          "flow_churn_per_s": 2.0477763375054,
+          "always": {
+            "first_ms_median": 13.198051499784924,
+            "first_ms_p99": 17.60392964526549,
+            "first_n": 1062,
+            "first_attempts": 1066,
+            "first_slow": 4,
+            "steady_ms_median": 0.8353500015800819,
+            "steady_ms_p99": 2.8513764268427626,
+            "fail_frac": 0.0008333333333333334,
+            "misdelivered": 2388
+          },
+          "ttl": {
+            "fail_frac": 0.358514155530242,
+            "resolutions_per_host_hour": 119.99991559988236
+          },
+          "long": {
+            "disruptions_per_host_hour": 120.49991524821522,
+            "outage_s_median": 0.10249114036560059,
+            "outage_s_p99": 0.14263887405395498,
+            "outages": 241
+          },
+          "dns_cpu_ms_per_1000": 1837.0967741935485
+        },
+        {
+          "config": "B1",
+          "mutations": 1063,
+          "window_s": 900.0124242305756,
+          "packet_in_per_mut": 84.58419567262465,
+          "flow_install_per_mut": 1.570084666039511,
+          "of_tx_per_mut": 12.56161806208843,
+          "flow_churn_per_s": 1.9866392417066563,
+          "always": {
+            "first_ms_median": 13.701696996577084,
+            "first_ms_p99": 19.06040860107173,
+            "first_n": 1057,
+            "first_attempts": 1062,
+            "first_slow": 5,
+            "steady_ms_median": 0.9663829987403005,
+            "steady_ms_p99": 4.679454996949107,
+            "fail_frac": 0.0006111111111111111,
+            "misdelivered": 2010
+          },
+          "ttl": {
+            "fail_frac": 0.368780731727644,
+            "resolutions_per_host_hour": 119.99834345879131
+          },
+          "long": {
+            "disruptions_per_host_hour": 121.4983227520262,
+            "outage_s_median": 0.10267066955566406,
+            "outage_s_p99": 0.13095269203186038,
+            "outages": 243
+          },
+          "dns_cpu_ms_per_1000": 2239.247311827957
+        },
+        {
+          "config": "B1",
+          "mutations": 1064,
+          "window_s": 900.0057661533356,
+          "packet_in_per_mut": 87.71992481203007,
+          "flow_install_per_mut": 1.5892857142857142,
+          "of_tx_per_mut": 12.700187969924812,
+          "flow_churn_per_s": 2.2088747369884083,
+          "always": {
+            "first_ms_median": 12.873408006271347,
+            "first_ms_p99": 21.657179311150717,
+            "first_n": 1055,
+            "first_attempts": 1063,
+            "first_slow": 8,
+            "steady_ms_median": 0.778581976192072,
+            "steady_ms_p99": 3.5751007642830004,
+            "fail_frac": 0.0011666666666666668,
+            "misdelivered": 2245
+          },
+          "ttl": {
+            "fail_frac": 0.3731629392971246,
+            "resolutions_per_host_hour": 119.99923118448092
+          },
+          "long": {
+            "disruptions_per_host_hour": 121.49922157428695,
+            "outage_s_median": 0.10216569900512695,
+            "outage_s_p99": 0.11643364906311035,
+            "outages": 243
+          },
+          "dns_cpu_ms_per_1000": 1696.5053763440862
+        }
+      ],
+      "packet_in_per_mut": {
+        "mean": 86.33532753769714,
+        "lo": 84.13251423101252,
+        "hi": 88.53814084438176,
+        "n": 5
+      },
+      "flow_install_per_mut": {
+        "mean": 1.5747594671957112,
+        "lo": 1.5619967449931749,
+        "hi": 1.5875221893982476,
+        "n": 5
+      },
+      "flow_churn_per_s": {
+        "mean": 2.0953165257012296,
+        "lo": 1.983518750986205,
+        "hi": 2.2071143004162543,
+        "n": 5
+      },
+      "first_ms_median": {
+        "mean": 13.077535302727483,
+        "lo": 12.597656273929156,
+        "hi": 13.55741433152581,
+        "n": 5
+      },
+      "steady_ms_median": {
+        "mean": 0.824678894423414,
+        "lo": 0.7208470320870072,
+        "hi": 0.9285107567598209,
+        "n": 5
+      },
+      "first_attempts": 5325,
+      "first_slow": 27,
+      "always_fail": {
+        "mean": 0.0008166666666666667,
+        "lo": 0.0005224294196518399,
+        "hi": 0.0011109039136814936,
+        "n": 5
+      },
+      "ttl_fail": {
+        "mean": 0.367901727216205,
+        "lo": 0.36032001737625,
+        "hi": 0.37548343705616,
+        "n": 5
+      },
+      "resolutions_per_host_hour": {
+        "mean": 119.99904174842064,
+        "lo": 119.99792059101608,
+        "hi": 120.00016290582519,
+        "n": 5
+      },
+      "disruptions_per_host_hour": {
+        "mean": 120.29903616093809,
+        "lo": 118.51114478873967,
+        "hi": 122.0869275331365,
+        "n": 5
+      },
+      "outage_s_median": {
+        "mean": 0.102345871925354,
+        "lo": 0.10206031062698814,
+        "hi": 0.10263143322371987,
+        "n": 5
+      },
+      "dns_cpu_ms_per_1000": {
+        "mean": 1878.7096774193549,
+        "lo": 1616.3339856530824,
+        "hi": 2141.0853691856273,
+        "n": 5
+      }
+    },
+    {
+      "config": "B2",
+      "runs": [
+        {
+          "config": "B2",
+          "mutations": 1176,
+          "window_s": 900.0004274845123,
+          "packet_in_per_mut": 82.61479591836735,
+          "flow_install_per_mut": 1.0204081632653061,
+          "of_tx_per_mut": 10.378401360544217,
+          "flow_churn_per_s": 1.9844435018679305,
+          "always": {
+            "first_ms_median": 12.828032995457761,
+            "first_ms_p99": 15.895794703101272,
+            "first_n": 1171,
+            "first_attempts": 1173,
+            "first_slow": 3,
+            "steady_ms_median": 0.762140000006184,
+            "steady_ms_p99": 2.6235266221920015,
+            "fail_frac": 0.00016666666666666666,
+            "misdelivered": 2419
+          },
+          "ttl": {
+            "fail_frac": 0.40105555555555555,
+            "resolutions_per_host_hour": 119.99994300209211
+          },
+          "long": {
+            "disruptions_per_host_hour": 135.99993540237102,
+            "outage_s_median": 0.10225915908813477,
+            "outage_s_p99": 0.12588240623474123,
+            "outages": 272
+          },
+          "dns_cpu_ms_per_1000": 1743.817204301075
+        },
+        {
+          "config": "B2",
+          "mutations": 1181,
+          "window_s": 900.0011341571808,
+          "packet_in_per_mut": 82.82387806943268,
+          "flow_install_per_mut": 1.0118543607112616,
+          "of_tx_per_mut": 10.267569856054191,
+          "flow_churn_per_s": 1.9955530408102102,
+          "always": {
+            "first_ms_median": 12.709324990282767,
+            "first_ms_p99": 16.409701994853094,
+            "first_n": 1175,
+            "first_attempts": 1178,
+            "first_slow": 3,
+            "steady_ms_median": 0.7491110009141266,
+            "steady_ms_p99": 2.160087588708857,
+            "fail_frac": 0.00011111111111111112,
+            "misdelivered": 1825
+          },
+          "ttl": {
+            "fail_frac": 0.42994444444444446,
+            "resolutions_per_host_hour": 119.99984877923312
+          },
+          "long": {
+            "disruptions_per_host_hour": 121.49984688897355,
+            "outage_s_median": 0.10225152969360352,
+            "outage_s_p99": 0.12999149799346932,
+            "outages": 243
+          },
+          "dns_cpu_ms_per_1000": 1817.741935483871
+        },
+        {
+          "config": "B2",
+          "mutations": 1178,
+          "window_s": 900.0053958892822,
+          "packet_in_per_mut": 85.63242784380306,
+          "flow_install_per_mut": 1.0195246179966044,
+          "of_tx_per_mut": 10.348896434634975,
+          "flow_churn_per_s": 1.9444327867288511,
+          "always": {
+            "first_ms_median": 12.705098997685127,
+            "first_ms_p99": 15.066029357258229,
+            "first_n": 1173,
+            "first_attempts": 1175,
+            "first_slow": 2,
+            "steady_ms_median": 0.772396000684239,
+            "steady_ms_p99": 2.246800009743315,
+            "fail_frac": 0.00016666666666666666,
+            "misdelivered": 2215
+          },
+          "ttl": {
+            "fail_frac": 0.4342584104230908,
+            "resolutions_per_host_hour": 119.99928055240909
+          },
+          "long": {
+            "disruptions_per_host_hour": 134.49919361915855,
+            "outage_s_median": 0.1022636890411377,
+            "outage_s_p99": 0.12335455894470215,
+            "outages": 269
+          },
+          "dns_cpu_ms_per_1000": 1791.3978494623657
+        },
+        {
+          "config": "B2",
+          "mutations": 1181,
+          "window_s": 900.0007483959198,
+          "packet_in_per_mut": 96.6714648602879,
+          "flow_install_per_mut": 1.0025402201524132,
+          "of_tx_per_mut": 10.31160033869602,
+          "flow_churn_per_s": 1.7844429605890768,
+          "always": {
+            "first_ms_median": 13.60632901196368,
+            "first_ms_p99": 17.821197046432644,
+            "first_n": 1177,
+            "first_attempts": 1179,
+            "first_slow": 2,
+            "steady_ms_median": 0.9584320068825036,
+            "steady_ms_p99": 2.6885278086410755,
+            "fail_frac": 0.00019444444444444443,
+            "misdelivered": 2017
+          },
+          "ttl": {
+            "fail_frac": 0.49654080186713345,
+            "resolutions_per_host_hour": 119.99990021396034
+          },
+          "long": {
+            "disruptions_per_host_hour": 132.49988981958123,
+            "outage_s_median": 0.10261416435241699,
+            "outage_s_p99": 0.124373369216919,
+            "outages": 265
+          },
+          "dns_cpu_ms_per_1000": 2115.860215053763
+        },
+        {
+          "config": "B2",
+          "mutations": 1176,
+          "window_s": 900.0001487731934,
+          "packet_in_per_mut": 84.8937074829932,
+          "flow_install_per_mut": 1.0170068027210883,
+          "of_tx_per_mut": 10.312074829931973,
+          "flow_churn_per_s": 1.7311108249523495,
+          "always": {
+            "first_ms_median": 12.675099496846087,
+            "first_ms_p99": 15.156177729659246,
+            "first_n": 1174,
+            "first_attempts": 1176,
+            "first_slow": 2,
+            "steady_ms_median": 0.7550529844593257,
+            "steady_ms_p99": 1.9539777946192773,
+            "fail_frac": 0.0001388888888888889,
+            "misdelivered": 2585
+          },
+          "ttl": {
+            "fail_frac": 0.4398888888888889,
+            "resolutions_per_host_hour": 119.99998016357749
+          },
+          "long": {
+            "disruptions_per_host_hour": 129.49997859319404,
+            "outage_s_median": 0.10220098495483398,
+            "outage_s_p99": 0.1241076898574829,
+            "outages": 259
+          },
+          "dns_cpu_ms_per_1000": 1694.0860215053763
+        }
+      ],
+      "packet_in_per_mut": {
+        "mean": 86.52725483497684,
+        "lo": 79.30441107211428,
+        "hi": 93.75009859783941,
+        "n": 5
+      },
+      "flow_install_per_mut": {
+        "mean": 1.0142668329693347,
+        "lo": 1.0051397192897162,
+        "hi": 1.0233939466489532,
+        "n": 5
+      },
+      "flow_churn_per_s": {
+        "mean": 1.8879966229896836,
+        "lo": 1.7367212561428256,
+        "hi": 2.039271989836542,
+        "n": 5
+      },
+      "first_ms_median": {
+        "mean": 12.904777098447084,
+        "lo": 12.41252043148457,
+        "hi": 13.3970337654096,
+        "n": 5
+      },
+      "steady_ms_median": {
+        "mean": 0.7994263985892758,
+        "lo": 0.6885524920018289,
+        "hi": 0.9103003051767227,
+        "n": 5
+      },
+      "first_attempts": 5881,
+      "first_slow": 12,
+      "always_fail": {
+        "mean": 0.00015555555555555554,
+        "lo": 0.00011623644952851785,
+        "hi": 0.00019487466158259322,
+        "n": 5
+      },
+      "ttl_fail": {
+        "mean": 0.44033762023582257,
+        "lo": 0.39712173487559516,
+        "hi": 0.48355350559605,
+        "n": 5
+      },
+      "resolutions_per_host_hour": {
+        "mean": 119.99979054225443,
+        "lo": 119.9994314232683,
+        "hi": 120.00014966124056,
+        "n": 5
+      },
+      "disruptions_per_host_hour": {
+        "mean": 130.79976886465568,
+        "lo": 123.67361167188383,
+        "hi": 137.92592605742752,
+        "n": 5
+      },
+      "outage_s_median": {
+        "mean": 0.1023179054260254,
+        "lo": 0.10210994982553798,
+        "hi": 0.10252586102651282,
+        "n": 5
+      },
+      "dns_cpu_ms_per_1000": {
+        "mean": 1832.5806451612902,
+        "lo": 1627.4351524345934,
+        "hi": 2037.726137887987,
+        "n": 5
+      }
+    },
+    {
+      "config": "B3",
+      "runs": [
+        {
+          "config": "B3",
+          "mutations": 1061,
+          "window_s": 900.0005276203156,
+          "packet_in_per_mut": 97.54005655042413,
+          "flow_install_per_mut": 1.6267672007540057,
+          "of_tx_per_mut": 12.869934024505184,
+          "flow_churn_per_s": 2.0377765831418624,
+          "always": {
+            "first_ms_median": 13.029758993070573,
+            "first_ms_p99": 20.69229475368056,
+            "first_n": 1059,
+            "first_attempts": 1061,
+            "first_slow": 2,
+            "steady_ms_median": 0.7662779971724376,
+            "steady_ms_p99": 2.5739650253672144,
+            "fail_frac": 0.00030555555555555555,
+            "misdelivered": 0
+          },
+          "ttl": {
+            "fail_frac": 0.414,
+            "resolutions_per_host_hour": 119.99992965066583
+          },
+          "long": {
+            "disruptions_per_host_hour": 105.99993785808816,
+            "outage_s_median": 0.10237312316894531,
+            "outage_s_p99": 0.1324298286437988,
+            "outages": 212
+          },
+          "dns_cpu_ms_per_1000": 1785.7526881720428
+        },
+        {
+          "config": "B3",
+          "mutations": 1070,
+          "window_s": 900.0123274326324,
+          "packet_in_per_mut": 94.95794392523365,
+          "flow_install_per_mut": 1.5934579439252337,
+          "of_tx_per_mut": 12.721495327102804,
+          "flow_churn_per_s": 2.2088586338266634,
+          "always": {
+            "first_ms_median": 12.866233504610136,
+            "first_ms_p99": 15.52497149139526,
+            "first_n": 1068,
+            "first_attempts": 1070,
+            "first_slow": 2,
+            "steady_ms_median": 0.7579439989058301,
+            "steady_ms_p99": 2.1523976000025926,
+            "fail_frac": 0.00030555555555555555,
+            "misdelivered": 0
+          },
+          "ttl": {
+            "fail_frac": 0.4048670722560213,
+            "resolutions_per_host_hour": 119.99835636482878
+          },
+          "long": {
+            "disruptions_per_host_hour": 106.49854127378555,
+            "outage_s_median": 0.10215878486633301,
+            "outage_s_p99": 0.1204917335510254,
+            "outages": 213
+          },
+          "dns_cpu_ms_per_1000": 1728.7634408602153
+        },
+        {
+          "config": "B3",
+          "mutations": 1068,
+          "window_s": 900.0004155635834,
+          "packet_in_per_mut": 101.97003745318352,
+          "flow_install_per_mut": 1.642322097378277,
+          "of_tx_per_mut": 13.02621722846442,
+          "flow_churn_per_s": 1.9044435650917864,
+          "always": {
+            "first_ms_median": 13.208960008341819,
+            "first_ms_p99": 18.712985860183956,
+            "first_n": 1063,
+            "first_attempts": 1067,
+            "first_slow": 5,
+            "steady_ms_median": 0.8243709889939055,
+            "steady_ms_p99": 3.40183093561789,
+            "fail_frac": 0.0003611111111111111,
+            "misdelivered": 0
+          },
+          "ttl": {
+            "fail_frac": 0.41933333333333334,
+            "resolutions_per_host_hour": 119.9999445915478
+          },
+          "long": {
+            "disruptions_per_host_hour": 105.99995105586723,
+            "outage_s_median": 0.102272629737854,
+            "outage_s_p99": 0.12390415430068964,
+            "outages": 212
+          },
+          "dns_cpu_ms_per_1000": 1882.2580645161293
+        },
+        {
+          "config": "B3",
+          "mutations": 1069,
+          "window_s": 900.005134344101,
+          "packet_in_per_mut": 95.7577174929841,
+          "flow_install_per_mut": 1.5360149672591206,
+          "of_tx_per_mut": 12.506080449017773,
+          "flow_churn_per_s": 1.9733220758727117,
+          "always": {
+            "first_ms_median": 13.75421549892053,
+            "first_ms_p99": 19.26641260506583,
+            "first_n": 1066,
+            "first_attempts": 1067,
+            "first_slow": 2,
+            "steady_ms_median": 0.9496654965914786,
+            "steady_ms_p99": 3.5320660026627593,
+            "fail_frac": 0.00022222222222222223,
+            "misdelivered": 0
+          },
+          "ttl": {
+            "fail_frac": 0.415067085196811,
+            "resolutions_per_host_hour": 119.99931542469193
+          },
+          "long": {
+            "disruptions_per_host_hour": 107.49938673461985,
+            "outage_s_median": 0.10253453254699707,
+            "outage_s_p99": 0.1353784990310669,
+            "outages": 215
+          },
+          "dns_cpu_ms_per_1000": 2254.0322580645166
+        },
+        {
+          "config": "B3",
+          "mutations": 1057,
+          "window_s": 900.0002784729004,
+          "packet_in_per_mut": 92.36518448438979,
+          "flow_install_per_mut": 1.6140018921475876,
+          "of_tx_per_mut": 12.775780510879848,
+          "flow_churn_per_s": 2.177777103942326,
+          "always": {
+            "first_ms_median": 13.585257504018955,
+            "first_ms_p99": 18.77367700944888,
+            "first_n": 1056,
+            "first_attempts": 1056,
+            "first_slow": 0,
+            "steady_ms_median": 0.9325860009994358,
+            "steady_ms_p99": 4.550842678872866,
+            "fail_frac": 0.00016666666666666666,
+            "misdelivered": 0
+          },
+          "ttl": {
+            "fail_frac": 0.3991332851825101,
+            "resolutions_per_host_hour": 119.99996287029144
+          },
+          "long": {
+            "disruptions_per_host_hour": 105.99996720209077,
+            "outage_s_median": 0.10250473022460938,
+            "outage_s_p99": 0.13185208082199093,
+            "outages": 212
+          },
+          "dns_cpu_ms_per_1000": 2223.655913978495
+        }
+      ],
+      "packet_in_per_mut": {
+        "mean": 96.51818798124303,
+        "lo": 92.084098511571,
+        "hi": 100.95227745091506,
+        "n": 5
+      },
+      "flow_install_per_mut": {
+        "mean": 1.602512820292845,
+        "lo": 1.551292018654156,
+        "hi": 1.653733621931534,
+        "n": 5
+      },
+      "flow_churn_per_s": {
+        "mean": 2.06043559237507,
+        "lo": 1.898289936623807,
+        "hi": 2.2225812481263327,
+        "n": 5
+      },
+      "first_ms_median": {
+        "mean": 13.288885101792403,
+        "lo": 12.825809645493177,
+        "hi": 13.751960558091628,
+        "n": 5
+      },
+      "steady_ms_median": {
+        "mean": 0.8461688965326175,
+        "lo": 0.7337138264178891,
+        "hi": 0.958623966647346,
+        "n": 5
+      },
+      "first_attempts": 5321,
+      "first_slow": 11,
+      "always_fail": {
+        "mean": 0.0002722222222222222,
+        "lo": 0.00017652984988535938,
+        "hi": 0.000367914594559085,
+        "n": 5
+      },
+      "ttl_fail": {
+        "mean": 0.4104801551937351,
+        "lo": 0.4002415281216638,
+        "hi": 0.4207187822658064,
+        "n": 5
+      },
+      "resolutions_per_host_hour": {
+        "mean": 119.99950178040515,
+        "lo": 119.99863754248754,
+        "hi": 120.00036601832277,
+        "n": 5
+      },
+      "disruptions_per_host_hour": {
+        "mean": 106.39955682489031,
+        "lo": 105.59058362592955,
+        "hi": 107.20853002385107,
+        "n": 5
+      },
+      "outage_s_median": {
+        "mean": 0.10236876010894776,
+        "lo": 0.10217313771054749,
+        "hi": 0.10256438250734802,
+        "n": 5
+      },
+      "dns_cpu_ms_per_1000": {
+        "mean": 1974.8924731182797,
+        "lo": 1667.8106796496013,
+        "hi": 2281.974266586958,
+        "n": 5
+      }
+    },
+    {
+      "config": "B4",
+      "runs": [
+        {
+          "config": "B4",
+          "mutations": 1070,
+          "window_s": 900.0001947879791,
+          "packet_in_per_mut": 92.9785046728972,
+          "flow_install_per_mut": 1.5654205607476634,
+          "of_tx_per_mut": 12.644859813084112,
+          "flow_churn_per_s": 2.1911106368866524,
+          "always": {
+            "first_ms_median": 12.813712994102389,
+            "first_ms_p99": 16.27457779832165,
+            "first_n": 1065,
+            "first_attempts": 1067,
+            "first_slow": 2,
+            "steady_ms_median": 0.7614540008944459,
+            "steady_ms_p99": 2.1170112318941388,
+            "fail_frac": 0.0001388888888888889,
+            "misdelivered": 0
+          },
+          "ttl": {
+            "fail_frac": 0.39756090785343223,
+            "resolutions_per_host_hour": 119.99997402827508
+          },
+          "long": {
+            "disruptions_per_host_hour": 107.49997673366309,
+            "outage_s_median": 0.1021575927734375,
+            "outage_s_p99": 0.1187124252319336,
+            "outages": 215
+          },
+          "dns_cpu_ms_per_1000": 1740.3225806451612
+        },
+        {
+          "config": "B4",
+          "mutations": 1062,
+          "window_s": 900.0008425712585,
+          "packet_in_per_mut": 97.80414312617702,
+          "flow_install_per_mut": 1.57909604519774,
+          "of_tx_per_mut": 12.752354048964218,
+          "flow_churn_per_s": 2.033331429748198,
+          "always": {
+            "first_ms_median": 12.964351000846364,
+            "first_ms_p99": 16.748453274340147,
+            "first_n": 1060,
+            "first_attempts": 1061,
+            "first_slow": 2,
+            "steady_ms_median": 0.7484189991373569,
+            "steady_ms_p99": 2.547728899662618,
+            "fail_frac": 0.00011111111111111112,
+            "misdelivered": 0
+          },
+          "ttl": {
+            "fail_frac": 0.4095669324147893,
+            "resolutions_per_host_hour": 119.9998876572707
+          },
+          "long": {
+            "disruptions_per_host_hour": 104.99990170011186,
+            "outage_s_median": 0.10227644443511963,
+            "outage_s_p99": 0.12830140352249145,
+            "outages": 210
+          },
+          "dns_cpu_ms_per_1000": 1745.1612903225807
+        },
+        {
+          "config": "B4",
+          "mutations": 1065,
+          "window_s": 900.0011386871338,
+          "packet_in_per_mut": 94.10798122065728,
+          "flow_install_per_mut": 1.6056338028169015,
+          "of_tx_per_mut": 12.788732394366198,
+          "flow_churn_per_s": 1.9955530307660434,
+          "always": {
+            "first_ms_median": 13.406175989075564,
+            "first_ms_p99": 18.420815606950775,
+            "first_n": 1064,
+            "first_attempts": 1064,
+            "first_slow": 0,
+            "steady_ms_median": 0.8862859976943582,
+            "steady_ms_p99": 2.346244856598785,
+            "fail_frac": 0.00016666666666666666,
+            "misdelivered": 0
+          },
+          "ttl": {
+            "fail_frac": 0.4003111370391977,
+            "resolutions_per_host_hour": 119.99984817524091
+          },
+          "long": {
+            "disruptions_per_host_hour": 106.99986462292316,
+            "outage_s_median": 0.10259854793548584,
+            "outage_s_p99": 0.11834791183471682,
+            "outages": 214
+          },
+          "dns_cpu_ms_per_1000": 1865.8602150537633
+        },
+        {
+          "config": "B4",
+          "mutations": 1062,
+          "window_s": 900.0006856918335,
+          "packet_in_per_mut": 95.19303201506591,
+          "flow_install_per_mut": 1.5922787193973635,
+          "of_tx_per_mut": 12.754237288135593,
+          "flow_churn_per_s": 2.059998430528777,
+          "always": {
+            "first_ms_median": 13.521660992410034,
+            "first_ms_p99": 17.354167316807434,
+            "first_n": 1060,
+            "first_attempts": 1061,
+            "first_slow": 1,
+            "steady_ms_median": 0.9152649872703478,
+            "steady_ms_p99": 3.0428343260427937,
+            "fail_frac": 0.00016666666666666666,
+            "misdelivered": 0
+          },
+          "ttl": {
+            "fail_frac": 0.40619444444444447,
+            "resolutions_per_host_hour": 119.99990857449185
+          },
+          "long": {
+            "disruptions_per_host_hour": 105.99991924080115,
+            "outage_s_median": 0.1025010347366333,
+            "outage_s_p99": 0.12817432880401608,
+            "outages": 212
+          },
+          "dns_cpu_ms_per_1000": 2159.1397849462364
+        },
+        {
+          "config": "B4",
+          "mutations": 1069,
+          "window_s": 900.0002088546753,
+          "packet_in_per_mut": 97.77081384471468,
+          "flow_install_per_mut": 1.5996258185219832,
+          "of_tx_per_mut": 12.78578110383536,
+          "flow_churn_per_s": 2.062221743661497,
+          "always": {
+            "first_ms_median": 13.017137011047453,
+            "first_ms_p99": 15.88768888846968,
+            "first_n": 1067,
+            "first_attempts": 1068,
+            "first_slow": 1,
+            "steady_ms_median": 0.7673450163565576,
+            "steady_ms_p99": 2.9023717681411667,
+            "fail_frac": 0.00011111111111111112,
+            "misdelivered": 0
+          },
+          "ttl": {
+            "fail_frac": 0.4200950026389622,
+            "resolutions_per_host_hour": 119.99997215271642
+          },
+          "long": {
+            "disruptions_per_host_hour": 106.99997516950548,
+            "outage_s_median": 0.10213708877563477,
+            "outage_s_p99": 0.12165123939514161,
+            "outages": 214
+          },
+          "dns_cpu_ms_per_1000": 1662.9032258064515
+        }
+      ],
+      "packet_in_per_mut": {
+        "mean": 95.57089497590242,
+        "lo": 92.87728616685574,
+        "hi": 98.2645037849491,
+        "n": 5
+      },
+      "flow_install_per_mut": {
+        "mean": 1.5884109893363303,
+        "lo": 1.5682712573710387,
+        "hi": 1.608550721301622,
+        "n": 5
+      },
+      "flow_churn_per_s": {
+        "mean": 2.0684430543182333,
+        "lo": 1.9769968489255978,
+        "hi": 2.1598892597108685,
+        "n": 5
+      },
+      "first_ms_median": {
+        "mean": 13.14460759749636,
+        "lo": 12.767633484235454,
+        "hi": 13.521581710757268,
+        "n": 5
+      },
+      "steady_ms_median": {
+        "mean": 0.8157538002706133,
+        "lo": 0.7181918712387221,
+        "hi": 0.9133157293025045,
+        "n": 5
+      },
+      "first_attempts": 5321,
+      "first_slow": 6,
+      "always_fail": {
+        "mean": 0.0001388888888888889,
+        "lo": 0.00010440375163589214,
+        "hi": 0.00017337402614188565,
+        "n": 5
+      },
+      "ttl_fail": {
+        "mean": 0.4067456848781652,
+        "lo": 0.39577730307319603,
+        "hi": 0.4177140666831344,
+        "n": 5
+      },
+      "resolutions_per_host_hour": {
+        "mean": 119.99991811759898,
+        "lo": 119.99985024274258,
+        "hi": 119.99998599245538,
+        "n": 5
+      },
+      "disruptions_per_host_hour": {
+        "mean": 106.49992749340095,
+        "lo": 105.25843633779586,
+        "hi": 107.74141864900604,
+        "n": 5
+      },
+      "outage_s_median": {
+        "mean": 0.10233414173126221,
+        "lo": 0.10207738626935879,
+        "hi": 0.10259089719316562,
+        "n": 5
+      },
+      "dns_cpu_ms_per_1000": {
+        "mean": 1834.6774193548385,
+        "lo": 1592.1381389438932,
+        "hi": 2077.216699765784,
+        "n": 5
+      }
+    }
+  ],
+  "raw_dir": "/home/kali/Desktop/Github/beyond_cryptographic_quality_codebase/concrete_reimplementation_OF-RHM/results/v2_cost/raw/e17_20261031T101654Z",
+  "checkpoint": {
+    "sessions": [
+      1793441814.4810536,
+      1793492127.7190144
+    ],
+    "runs": {
+      "B0_0": {
+        "ts": 1793441814.4810674,
+        "s": 1033.311883687973,
+        "session": 0
+      },
+      "B1_0": {
+        "ts": 1793442847.7934518,
+        "s": 1033.7899622917175,
+        "session": 0
+      },
+      "B2_0": {
+        "ts": 1793443881.5840795,
+        "s": 1034.0828335285187,
+        "session": 0
+      },
+      "B3_0": {
+        "ts": 1793444915.6676219,
+        "s": 1033.7851150035858,
+        "session": 0
+      },
+      "B4_0": {
+        "ts": 1793445949.453471,
+        "s": 1033.7453994750977,
+        "session": 0
+      },
+      "B0_1": {
+        "ts": 1793446983.1997666,
+        "s": 1033.6804008483887,
+        "session": 0
+      },
+      "B1_1": {
+        "ts": 1793448016.881107,
+        "s": 1033.8888285160065,
+        "session": 0
+      },
+      "B2_1": {
+        "ts": 1793449050.7709124,
+        "s": 1034.0521154403687,
+        "session": 0
+      },
+      "B3_1": {
+        "ts": 1793450084.824187,
+        "s": 1033.079803943634,
+        "session": 0
+      },
+      "B4_1": {
+        "ts": 1793451117.9050732,
+        "s": 1033.8326182365417,
+        "session": 0
+      },
+      "B0_2": {
+        "ts": 1793492127.7190447,
+        "s": 1034.8239481449127,
+        "session": 1
+      },
+      "B1_2": {
+        "ts": 1793493162.544311,
+        "s": 1034.0591855049133,
+        "session": 1
+      },
+      "B2_2": {
+        "ts": 1793494196.6049078,
+        "s": 1033.79554104805,
+        "session": 1
+      },
+      "B3_2": {
+        "ts": 1793495230.4019065,
+        "s": 1034.113620519638,
+        "session": 1
+      },
+      "B4_2": {
+        "ts": 1793496264.517143,
+        "s": 1034.6256206035614,
+        "session": 1
+      },
+      "B0_3": {
+        "ts": 1793497299.144397,
+        "s": 1034.7695496082306,
+        "session": 1
+      },
+      "B1_3": {
+        "ts": 1793498333.915665,
+        "s": 1035.272132396698,
+        "session": 1
+      },
+      "B2_3": {
+        "ts": 1793499369.1897557,
+        "s": 1035.074497461319,
+        "session": 1
+      },
+      "B3_3": {
+        "ts": 1793500404.2662919,
+        "s": 1035.0466985702515,
+        "session": 1
+      },
+      "B4_3": {
+        "ts": 1793501439.314941,
+        "s": 1035.426415681839,
+        "session": 1
+      },
+      "B0_4": {
+        "ts": 1793502474.7434473,
+        "s": 1034.3016350269318,
+        "session": 1
+      },
+      "B1_4": {
+        "ts": 1793503509.0471146,
+        "s": 1033.9303634166718,
+        "session": 1
+      },
+      "B2_4": {
+        "ts": 1793504542.9796023,
+        "s": 1034.6334245204926,
+        "session": 1
+      },
+      "B3_4": {
+        "ts": 1793505577.6151752,
+        "s": 1035.0855827331543,
+        "session": 1
+      },
+      "B4_4": {
+        "ts": 1793506612.703114,
+        "s": 1034.7241139411926,
+        "session": 1
+      }
+    }
+  }
+}

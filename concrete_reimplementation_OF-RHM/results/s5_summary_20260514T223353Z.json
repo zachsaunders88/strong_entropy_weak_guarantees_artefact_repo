@@ -1,0 +1,37 @@
+{
+  "conditions": {
+    "C1": {
+      "n_pre": 885,
+      "n_post": 885,
+      "fallback_count_final": 0,
+      "fallback_active_final": false
+    },
+    "C2": {
+      "n_pre": 885,
+      "n_post": 885,
+      "fallback_count_final": 880,
+      "fallback_active_final": true,
+      "ks_fourth_octet": {
+        "statistic": 0.02824858757062147,
+        "pvalue": 0.8721080959578403
+      },
+      "ks_inter_interval": {
+        "statistic": 0.7194570135746606,
+        "pvalue": 3.635639278603226e-221
+      }
+    },
+    "C3": {
+      "n_pre": 885,
+      "n_post": 9,
+      "fallback_count_final": 0,
+      "fallback_active_final": false
+    }
+  },
+  "figure_pdf": "/home/kali/Documents/Projects/beyond_cryptographic_quality_codebase/concrete_reimplementation_OF-RHM/results/figures/fig_s5_silent_degradation.pdf",
+  "figure_png": "/home/kali/Documents/Projects/beyond_cryptographic_quality_codebase/concrete_reimplementation_OF-RHM/results/figures/fig_s5_silent_degradation.png",
+  "sources": [
+    "20260514T221305Z",
+    "20260514T221917Z",
+    "20260514T222528Z"
+  ]
+}

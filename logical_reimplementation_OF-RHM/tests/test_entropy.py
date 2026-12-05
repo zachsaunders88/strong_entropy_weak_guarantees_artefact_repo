@@ -17,7 +17,7 @@ class MockEntropyProvider(EntropyProvider):
     def __init__(self, fixed_choice):
         self.fixed_choice = fixed_choice
     
-    def choice(self, seq):
+    def choice(self, seq, context=None):
         if self.fixed_choice in seq:
             return self.fixed_choice
         return seq[0]

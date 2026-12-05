@@ -1,0 +1,18 @@
+{
+  "condition": "C2",
+  "label": "Silent fallback",
+  "T0": 1778797167.9057121,
+  "T1": 1778797347.9059293,
+  "T2": 1778797528.0727088,
+  "hosts": 5,
+  "pool_cidr": "10.0.1.0/24",
+  "mutation_interval": 1.0,
+  "pre_window": 180,
+  "post_window": 180,
+  "resilient_pool": true,
+  "killed_dead": true,
+  "vip_log_path": "/tmp/s5_C2_20260514T221917Z.jsonl",
+  "controller_log_path": "/tmp/s5_C2_20260514T221917Z_ctrl.log",
+  "dead_log_path": "/tmp/s5_C2_20260514T221917Z_dead.log",
+  "timestamp": "20260514T221917Z"
+}

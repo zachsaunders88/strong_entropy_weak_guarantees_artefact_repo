@@ -232,16 +232,27 @@ def analyse_s3(mutation_interval_s=1, max_events=8,
     sigma = statistics.stdev(intervals)
     mean_interval = statistics.mean(intervals)
 
-    # Theoretical σ for uniform jitter over [0, interval]: interval / sqrt(12)
-    sigma_dead = mutation_interval_s / math.sqrt(12)
+    # The scheduler loop sleeps get_jitter(1.0, 0.5), a uniform draw over
+    # [1.0, 1.5] s; at interval=1 s every tick fires a mutation, so the
+    # jitter range is R = interval * 0.5 and sigma = R / sqrt(12).
+    jitter_range = mutation_interval_s * 0.5
+    sigma_dead = jitter_range / math.sqrt(12)
 
-    def p_hit(w, sig):
+    def p_hit_gaussian(w, sig):
+        # Normal approximation — appropriate for the measured baseline
+        # timer noise, whose distribution is not designed.
         if sig <= 0:
             return 1.0
         return min(1.0, math.erf(w / (math.sqrt(2) * sig)))
 
-    hit_probs_baseline  = {w: p_hit(w, sigma)      for w in probe_windows_s}
-    hit_probs_mitigated = {w: p_hit(w, sigma_dead) for w in probe_windows_s}
+    def p_hit_uniform(w, rng):
+        # Exact window ratio for the designed uniform jitter distribution.
+        if rng <= 0:
+            return 1.0
+        return min(1.0, 2.0 * w / rng)
+
+    hit_probs_baseline  = {w: p_hit_gaussian(w, sigma)      for w in probe_windows_s}
+    hit_probs_mitigated = {w: p_hit_uniform(w, jitter_range) for w in probe_windows_s}
 
     return {
         "measured_sigma_s": sigma,
@@ -446,9 +457,9 @@ def run_all():
             "measured_sigma_s": 0.0013,
             "mean_interval_s": 1.0,
             "target_interval_s": 1,
-            "theoretical_sigma_dead_s": 1.0 / math.sqrt(12),
+            "theoretical_sigma_dead_s": 0.5 / math.sqrt(12),
             "hit_probabilities_baseline":  {0.001: 1.0, 0.010: 1.0, 0.100: 1.0},
-            "hit_probabilities_mitigated": {0.001: 0.0, 0.010: 0.07, 0.100: 0.47},
+            "hit_probabilities_mitigated": {0.001: 0.004, 0.010: 0.04, 0.100: 0.40},
             "num_events": 0,
         }
 
