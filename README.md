@@ -36,7 +36,7 @@ cd concrete_reimplementation_OF-RHM && make test-v2
 
 ## Raw testbed data
 
-`results/v2_cost/raw/` only holds the campaign checkpoints. The full per-run logs for E12 to E19 are too big for git and will go on Zenodo with the journal version. `experiments/v2_checks.py` and `experiments/e18_investigate.py` need that archive unpacked.
+`results/v2_cost/raw/` only holds the campaign checkpoints. The full per-run logs for E12 to E19 (about 1.2 GB) are too big for git and are available from the corresponding author on request. `experiments/v2_checks.py` and `experiments/e18_investigate.py` need them unpacked into `results/v2_cost/raw/`.
 
 ## Notes
 
