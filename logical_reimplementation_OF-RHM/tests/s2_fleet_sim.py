@@ -128,7 +128,7 @@ class SimReplica:
             sim.pool, reuse_timeout_s=sim.T, entropy_provider=self.provider,
             replica_id=None if lane_index is None else str(lane_index), coordination_scope=SCOPE)
         self.pool.configure_lanes(sim.lanes, epoch_length_s=1.0, quarantine_s=sim.quarantine,
-                                  leased=lane_index is None)
+                                  leased=lane_index is None, max_clock_skew_s=SKEW)
         self.health = DeadHealth()
         self.transport = LocalLeaseTransport(sim.table, clock=lambda: sim.now)
         self.lease = (LaneLease(self.transport, self.pool, poll_gap_s=POLL_GAP, health=self.health)

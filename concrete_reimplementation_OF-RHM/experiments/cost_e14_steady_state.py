@@ -13,9 +13,15 @@ of mutation itself).
 The plan asked for 10 one-hour runs per configuration (50 h). The defaults
 here (5 x 20 min, about 9 h with start-up) keep the t-intervals; raise them
 if the machine is free.
+
+Replica state is sampled every --state-sample s (0 turns it off), as in E19,
+so misdelivery can be split by whether the probed host's vIP was held by
+another host at that moment. That measures, rather than infers, how much of
+the misdelivery under B0 to B2 comes from duplicate addresses.
 """
 
 import argparse
+import bisect
 import os
 import sys
 
@@ -26,8 +32,36 @@ from cost_testbed import TestbedRun  # noqa: E402
 ROLES = ("replicas", "dead", "ovs", "dns")
 
 
-def one_run(config, k, m, interval_s, duration_s, raw, tag, probe_rate):
-    with TestbedRun(config, k=k, m=m, interval_s=interval_s, raw_dir=raw, tag=tag) as run:
+def split_by_state(state, probe):
+    """
+    Misdelivery against ground truth: was the probed vIP held by two hosts
+    when probed? Percentages are of answered probes, unlike probe_misdelivered.
+    """
+    times = [s["ts"] for s in state]
+    ok = [p for p in probe if p.get("ok")]
+    mis = in_dup = mis_in = 0
+    ok = [p for p in ok if bisect.bisect_right(times, p["ts"]) > 0]   # skip probes before the first sample
+    for p in ok:
+        dup = state[bisect.bisect_right(times, p["ts"]) - 1]["dup"]
+        bad = p.get("served_by") != "h" + p["host"].split("-")[1]
+        hit = p.get("vip") in dup
+        mis += bad
+        in_dup += hit
+        mis_in += bad and hit
+    out_dup = len(ok) - in_dup
+    return dict(state_samples=len(state),
+                collision_pct=100 * sum(1 for s in state if s["dup"]) / len(state),
+                dup_vips_mean=sum(len(s["dup"]) for s in state) / len(state),
+                unserved_pct=100 * sum(s["unserved"] for s in state) / max(1, sum(s["total"] for s in state)),
+                probes_to_dup_pct=100 * in_dup / len(ok) if ok else None,
+                misdelivered_explained_pct=100 * mis_in / mis if mis else None,
+                misdelivery_to_dup_pct=100 * mis_in / in_dup if in_dup else None,
+                misdelivery_outside_dup_pct=100 * (mis - mis_in) / out_dup if out_dup else None)
+
+
+def one_run(config, k, m, interval_s, duration_s, raw, tag, probe_rate, state_sample_s):
+    with TestbedRun(config, k=k, m=m, interval_s=interval_s, raw_dir=raw, tag=tag,
+                    state_sample_s=state_sample_s or None) as run:
         run.start_probe(rate=probe_rate)
         h0 = sum(run.tb.health(r).get("mutations", 0) for r in range(k))
         t0, t1 = run.measure(duration_s)
@@ -47,6 +81,8 @@ def one_run(config, k, m, interval_s, duration_s, raw, tag, probe_rate):
                probe_misdelivered=(sum(1 for p in probe if p.get("ok") and p.get("served_by")
                                        != "h" + p["host"].split("-")[1]) / len(probe)) if probe else None,
                counters=c, resources=d["resources"])
+    if d["state"]:
+        out.update(split_by_state(d["state"], probe))
     for role in ROLES:
         r = d["resources"].get(role)
         if r:
@@ -64,6 +100,7 @@ def main():
     p.add_argument("--runs", type=int, default=5)
     p.add_argument("--duration", type=float, default=1200)
     p.add_argument("--probe-rate", type=float, default=0.2, help="requests/s per host")
+    p.add_argument("--state-sample", type=float, default=0.5, help="replica state period, s (0: off)")
     args = p.parse_args()
     ck = Checkpoint("e14", args)
     configs = args.configs.split(",")
@@ -73,13 +110,16 @@ def main():
         for config in configs:
             tag = f"{config}_{i}"
             res[tag] = ck.run(tag, lambda: one_run(config, args.k, args.m, args.interval, args.duration,
-                                                   ck.raw, tag, args.probe_rate), args.duration + 150)
+                                                   ck.raw, tag, args.probe_rate, args.state_sample),
+                               args.duration + 150)
     cells = []
     for config in configs:
         runs = [res[f"{config}_{i}"] for i in range(args.runs)]
         cell = dict(config=config, runs=runs)
         keys = ["mutations_per_s", "dead_rps", "of_tx_per_s", "packet_in_per_s", "flows_mean",
-                "flows_max", "probe_ok", "probe_misdelivered"] + [f"{r}_{x}" for r in ROLES for x in ("cpu_core_s_per_h", "rss_mb")]
+                "flows_max", "probe_ok", "probe_misdelivered", "collision_pct", "dup_vips_mean", "unserved_pct",
+                "probes_to_dup_pct", "misdelivered_explained_pct", "misdelivery_to_dup_pct",
+                "misdelivery_outside_dup_pct"] + [f"{r}_{x}" for r in ROLES for x in ("cpu_core_s_per_h", "rss_mb")]
         for key in keys:
             cell[key] = t_interval([r.get(key) for r in runs])
         cells.append(cell)
@@ -94,6 +134,7 @@ def main():
             if name in base and b1:
                 overhead[name] = base[name]["replicas_cpu_core_s_per_h"]["mean"] - b1
     ck.finish(write_result("e14_steady_state", dict(k=args.k, m=args.m, interval_s=args.interval, runs=args.runs,
+                                          state_sample_s=args.state_sample,
                                           duration_s=args.duration, cells=cells,
                                           controller_overhead_core_s_per_h_vs_B1=overhead, raw_dir=ck.raw,
                                           checkpoint=ck.meta())))

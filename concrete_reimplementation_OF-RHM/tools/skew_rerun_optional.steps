@@ -1,0 +1,5 @@
+# Optional reruns if time allows, after skew_rerun.steps. No --mix-out on E13 so E15's b4_mix.json stays as it is.
+# name|gate_min|command
+e13|8|sudo -E python3 experiments/cost_e13_mutation_breakdown.py
+e16|18|sudo -E python3 experiments/cost_e16_membership.py
+e17|20|sudo -E python3 experiments/cost_e17_client.py

@@ -35,7 +35,7 @@ Run from `concrete_reimplementation_OF-RHM/` on Linux with Mininet and OVS. Most
 | E15 capacity and scaling | `make run-e15` | `e15_*.json` |
 | E16 membership | `make run-e16` | `e16_membership_*.json` |
 | E17 DNS and client cost | `make run-e17` | `e17_client_*.json` |
-| E18 failure behaviour | `make run-e18` | `e18_failure_*.json` (three campaigns, see `documentation/E18_INVESTIGATION.md`) |
+| E18 failure behaviour | `make run-e18` | `e18_failure_*.json` (one summary per campaign; the journal version uses the December rerun, and `documentation/E18_INVESTIGATION.md` covers what the first campaign found) |
 | E19 network-layer S2 | `make run-e19` | `e19_s2_network_coordinated_*.json` |
 | All of the above | `make run-v2-campaign UNTIL=22:30` (resumable sittings) or `make run-v2-all` | |
 | Tables and figures | `make v2-report` | `figures/`, `documentation/V2_COST_RESULTS.md` |

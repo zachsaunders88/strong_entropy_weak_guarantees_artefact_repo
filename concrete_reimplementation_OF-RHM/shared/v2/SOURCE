@@ -1,7 +1,7 @@
 {
-  "logical_commit": "b674fd82cc112dd4e2b5b4f6fb8c3699713774fd",
+  "logical_commit": "03236f2673f03a391f1fa904e40474ab0043df18",
   "files": {
-    "config.py": "2829518dee06ae440d9fbef3de382278cdffc4e00c6709e0a7b046330bb35dcc",
+    "config.py": "be6949937066a952cb8282e5ebca5c0732023df823b349575d2bafb8f21f84f0",
     "dead/__init__.py": "8cb1e9f1c9c6422f0d793334ed7786174a296eec06138394b58c517e89a74a0c",
     "dead/dead_server.py": "4bc32284c09b1f76c41eb563e6b8447b14832e759b2c2a15baa1da3babccc7d6",
     "dead/emn.py": "6aa3e9787ed66032b0643a4d872b72fd0c7f822d8cdbce50289c1ea7109d56e7",
@@ -14,7 +14,7 @@
     "logger.py": "f0b6d0822457d2a8c1e27f17a7157dac8cb0fcf22a360a3f460c3a69ebeb6a78",
     "membership.py": "132c214f86c3ca8a4af9ac0ba321c2227233fbbc942fadf042abe5142799d287",
     "mutation.py": "3a306547123ab88cd1779cc3190eee26a540baef0c86eb651eb89955c7f3bf32",
-    "vip_allocator.py": "bfcd3f8ffafbe5b2e3c3d0a85ad946d5a98c88f13fee286fa2597d5b304e28f1",
-    "wiring.py": "0b37df889284846d8c5ad00d49ebeaba6953409c8286a5565c479f27d73a2c5a"
+    "vip_allocator.py": "85900ed1e4a133afc001ffab40e390bdea896d15c9643c642dccec30fa264f41",
+    "wiring.py": "32a54a979dfe2f03e2276705c9fbd423209457f9804571a73435f772e8f77b15"
   }
 }

@@ -1,0 +1,6 @@
+# Reruns on the skew-fixed code. E19 first; E16 (optional, ~35 min) after E18.
+# name|gate_min|command
+e19|12|sudo -E python3 experiments/s2_network_coordinated.py
+e14|25|sudo -E python3 experiments/cost_e14_steady_state.py
+e18|8|sudo -E python3 experiments/cost_e18_failure.py
+e16|18|sudo -E python3 experiments/cost_e16_membership.py

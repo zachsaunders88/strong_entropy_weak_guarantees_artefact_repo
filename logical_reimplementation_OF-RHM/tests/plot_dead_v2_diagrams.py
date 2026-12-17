@@ -321,7 +321,8 @@ def build_drifting_lanes():
     t0 = 2.25      # start of diagram
     tb = 3.85      # epoch boundary t_b
     t_mut = 8.95   # t_b + I + rho (37.5 s)
-    t_wdr = 10.10  # t_b + Q - 2.5 s (38.5 s) -> safe_until - lookahead
+    t_wdr = t_mut  # safe_until - lookahead = t_b + Q - 2*skew - 2.5 s (37.5 s)
+    t_la = 10.95   # safe_until = t_b + Q - 2*skew (40.0 s)
     t_q = 12.10    # t_b + Q (41.0 s)
     t_end = 15.55
 
@@ -333,7 +334,8 @@ def build_drifting_lanes():
     # Vertical guide lines & non-overlapping labels
     guides = [
         (tb, "$t_b$\n(epoch boundary)", "#475569", "center", 0.0),
-        (t_wdr, "$t_b + Q - 2.5$ s\n(withdraw look-ahead)", "#b91c1c", "right", -0.08),
+        (t_wdr, "$t_b + Q - 2 \\cdot$ skew $- 2.5$ s\n(withdraw deadline)", "#b91c1c", "right", -0.08),
+        (t_la, "safe_until\n$t_b + Q - 2 \\cdot$ skew", "#b91c1c", "center", 0.0),
         (t_q, "$t_b + Q$\n(41 s default)", "#15803d", "left", 0.08),
     ]
     for tx, lbl, col, ha, dx in guides:
@@ -350,12 +352,13 @@ def build_drifting_lanes():
     ax.text((tb + t_mut) / 2, y_old + 0.30, "mutates off $a_3^*$ within $I + \\rho$  (30 + 7.5 s at defaults)",
             ha="center", va="center", fontsize=7.0, color="#1e40af")
 
-    ax.add_patch(Rectangle((t_mut, y_old), t_wdr - t_mut, 0.60, facecolor="#fee2e2", edgecolor="#b91c1c", lw=1.1))
-    ax.text((t_mut + t_wdr) / 2, y_old + 0.30, "$2 \\cdot$ skew\n(1.0 s)", ha="center", va="center", fontsize=6.2, color="#991b1b")
-
-    ax.add_patch(Rectangle((t_wdr, y_old), t_q - t_wdr, 0.60, facecolor="#fecaca", edgecolor="#b91c1c", lw=1.2))
-    ax.text((t_wdr + t_q) / 2, y_old + 0.30, "2.5 s look-ahead\n(withdrawn)",
+    ax.add_patch(Rectangle((t_wdr, y_old), t_la - t_wdr, 0.60, facecolor="#fecaca", edgecolor="#b91c1c", lw=1.2))
+    ax.text((t_wdr + t_la) / 2, y_old + 0.30, "2.5 s look-ahead\n(withdrawn)",
             ha="center", va="center", fontsize=6.2, fontweight="bold", color="#7f1d1d")
+
+    ax.add_patch(Rectangle((t_la, y_old), t_q - t_la, 0.60, facecolor="#fee2e2", edgecolor="#b91c1c", lw=1.1))
+    ax.text((t_la + t_q) / 2, y_old + 0.30, "$2 \\cdot$ skew\n(1.0 s)", ha="center", va="center", fontsize=6.2, color="#991b1b")
+    ax.text((t_la + t_q) / 2, y_old + 0.75, "skew margin", ha="center", va="center", fontsize=5.8, color="#991b1b")
 
     ax.add_patch(Rectangle((t_q, y_old), t_end - t_q, 0.60, facecolor="#f1f5f9", edgecolor="#94a3b8", lw=0.9))
     ax.text((t_q + t_end) / 2, y_old + 0.30, "$a_3^*$ no longer held by L0", ha="center", va="center", fontsize=7.0, color="#475569")
@@ -367,7 +370,7 @@ def build_drifting_lanes():
     ax.text((t0 + tb) / 2, y_new + 0.30, "not in L1", ha="center", va="center", fontsize=6.9, color="#64748b")
 
     ax.add_patch(Rectangle((tb, y_new), t_q - tb, 0.60, facecolor="#fef3c7", edgecolor="#b45309", lw=1.3, hatch="///"))
-    ax.text((tb + t_q) / 2, y_new + 0.30, "$a_3^*$ quarantined in L1  (unselectable until $t_b + Q$; $Q \\geq G + 2 \\cdot$ skew $= 41$ s)",
+    ax.text((tb + t_q) / 2, y_new + 0.30, "$a_3^*$ quarantined in L1  (unselectable until $t_b + Q$; $Q = G + 2 \\cdot$ skew $= 41$ s)",
             ha="center", va="center", fontsize=6.9, fontweight="bold", color="#78350f",
             bbox=dict(boxstyle="round,pad=0.16", fc="#fffbeb", ec="none", alpha=0.94))
 

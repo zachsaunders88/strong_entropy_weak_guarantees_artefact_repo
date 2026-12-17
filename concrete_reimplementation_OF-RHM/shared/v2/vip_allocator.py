@@ -333,7 +333,8 @@ class VIPPool:
 
     def configure_lanes(self, fleet_size: int, epoch_length_s: float, quarantine_s: float,
                         swaps_per_epoch: Optional[float] = None, window_epochs: int = 120,
-                        leased: bool = False, max_mutation_gap_s: Optional[float] = None):
+                        leased: bool = False, max_mutation_gap_s: Optional[float] = None,
+                        max_clock_skew_s: float = 0.0):
         """
         Switch this pool to DEAD v2.0 drifting-lane coordination.
 
@@ -353,7 +354,9 @@ class VIPPool:
         host plus twice the clock skew between replicas; below that, an
         address can reach its new owner while the old owner still holds it.
         Given max_mutation_gap_s (interval + firing jitter + one poll), a
-        quarantine below it is refused.
+        quarantine below it is refused. max_clock_skew_s is the largest offset
+        of any replica's clock from true time; safe_until brings withdrawal
+        forward by twice it.
         """
         if not self.coordination_scope:
             raise ValueError("Lane coordination requires a coordination_scope")
@@ -368,12 +371,14 @@ class VIPPool:
                 raise ValueError(f"replica_id must be an integer, got {self.replica_id!r}")
             if not 0 <= index < fleet_size:
                 raise ValueError(f"replica_id {index} outside 0..{fleet_size - 1}")
+        if max_clock_skew_s < 0:
+            raise ValueError("max_clock_skew_s must be >= 0")
         if quarantine_s < 0 or quarantine_s > 64 * epoch_length_s:
             raise ValueError("quarantine_s must be in 0..64 epochs")
-        if max_mutation_gap_s is not None and quarantine_s < max_mutation_gap_s:
+        if max_mutation_gap_s is not None and quarantine_s < max_mutation_gap_s + 2 * max_clock_skew_s:
             raise ValueError(f"quarantine_s {quarantine_s} is below the longest mutation gap "
-                             f"{max_mutation_gap_s} (interval + jitter + poll): an address could "
-                             f"reach a new lane while its old holder still has it")
+                             f"{max_mutation_gap_s} (interval + jitter + poll) plus twice the skew: "
+                             f"an address could reach a new lane while its old holder still has it")
         if not 1 <= window_epochs <= MAX_KEY_SPAN - 66:
             raise ValueError(f"window_epochs must be in 1..{MAX_KEY_SPAN - 66}")
         floor = DriftingLanePartition.mixing_floor(len(self.available_vips))
@@ -389,6 +394,7 @@ class VIPPool:
         self.lane_usable_from = float("-inf")
         self.epoch_length_s = epoch_length_s
         self.quarantine_s = quarantine_s
+        self.max_clock_skew_s = max_clock_skew_s
         self.swaps_per_epoch = swaps_per_epoch
         self.window_epochs = window_epochs
         self.coordination_fp = None
@@ -523,6 +529,11 @@ class VIPPool:
         owner then waits out the quarantine. If it has already left, at epoch
         d, the deadline is d's start plus the quarantine. Anything that cannot
         be established from cached keys is treated as already unsafe.
+
+        The new owner admits the address by its own clock, so the deadline
+        comes forward by twice the skew bound: with this clock behind true
+        time and the new owner's ahead, the two readings of e + Q differ by
+        up to 2 * skew.
         """
         vip = host.current_vip
         if self.lanes is None or vip is None:
@@ -532,7 +543,7 @@ class VIPPool:
         known = self.lanes.latest_epoch()
         if known is None:
             return float("-inf")
-        L, Q = self.epoch_length_s, self.quarantine_s
+        L, Q = self.epoch_length_s, self.quarantine_s - 2 * self.max_clock_skew_s
         try:
             if self.lanes.lane_of(known, fetch=False)[vip] == self.lane_index:
                 return (known + 1) * L + Q

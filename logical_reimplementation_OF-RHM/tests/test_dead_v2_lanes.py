@@ -291,6 +291,42 @@ def test_reuse_window_is_relaxed_before_any_hard_constraint():
     assert pool.in_use_map[host.current_vip] == host.host_id
 
 
+def test_withdrawal_deadline_allows_for_clock_skew():
+    # Old owner's clock runs skew behind true time, the new owner's skew ahead.
+    # The old owner has to be off the address (true time) before the new owner
+    # can admit it (true time). Without the 2 * skew term they overlap by 2 * skew.
+    skew, L, Q = 0.5, 1.0, 3.0
+    schedule = HMACKeySchedule(SECRET)
+
+    def pool(r, s):
+        p = VIPPool(POOL_CIDR, reuse_timeout_s=2, entropy_provider=_KeyProvider(schedule, seed=r),
+                    replica_id=str(r), coordination_scope=SCOPE)
+        p.configure_lanes(fleet_size=2, epoch_length_s=L, quarantine_s=Q, swaps_per_epoch=20,
+                          max_clock_skew_s=s)
+        return p
+
+    def overlap(s):
+        old, new, host = pool(0, s), pool(1, s), _host(0)
+        for e in range(1000, 3000):
+            vip = old.choose_new_vip(host, e * L + 0.3)
+            if old.lanes.lane_of(e + 1)[vip] == 1:
+                break
+        else:
+            pytest.fail("no address left lane 0")
+        withdrawn_true = old.safe_until(host) + skew
+        admit_local = (e + 1) * L + Q
+        lane, quarantined = new._lane_candidates(admit_local)
+        assert vip in lane and vip not in quarantined
+        lane, quarantined = new._lane_candidates(admit_local - 0.01)
+        assert vip in quarantined
+        return withdrawn_true - (admit_local - skew)
+
+    assert overlap(skew) <= 0
+    assert overlap(0.0) == pytest.approx(2 * skew)
+    with pytest.raises(ValueError):
+        pool(0, -0.1)
+
+
 def test_configure_lanes_rejects_unsafe_settings():
     provider = _KeyProvider(HMACKeySchedule(SECRET), 0)
     def pool(replica_id="0", scope=SCOPE, prov=provider):

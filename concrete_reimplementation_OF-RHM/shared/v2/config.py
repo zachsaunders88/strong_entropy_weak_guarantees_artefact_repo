@@ -24,7 +24,7 @@ class VIPConfig(BaseModel):
     epoch_length_s: float = Field(30.0, description="DEAD epoch length; must match DEAD_EPOCH_LENGTH_S")
     swaps_per_epoch: Optional[float] = Field(None, description="Mean lane transpositions per epoch (may be fractional); default is the smallest value that mixes the pool within the window")
     drift_window_epochs: int = Field(120, description="Epoch keys that determine the lane partition")
-    max_clock_skew_s: float = Field(0.5, description="Largest clock offset between replicas")
+    max_clock_skew_s: float = Field(0.5, description="Largest offset of a replica's clock from true time")
     quarantine_s: Optional[float] = Field(None, description="Hold-off for addresses entering a lane; default derived from the mutation interval")
     startup_timeout_s: float = Field(10.0, description="How long startup waits for DEAD before refusing to start")
     mutation_jitter_s: Optional[float] = Field(None, description="Per-host firing jitter R: each host fires at last + I + U[0, R] (S3; see MutationScheduler). Default 0.25 x mutation_interval (E10b); 0 keeps the legacy shared poll")

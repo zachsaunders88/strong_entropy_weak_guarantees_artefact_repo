@@ -3,7 +3,7 @@
 Research artefact for two papers on entropy governance in distributed moving target defence:
 
 - Strong Entropy, Weak Guarantees: Governance Failures in Distributed Moving Target Defence. ESORICS 2026. The code as accepted is tagged `esorics2026`.
-- Entropy Lifecycle Failures in Distributed Moving Target Defence, the journal extension (in preparation). DEAD v2.0 and experiments E1 to E22.
+- Entropy Governance in Distributed Moving Target Defence: Failure Modes and Coordination Without Communication, the journal extension. DEAD v2.0 and experiments E1 to E22.
 
 Every result in both papers comes from the unauthenticated plaintext research prototype in this repo. The packaged service is a separate project, `dead-entropy-service`.
 
@@ -33,6 +33,10 @@ cd concrete_reimplementation_OF-RHM && make test-v2
 ```
 
 `test_v2_stack.py::test_two_static_lane_replicas_never_collide` runs two live stacks on wall-clock time and can fail on a loaded machine.
+
+## December 2026 reruns
+
+Withdrawal now allows for clock skew: `safe_until` comes forward by twice `max_clock_skew_s`. E14, E16, E18 and E19 were rerun on this code in December 2026, and E14 now also samples replica state every 0.5 s. E7 in the logical model was rerun with the same change. Where `results/v2_cost/` holds more than one summary for an experiment, the journal version uses the latest, and `documentation/V2_COST_RESULTS.md` names the file behind each table. E12, E13, E15 and E17 come from the October campaign.
 
 ## Raw testbed data
 
